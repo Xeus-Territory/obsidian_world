@@ -146,10 +146,18 @@ rm -rf aws awscliv2.zip
 # Install terraform
 # Ref: https://developer.hashicorp.com/terraform/install
 # Ver: https://releases.hashicorp.com/terraform/
-wget https://releases.hashicorp.com/terraform/1.15.3/terraform_1.15.3_linux_amd64.zip -O terraform.zip
-unzip ./terraform.zip -d terraform
-sudo mv ./terraform/terraform /usr/local/bin 
-rm -rf terraform terraform.zip
+wget https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_amd64.zip -O terraform.zip
+unzip -p terraform.zip terraform > terraform
+chmod +x terraform
+sudo mv terraform /usr/local/bin 
+rm -rf terraform.zip
+terraform version
+
+# Install opentofu
+wget https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_amd64.deb -O tofu.deb
+sudo dpkg -i tofu.deb
+rm -rf tofu.deb
+tofu version
 
 # Install krew (Kubectl plugin)
 (
@@ -249,16 +257,32 @@ cp -r firacode/ttf/* ~/.local/share/fonts
 rm -rf firacode Fira_Code_v6.2.zip
 
 # Install Vagrant
-wget https://releases.hashicorp.com/vagrant/2.4.9/vagrant_2.4.9_linux_amd64.zip
-unzip -p vagrant_2.4.9_linux_amd64.zip vagrant > vagrant
+# ref: https://developer.hashicorp.com/vagrant/install
+wget https://releases.hashicorp.com/vagrant/2.4.9/vagrant_2.4.9_linux_amd64.zip -O vagrant.zip
+unzip -p vagrant.zip vagrant > vagrant
 chmod +x vagrant
 sudo mv vagrant /usr/local/bin
-rm -rf vagrant_2.4.9_linux_amd64.zip
+rm -rf vagrant.zip
+vagant version
+# # Usage: add the box to vagrant
+# # searchbox: https://portal.cloud.hashicorp.com/vagrant/discover
+# vagrant box add ubuntu/jammy64
+# vagrant box list
+
+# Install Packer
+# ref: https://developer.hashicorp.com/packer/install
+wget https://releases.hashicorp.com/packer/1.16.3/packer_1.16.3_linux_amd64.zip -O packer.zip
+unzip -p packer.zip packer > packer
+chmod +x packer
+sudo mv packer /usr/local/bin
+rm -rf packer.zip
+packer version
 
 # Install virtualbox - virtualization
 # Version: 7.0.18 (Stable), 7.2 (Latest)
 # Check more troubleshoot at: https://wiki.xeusnguyen.xyz/Tech-Second-Brain/Operation-System/Linux/Awesome-Linux-Troubleshoot
-# Download Link: https://www.virtualbox.org/wiki/Download_Old_Builds 
+# Download Link: https://www.virtualbox.org/wiki/Download_Old_Builds
+# ref: https://download.virtualbox.org/virtualbox/ 
 wget https://download.virtualbox.org/virtualbox/7.0.18/virtualbox-7.0_7.0.18-162988~Ubuntu~noble_amd64.deb
 sudo apt install ./virtualbox-7.0_7.0.18-162988~Ubuntu~noble_amd64.deb
 # If you first initialize virtualbox, you should enroll mok to use Virtualbox featuring in Ubuntu

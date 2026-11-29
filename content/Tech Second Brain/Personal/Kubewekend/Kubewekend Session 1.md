@@ -439,5 +439,5 @@ vagrant status
 >Yeah that all for today, just few situation around `vagrant`, hope you can learn a lot about them and define your own `Vagrantfile` to handle your requirements. As least, I can deliver you some situations you can refer for future update. And lastly of this lab, you have machine with `docker` inside, and be ready for bring up `Kubernetes` cluster on next session
 
 >[!quote]
->Lastly, This is end on the session 1, please wait and join with me in the next issues, you can find suitable topic at [[Personal Projects Management#Setup Self Kubernetes Cluster in locally ✍]]. On the session 2, I will guide you about `ansible` and how we can use `ansible` to provide for you own `kubernetes` cluster with `kind`. And now, I hope you have a good weekend, happy with your family, stay safe and I will see you soon, bye bye 😄
+>Lastly, This is end on the session 1, please wait and join with me in the next issues, you can find suitable topic at [[Personal Projects Management#Kubewekend 🥼]]. On the session 2, I will guide you about `ansible` and how we can use `ansible` to provide for you own `kubernetes` cluster with `kind`. And now, I hope you have a good weekend, happy with your family, stay safe and I will see you soon, bye bye 😄
 
