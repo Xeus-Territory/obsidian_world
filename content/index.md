@@ -19,9 +19,9 @@ tags:
 
 Find more information about my work below
 
-1. 🏢 [[All Projects|Awesome My Projects]]
-2. 🎆 [[All Blogs|Awesome My Blogs]]
-3. ⚔️ [[Personal Projects Management|Personal DIY Projects Management]]
+1. 🎆 [[All Blogs|Awesome My Blogs]]
+2. ⚔️ [[Personal Projects Management|Personal DIY Projects Management]]
+3. 🏢 [[All Projects|Awesome My Projects]]
 4. 🔱 [DevOps/MLOps/DevSecOps - XeusNguyen's CV](https://drive.google.com/file/d/1zPTU8YO8Mj1if7PMwAOb1CkzfH8Ss1KA/view?usp=sharing)
 5. 📨 Contact for work: [xeusnguyen@gmail.com](mailto:xeusnguyen@gmail.com) or [xeusnguyen@wxops.cloud](mailto:xeusnguyen@wxops.cloud)
 
@@ -52,19 +52,19 @@ You can explore the complete **Kubewekend** ecosystem through the resources belo
 
 <div align="center"><h3>🖖Favorite Quotes🖖</h3></div>
 
-1. *"If you are born poor, then it is not your fault. But if you die poor, then it is your fault?" - Bill Gates*
+1. *"If you are born poor, then it is not your fault. But if you die poor, then it is your fault?"* - Bill Gates
 
-2. *"Young, Wild & Free" - Snoop Dogg & Wiz Khalifa*
+2. *"Young, Wild & Free"* - Snoop Dogg & Wiz Khalifa
 
-3. *“Life is not fair – get used to it!” - Bill Gates*
+3. *“Life is not fair – get used to it!”* - Bill Gates
 
-4. *“A reader lives a thousand lives before he dies. The man who never reads lives only one.” - George R.R. Martin (Author of Game of Thrones)*
+4. *“A reader lives a thousand lives before he dies. The man who never reads lives only one.”* - George R.R. Martin (Author of Game of Thrones)
 
-5. *"I feel like this: Whatever is in your path and in your heart, you need to do." - J Cole*
+5. *"I feel like this: Whatever is in your path and in your heart, you need to do."* - J Cole
 
-6. *"I’ve always been an underdog. I feel like I beat the odds." - J Cole*
+6. *"I’ve always been an underdog. I feel like I beat the odds."* - J Cole
 
-7. *Port Antonio - J Cole*
+7. *Port Antonio* - J Cole
 
 	*"I pulled the plug because I've seen where that was 'bout to go*
 
@@ -74,13 +74,17 @@ You can explore the complete **Kubewekend** ecosystem through the resources belo
 
 	*I wouldn't have lost a battle, dawg, I woulda lost a bro"*
 
-8. *Careful - NF*
+8. *Careful* - NF
 
 	*"Sharin' the wealth, ain't no point in me keepin' this all to myself*
 
 	*I ain't takin' this money with me to my grave (Ayy, ayy)*
 
 	*Yeah, I might as well bless all the people I love (Ayy, ayy)"*
+
+9. *"I wasn’t scared of missing, looking bad, or being embarrassed. That’s because I always kept the end result, the long game, in my mind."* - Kobe Bryant A.K.A Black Mamba
+
+10. *"Everyting negative - pressure, challenges - is all an opportunity for me to rise."* - Kobe Bryant A.K.A Black Mamba
 
 <div align="center"><h3>🙌 Songs of these weeks 🙌</h3></div>
 

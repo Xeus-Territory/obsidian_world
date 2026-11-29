@@ -489,15 +489,14 @@ Therefore, to not waste your time, you can use `UI` for instead, not cover much 
    
 2. Choose `network` in configuration of VM, such as `k8s-master-machine`
    
-	   ![[Pasted image 20240725151934.png]]
+	 ![[Pasted image 20240725151934.png]]
    
 3. On the network, in part `attached to` change from `NAT` --> `NAT Network` and select your network which you create
    
-	   ![[Pasted image 20240726092754.png]]
+	  ![[Pasted image 20240726092754.png]]
    
 4. Approve and recheck inside the machine with provide new IP Address via DHCP, but at currently you can access host via `vagrant`, use `VMBoxManage` to retrieve info of machine. [Documentation](https://www.virtualbox.org/manual/ch08.html#vboxmanage-guestproperty)
    
-      
 	```bash
 	VBoxManage guestproperty get <vm-name> "/VirtualBox/GuestInfo/Net/0/V4/IP";
 	```
@@ -518,9 +517,9 @@ Therefore, to not waste your time, you can use `UI` for instead, not cover much 
 ssh -i .vagrant/machines/k8s-worker-machine-1/virtualbox/private_key -o IdentitiesOnly=yes vagrant@127.0.0.1 -p 9669
 ```
 
-	![[Pasted image 20240725154459.png]]
+![[Pasted image 20240725154459.png]]
 
-	![[Pasted image 20240728004200.png]]
+![[Pasted image 20240728004200.png]]
 
 Validate your connect between `master` and `worker` with ping command
 

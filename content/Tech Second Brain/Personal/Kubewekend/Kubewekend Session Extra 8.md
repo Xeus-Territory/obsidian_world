@@ -1,16 +1,19 @@
 ---
-title: Build your first Helm Repository
+title: "Kubewekend Session Extra 8: Build your first Helm Repository"
 tags:
-  - devops
   - kubewekend
   - k8s
   - helm
+  - kubernetes
 ---
 
 >[!quote]
 >Hello y'all guys, Alongside the return of kubewekend this weekend, we're also going to learn how to **build a complete Helm repository** that you can use for your applications, homelab, or anything else you might need. It's time to settle in and **set up your Helm repository together**! 🚀
 
-# 🤔 Why should you get one for yourself ?
+>[!warning] Helm 4 is now available 2026
+>According to [Helm - Helm 4 Overview](https://helm.sh/docs/overview), Helm is now version 4 with many features and breaking change compare with version 3. Therefore, I want to emphasize this session only focus in Helm 3, you should be careful with anything can happen during the setup, even though I don't think build helm-chart repository is different between them.
+
+# You need Helm Repository for yourself, don't you ?
 
 ![[meme-technology.png|center]]
 
@@ -67,7 +70,7 @@ To achieve this, I'll follow these steps to create my first Helm template and re
 - **Create a workflow** to release and maintain our versions, allowing Helm to access the repository and pull my Helm charts.
 - **Integrate [helm-docs](https://github.com/norwoodj/helm-docs)** to enhance reliability and establish trust in your Helm charts.
 
-# 🏗️ Build your first helm chart template
+# Build your first helm chart template 🏗️ 
 
 ![[thumbnail-helm.png]]
 
@@ -196,7 +199,7 @@ To upgrade and learn more about the template, you can find to these repositories
 - [EKS Helm Chart](https://github.com/aws/eks-charts)
 - [pmint93 Helm Chart](https://github.com/pmint93/helm-charts)
 - [Stakater HelmChart](https://github.com/stakater/application)
-# 🚧 Repository and Release your helm chart
+# Repository and Release your helm chart
 
 >[!tip]
 >If you're satisfied with your Helm Chart and plan to share it with colleagues or others for reuse, you should consider setting up a self-hosted repository to publish it.
@@ -428,13 +431,17 @@ Let's delve into the specifics of this workflow:
 
 Your `gh-pages` branch will now publish your `index.yaml`. You can verify this by checking the branch URL of the `.tgz` link to the release artifact; for example, `common-0.1.0` will correspond to `https://github.com/Xeus-Territory/kubewekend/releases/download/common-0.1.0/common-0.1.0.tgz`.
 
-However, the setup isn't complete, as your **`gh-pages` branch** is currently publishing to the `main` branch, meaning your webpage won't include the necessary routing for `index.yaml`. This will cause your `helm` commands to fail synchronization. To resolve this, we need to perform a few steps:
+## GH Pages, Necessary?
 
-- **Adjust GITHUB-TOKEN Permissions:** Change your `GITHUB_TOKEN` environment settings to specifically target the `gh-pages` branch. This will allow `gh-pages` to deploy as your default site, rather than the `main` branch.
-- **Establish Workflow Dependency:** Make your `gh-pages.yaml` workflow dependent on another workflow. Specifically, your `release` job should run first, and your `gh-pages.yaml` workflow will execute only after the release process is successfully completed.
-    
+>[!warning] GitHub Pages Option (Optional — You Can Skip This Step)
+>Because of **Kubewekend's** multi-layered repository structure, I configured `gh-pages` to host the documentation portal alongside our Helm charts, requiring an extra GitHub Pages release step to serve both from a customized route cleanly. By default, when you enable `chart-releaser` and GitHub Pages with standard settings, it publishes `index.yaml` directly at the root path of the repository so you can immediately add it to your local `helm` CLI.
 
-Now, you can modify your `gh-pages.yaml` action to depend on the state of `release.yaml` by using the **[`workflow_run`](https://www.google.com/search?q=%5Bhttps://docs.github.com/en/actions/reference/events-that-trigger-workflows%23workflow_run%5D\(https://docs.github.com/en/actions/reference/events-that-trigger-workflows%23workflow_run\))** trigger.
+However, if you switch GitHub Pages to deploy via **GitHub Actions** while `chart-releaser` pushes `index.yaml` to the **`gh-pages` branch**, a default `actions/checkout@v4` step will check out the `main` branch instead, causing your deployed site to miss `index.yaml` and breaking `helm repo update` synchronization. To fix this, you need to configure few things
+
+- **Target the `gh-pages` Branch & Environment Rules:** Ensure your `github-pages` deployment environment allows deployments from the `gh-pages` branch, and explicitly pass `ref: gh-pages` into `actions/checkout@v4` so the workflow packages the branch where `chart-releaser` wrote `index.yaml`.
+- **Chain Workflow Execution (`workflow_run`):** Trigger `gh-pages.yaml` only after your `Release Charts` workflow completes successfully (`github.event.workflow_run.conclusion == 'success'`), preventing race conditions where Pages deploys before `index.yaml` is updated.
+
+Update your `gh-pages.yaml` workflow to chain after `Release Charts` using the **[`workflow_run`](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflow_run)** trigger and check out `gh-pages` explicitly:
 
 ```yaml title="gh-page.yaml" {3-7}
 name: Deploy GitHub Pages
@@ -493,7 +500,7 @@ jobs:
 
 ![[Pasted image 20250626173350.png]]
 
-Your `index.yaml` will push by action into root directory, it means you should update your chart url with new version
+Once deployed, `chart-releaser` publishes `index.yaml` into the root directory of your GitHub Pages site, meaning you can update your Helm repository URL and pull the newly released chart version directly:
 
 ```bash
 # Remove the old one
@@ -503,7 +510,7 @@ helm repo remove kubewekend
 helm repo add kubewekend https://kubewekend.xeusnguyen.xyz
 ```
 
-# 🦸 Make your Chart to Hero
+# Make your Chart to Hero
 
 ![[meme-hero.png|center]]
 
@@ -600,7 +607,7 @@ pre-commit install-hooks
 >[!success]
 >Now your commit requires pass the commit condition before it able to committing, that's really make your `README.md` automatically update because we usually forget them 😄
 
-# 🤾 Conclusion
+# Conclusion
 
 ![[meme-gg.png|center]]
 
@@ -609,4 +616,3 @@ pre-commit install-hooks
 
 >[!quote]
 >After week to week, finally I truly comeback for writing something, BTW it costs me a lot of time to practicing, learning and completing this article. So we always see a new in next features, technologies is not stopping so I need to run and ready for all of these challenges. I hope y'all guys will always stay safe, learn and upgrade yourself and see yeah on next weekend. BTW, hope you can double-check my post [[16-06-2025 to 29-06-2025|Dueweekly Tech: 16-06-2025 to 29-06-2025]] in this week
-

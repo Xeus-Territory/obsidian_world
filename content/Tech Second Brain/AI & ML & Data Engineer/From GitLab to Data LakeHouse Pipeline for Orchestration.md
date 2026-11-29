@@ -106,7 +106,7 @@ It's exciting that you're implementing **Kustomize** from scratch for the first 
 >- Composing and customizing collections of resources
 
 >[!quote]
->The growing popularity of **Kustomize** within the Kubernetes community, positioning it as a strong alternative to tooling like Helm, is notable. It enables a declarative, template-free approach to configuration management, as further detailed in my other articles like [[Build Helm Repository for yourself#🤔 Why should you get one for yourself ?|Deployment in Kubernetes]].
+>The growing popularity of **Kustomize** within the Kubernetes community, positioning it as a strong alternative to tooling like Helm, is notable. It enables a declarative, template-free approach to configuration management, as further detailed in my other articles like [[Kubewekend Session Extra 8#You need Helm Repository for yourself, don't you ?]].
 
 A significant advantage of Kustomize is its **native integration** with Kubernetes. You can utilize Kustomize features directly via the standard `kubectl` command, meaning installing `kubectl` is sufficient for adoption. Alternatively, a standalone binary is available for download at **[GitHub - kustomize](https://github.com/kubernetes-sigs/kustomize)**.
 
