@@ -5,6 +5,7 @@ tags:
   - azure
   - admin
   - cloud-services
+description: "Notes on managing Microsoft Entra ID user accounts and groups in Azure, including inviting guests and bulk creating users from a CSV template."
 ---
 # User accounts
 

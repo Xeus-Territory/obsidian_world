@@ -7,6 +7,7 @@ tags:
   - owasp
   - command
   - hacking
+description: "Curated links and notes on hacking and infosec, covering bug bounty, CTF writeups, cryptography, forensics, privilege escalation, reverse engineering and cloud security."
 ---
 
 ![[icon-owasp.png]]

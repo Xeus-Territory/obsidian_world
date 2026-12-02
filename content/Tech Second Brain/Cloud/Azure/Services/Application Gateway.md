@@ -5,6 +5,7 @@ tags:
   - cloud-services
   - devops
   - admin
+description: "Study notes on Azure Application Gateway, the web traffic load balancer, covering path-based and multi-site routing and its main components."
 ---
 # What is Application gateway ?
 

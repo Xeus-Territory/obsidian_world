@@ -4,6 +4,7 @@ tags:
   - powershell
   - terminal-profile
   - helpful
+description: "How to set up a PowerShell profile on Windows with Oh My Posh, autocomplete and Chocolatey, plus installing VMware Workstation and enabling ssh-agent."
 ---
 
 ![[icon-powershell.svg|center|400x400]]

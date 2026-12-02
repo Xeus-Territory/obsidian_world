@@ -6,6 +6,7 @@ tags:
   - usage
   - whatis
   - infosec
+description: "How to protect secrets with sops: install, encrypt and decrypt with AWS KMS, security risks, and integrating sops with Terraform."
 ---
 >[!quote]
 >Hi @all, It's me again 👋, how is your week ? Back again to my blog, this weekend, I want to sit with you to talk about how to keep your sensitive environment variables or secret files look secure, and able to put in repository. Let's digest

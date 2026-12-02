@@ -6,6 +6,7 @@ tags:
   - k8s
   - vector-database
   - cloud-services
+description: "Step-by-step guide to deploying a Milvus vector database cluster on AWS EKS with eksctl, Helm, a storage bucket, AWS Load Balancer Controller and Cluster Autoscaler."
 ---
 >[!quote]
 >Hello @all, long time no see, it's me again. Sorry, I don't have time for doing personal blogging, but my job is crazy disaster, anything need to ready and I feel not well with my health to control over two things. Now, I take a break and don't touch anything, therefore I write a blog again. Today, I learn a lot to setup first EKS cluster, especially Milvus Cluster as VectorDB. Let's digest

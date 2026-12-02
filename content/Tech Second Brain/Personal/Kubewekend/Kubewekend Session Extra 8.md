@@ -5,6 +5,7 @@ tags:
   - k8s
   - helm
   - kubernetes
+description: "Step-by-step guide to building a Helm chart and publishing your own Helm repository with an auto-release workflow, using Helm 3 and compared with Kustomize."
 ---
 
 >[!quote]

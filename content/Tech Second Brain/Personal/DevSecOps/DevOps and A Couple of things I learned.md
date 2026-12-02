@@ -4,6 +4,7 @@ tags:
   - devops
   - devsecops
   - story
+description: "Vietnamese workshop notes on what DevOps is, a learning roadmap, Docker versus Kubernetes, and how security fits into a CI/CD pipeline for DevSecOps."
 ---
 
 >[!quote]

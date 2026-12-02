@@ -3,6 +3,7 @@ title: Cyber101 Session 3 - Authentication Bypass
 tags:
   - infosec
   - fundamentals
+description: "Session notes on web authentication bypass, covering username enumeration, brute force, logic flaws and cookie tampering, with TryHackMe-style practice."
 ---
 
 >[!info]

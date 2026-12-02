@@ -6,6 +6,7 @@ tags:
   - usage
   - collections
   - awesome
+description: "Curated links and notes on system architecture: scalability patterns, system design repositories, cloud and microservice architecture, and diagramming tools."
 ---
 
 ![[design-simple-deployment.png]]

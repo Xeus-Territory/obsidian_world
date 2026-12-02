@@ -5,6 +5,7 @@ tags:
   - data-lakehouse
   - k8s
   - devops
+description: "How to orchestrate a data lakehouse pipeline on Kubernetes with GitLab CI/CD and Kustomize, compared with Airflow, Dagster, Argo Workflows and Prefect."
 ---
 
 >[!quote]

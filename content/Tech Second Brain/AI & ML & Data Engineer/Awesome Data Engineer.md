@@ -8,6 +8,7 @@ tags:
   - data-engineer
   - data-analysis
   - data-lakehouse
+description: "Curated links and notes on data engineering: pipelines, CDC, orchestration with Airflow, data lakes and lakehouses, and stream processing tools."
 ---
 
 # Data Engineer

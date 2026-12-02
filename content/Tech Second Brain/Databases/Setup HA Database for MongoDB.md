@@ -5,6 +5,7 @@ tags:
   - devops
   - high-availability
   - system-architecture
+description: "Step-by-step guide to a high-availability MongoDB setup: replica sets versus sharding, a replica set lab, initialization, security hardening and usage notes."
 ---
 
 >[!quote]

@@ -6,6 +6,7 @@ tags:
   - DIY
   - terraform
   - gitlab
+description: "Step-by-step guide to enabling AWS SSO (IAM Identity Center) with a Terraform module published to a self-hosted GitLab module registry via a pipeline."
 ---
 >[!quote]
 >Hi @all, how are you going ? Mess up, and not have mood to write anything because kind of stuff in social life. But as you can see, I must to do for probably myself to continuous contribute, so here I am. Today, I want to guide you about how we can implement own Terraform for yourself, distribute and see what how far you adapt with that for project. Let's digest with target AWS SSO

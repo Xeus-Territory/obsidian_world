@@ -5,6 +5,7 @@ tags:
   - science
   - research
   - awesome
+description: "Curated links to research and science sources, including Google Scholar, ScienceDirect, Science.gov, RePEc, Bioline International and CaltechTHESIS."
 ---
 
 ![[thumbnail-science.png]]

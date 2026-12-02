@@ -5,6 +5,7 @@ tags:
   - awesome
   - collections
   - usage
+description: "Curated links and notes on HashiCorp Packer for building machine images, with provisioning examples for Azure, Windows Server 2019 and Azure DevOps agents."
 ---
 
 ![[thumbnail-packer.png]]

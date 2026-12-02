@@ -5,6 +5,7 @@ tags:
   - webserver
   - usage
   - awesome
+description: "Curated links and notes on Caddy, the web server with automatic HTTPS, covering docs, commands such as reload and validate, Caddyfile patterns and basic auth."
 ---
 
 ![[thumbnail-caddy.png]]

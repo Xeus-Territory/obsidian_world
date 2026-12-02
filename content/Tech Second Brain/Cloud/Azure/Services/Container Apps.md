@@ -5,6 +5,7 @@ tags:
   - admin
   - cloud-services
   - azure
+description: "Short note on Azure Container Apps, a serverless platform for containerized microservices, background jobs and event-driven processing without direct Kubernetes API access."
 ---
 # What is Container Apps ?
 

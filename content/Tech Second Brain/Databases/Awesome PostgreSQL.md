@@ -6,6 +6,7 @@ tags:
   - helpful
   - usage
   - cheatsheet
+description: "Curated links and notes on PostgreSQL: high availability with Patroni, backup with pg_dump, tuning, monitoring, security, migration and psql cheat sheets."
 ---
 
 ![[thumbnail-postgresql.png|center|600]]

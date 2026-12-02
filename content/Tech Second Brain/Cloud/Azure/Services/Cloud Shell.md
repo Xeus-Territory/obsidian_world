@@ -5,6 +5,7 @@ tags:
   - devops
   - azure
   - cloud-services
+description: "Overview of Azure Cloud Shell, the browser-based Bash and PowerShell environment, covering how to access it, session timeout, CloudDrive persistence and built-in tools."
 ---
 # What is Cloud Shell ?
 

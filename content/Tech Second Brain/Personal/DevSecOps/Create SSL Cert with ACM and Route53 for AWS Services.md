@@ -6,6 +6,7 @@ tags:
   - ssl
   - devops
   - usage
+description: "How to issue free SSL certificates with AWS Certificate Manager and validate domains through Route 53, with wildcard versus SAN certificate background."
 ---
 >[!quote]
 >Hi @all, this week is not special at all, how about you guy, hope you feel well and chill. This week is so busy, so I don't have mood to continue `kubewekend` in this week, maybe back to next week. But forgive me and instead of this, we will learn something around AWS and free about how to serve your `SSL` from AWS for your domain. Let's digest everyone 🙌

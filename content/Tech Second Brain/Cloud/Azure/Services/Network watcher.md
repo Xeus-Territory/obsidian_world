@@ -5,6 +5,7 @@ tags:
   - azure
   - devops
   - admin
+description: "Study notes on Azure Network Watcher, a regional network monitoring service, covering IP flow verify, next hop diagnostics and network topology visualization."
 ---
 # What is Azure Network Watcher ?
 

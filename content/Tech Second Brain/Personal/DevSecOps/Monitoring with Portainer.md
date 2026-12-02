@@ -8,6 +8,7 @@ tags:
   - usage
   - devops
   - ansible
+description: "How to deploy and manage Portainer for Docker container monitoring, using a shell script and Ansible for remote hosts, with master, SSL and agent configurations."
 ---
 
 

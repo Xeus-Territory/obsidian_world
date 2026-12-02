@@ -4,6 +4,7 @@ tags:
   - awesome
   - developer
   - usage
+description: "Curated links and notes on JavaScript tooling such as Node.js packages, Deno, dotenv, Husky and npm, plus HTML snippets for centering text and embedding video."
 ---
 
 # General

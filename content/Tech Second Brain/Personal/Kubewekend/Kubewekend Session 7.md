@@ -5,6 +5,7 @@ tags:
   - devops
   - kubernetes
   - usage
+description: "Session notes on routing traffic into a Kubewekend cluster, covering Ingress and Gateway API exposure of an application, with Cilium as the networking layer."
 ---
 
 ![[thumbnail-k8s-ingress-traffic.png]]

@@ -5,6 +5,7 @@ tags:
   - linux
   - helpful
   - cheatsheet
+description: "Linux troubleshooting cheatsheet covering VirtualBox on Ubuntu with Secure Boot, environment variables, kernel upgrades, libssl and SSH errors and curl templates."
 ---
 
 ![[thumbnail-linux-troubleshoot-tools.png]]

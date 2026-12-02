@@ -6,6 +6,7 @@ tags:
   - usage
   - fundamentals
   - kubernetes
+description: "Network fundamentals covering routing methods and protocols (RIP, OSPF, EGP, BGP, IS-IS), VPN types and protocols, self-hosted OpenVPN, WireGuard and Pritunl, and peering."
 ---
 
 ![[meme-long-time-no-see.png|center]]

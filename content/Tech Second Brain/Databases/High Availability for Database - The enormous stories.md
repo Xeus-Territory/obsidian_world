@@ -5,6 +5,7 @@ tags:
   - devops
   - system-architecture
   - high-availability
+description: "Why and how to run production high-availability databases, with options for PostgreSQL (Patroni, Pgpool, cloudnative-pg, repmgr), MongoDB, MySQL and ElasticSearch."
 ---
 
 >[!quote]

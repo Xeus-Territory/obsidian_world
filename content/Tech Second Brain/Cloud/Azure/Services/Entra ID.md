@@ -5,6 +5,7 @@ tags:
   - devops
   - admin
   - cloud-services
+description: "Notes on Microsoft Entra ID versus on-prem Active Directory, Entra editions P1 and P2, and self-service password reset for cloud identity and access."
 ---
 ![[thumbnail-entra-id.png]]
 

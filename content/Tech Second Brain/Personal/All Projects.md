@@ -4,6 +4,7 @@ tags:
   - DIY
   - myself
   - community
+description: "Portfolio list of personal projects: a BookShop website, security tools, OCR scanning, an NTMA anomaly project, AWS Terraform and Ansible, and Kubewekend."
 ---
 
 ![[meme-technology.png|center]]

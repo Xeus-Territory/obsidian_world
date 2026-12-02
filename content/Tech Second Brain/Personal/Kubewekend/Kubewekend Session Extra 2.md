@@ -6,6 +6,7 @@ tags:
   - devops
   - self-hosted
   - usage
+description: "Kubewekend session notes on rebuilding a cluster with RKE2 or K3s instead of kind, covering HA setup, GPU workers with NVIDIA Operator and HAMi, and certificate rotation."
 ---
 
 >[!quote]

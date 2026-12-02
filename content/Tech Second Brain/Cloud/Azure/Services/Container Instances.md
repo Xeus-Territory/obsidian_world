@@ -5,6 +5,7 @@ tags:
   - cloud-services
   - admin
   - devops
+description: "Study notes comparing containers with virtual machines and explaining Azure Container Instances and container groups for running containers without managing VMs."
 ---
 # Compare Container and VM
 

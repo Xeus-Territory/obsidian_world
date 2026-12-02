@@ -5,6 +5,7 @@ tags:
   - azure
   - aws
   - helpful
+description: "Notes on cloud service quotas and limits in AWS, Azure and GCP, and how to request a quota increase through AWS Service Quotas and the Azure portal."
 ---
 
 >[!quote]

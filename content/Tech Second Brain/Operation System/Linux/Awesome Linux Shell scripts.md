@@ -9,6 +9,7 @@ tags:
   - api
   - architecture
   - automation
+description: "Reusable Linux shell scripts for blue-green Docker deployment with Nginx, systemd services, cAdvisor, Node Exporter, GitLab repo sync, Portainer and DNS probes."
 ---
 
 

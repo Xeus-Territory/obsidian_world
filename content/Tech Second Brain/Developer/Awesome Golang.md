@@ -4,6 +4,7 @@ tags:
   - awesome
   - developer
   - usage
+description: "Curated links and notes on Go: installing a specific version from the binary release, setting up GOROOT, awesome repositories, and libraries like cobra and gin."
 ---
 
 # Go and Common Usages

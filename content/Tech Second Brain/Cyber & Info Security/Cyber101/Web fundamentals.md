@@ -4,6 +4,7 @@ tags:
   - basic-knowledge
   - fundamentals
   - infosec
+description: "Session notes on web fundamentals before learning security, covering HTTP and HTTPS, methods and status codes, DNS records, cookies, load balancers, CDNs and WAFs."
 ---
 
 > [!info]

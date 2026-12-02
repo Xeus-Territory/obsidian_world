@@ -7,6 +7,7 @@ tags:
   - architecture
   - usage
   - docker
+description: "How to do zero-downtime blue-green deployments with Docker, Nginx reverse proxy reloads and a bash script run by cron, with steps to run it manually."
 ---
 
 >[!info]

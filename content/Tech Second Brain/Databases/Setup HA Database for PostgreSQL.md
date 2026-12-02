@@ -5,6 +5,7 @@ tags:
   - devops
   - system-architecture
   - high-availability
+description: "Guide to building a highly available PostgreSQL cluster with Patroni, etcd, HAProxy and KeepAlived, with an Autobase and Ansible lab, failover and config troubleshooting."
 ---
 
 >[!quote]

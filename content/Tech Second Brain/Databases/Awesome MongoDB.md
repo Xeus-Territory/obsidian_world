@@ -5,6 +5,7 @@ tags:
   - mongodb
   - admin
   - usage
+description: "Curated links and notes on MongoDB: high availability and replica sets, optimization, monitoring, security, backup and restore, roles, and oplog queries."
 ---
 
 ![[thumbnail-mongodb.png|center]]

@@ -9,6 +9,7 @@ tags:
   - research
   - awesome
   - packer
+description: "Curated links and notes on operating systems: command-line cheatsheets for bash, vim, nano and tmux, plus Linux and Windows articles and repositories."
 ---
 
 ![[thumbnail-awesome-os.png]]

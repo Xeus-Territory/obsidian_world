@@ -5,6 +5,7 @@ tags:
   - helpful
   - linux
   - zsh
+description: "Step-by-step guide to setting up a Linux shell profile with Zsh and Oh-My-Zsh, including helpful tools, language toolchains, a .zshrc and custom plugins."
 ---
 
 

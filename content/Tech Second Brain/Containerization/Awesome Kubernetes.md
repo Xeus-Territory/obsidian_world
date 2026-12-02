@@ -5,6 +5,7 @@ tags:
   - kubewekend
   - collections
   - devops
+description: "Curated links and notes on Kubernetes: awesome repositories, AKS and EKS, networking and CNI, storage and CSI, security, operators, troubleshooting and tooling."
 ---
 
 >[!quote]

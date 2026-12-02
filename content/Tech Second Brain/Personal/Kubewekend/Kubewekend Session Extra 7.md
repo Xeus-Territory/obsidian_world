@@ -5,6 +5,7 @@ tags:
   - k8s
   - devops
   - gitops
+description: "Kubewekend session notes on GitOps with ArgoCD in Kubernetes: app of apps and ApplicationSet patterns, multi-cluster, Image Updater, notifications and a kind demo."
 ---
 
 ![[thumbnail-argocd-image-updater.png]]

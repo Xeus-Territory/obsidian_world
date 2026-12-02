@@ -8,6 +8,7 @@ tags:
   - architecture
   - webserver
   - awesome
+description: "Curated links and notes on NGINX: load-balancer upstreams, zero-downtime SSL, websocket proxying, basic auth, and Docker setups with ModSecurity and Lua."
 ---
 
 ![[nginx.png]]

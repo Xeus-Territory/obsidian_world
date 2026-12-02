@@ -5,6 +5,7 @@ tags:
   - helpful
   - command
   - usage
+description: "Security cheat sheets for Nuclei scanner setup (including Android apps), command injection with webhooks, XSS filter-bypass payloads, and GraphQL introspection."
 ---
 
 ![[thumbnail-awesome-cheatsheet-infosec.png]]

@@ -4,6 +4,7 @@ tags:
   - git
   - usage
   - helpful
+description: "Git cheatsheet covering squash commits, deleting branches, changing commit author or message, tagging, multiple git profiles and downloading a repository sub-folder."
 ---
 
 ![[icon-git.svg|center|400]]

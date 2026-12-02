@@ -6,6 +6,7 @@ tags:
   - k8s
   - usage
   - cicd
+description: "Session notes on using kind with Docker-in-Docker as a Kubernetes sandbox in GitLab CI, covering a base image, GPU option, Bore tunnel server and troubleshooting."
 ---
 >[!quote]
 >"Hi everyone! It's me again for another **Kubeweken** session! It's been a while **since I released** the first **Kubeweken** session, and it **has become** a truly **significant part of my journey** – complicated, yet wonderfully rewarding.

@@ -6,6 +6,7 @@ tags:
   - devops
   - azure
   - azure-devops
+description: "Step-by-step guide to automating Android builds with fastlane, covering installation, Appfile and Fastfile, Gradle configuration and project setup."
 ---
 
 >[!quote]

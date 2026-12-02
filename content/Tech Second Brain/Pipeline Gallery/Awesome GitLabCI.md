@@ -5,6 +5,7 @@ tags:
   - cicd
   - basic-templates
   - automation
+description: "Curated links and notes on GitLab CI: syntax, features, templates, GitLab Runner setup, Docker image builds, ECR auth, upstream and downstream pipelines, and caching."
 ---
 
 # Introduce GitlabCI

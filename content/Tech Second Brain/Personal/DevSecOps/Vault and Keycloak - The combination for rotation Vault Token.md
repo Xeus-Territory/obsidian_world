@@ -5,6 +5,7 @@ tags:
   - tech
   - automation
   - vault
+description: "How to combine HashiCorp Vault with Keycloak using OIDC and JWT to rotate Vault tokens, with CLI, UI and Python login, plus a tour of Vault secrets engines."
 ---
 
 >[!quote]

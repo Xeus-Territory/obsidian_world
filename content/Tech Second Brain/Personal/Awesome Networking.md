@@ -5,6 +5,7 @@ tags:
   - system-architecture
   - devops
   - awesome
+description: "Curated links and notes on networking: BGP, DNS, Linux networking, VxLAN, VPN and tunneling, reverse proxies, routing and virtual IPs."
 ---
 
 ![[thumbnail-osi-tcpip.png]]

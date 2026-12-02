@@ -6,6 +6,7 @@ tags:
   - devops
   - ansible
   - ansible-playbooks
+description: "Curated links and notes on Ansible, covering Ansible Vault, Jinja2 templating, Galaxy and AWX, plus playbook collections for VM setup, PostgreSQL and Portainer."
 ---
 
 ![[thumbnail-ansible-general.png]]

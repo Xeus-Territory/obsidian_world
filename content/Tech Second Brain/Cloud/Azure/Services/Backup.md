@@ -5,6 +5,7 @@ tags:
   - devops
   - azure
   - cloud-services
+description: "Overview of Azure Backup: its benefits, Backup Center, Recovery Services vaults and the MARS agent for protecting data in the Microsoft cloud."
 ---
 # What is Azure Backup ?
 

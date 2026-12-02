@@ -6,6 +6,7 @@ tags:
   - ssl
   - docker
   - solutions
+description: "Step-by-step guide to free SSL certificates with Let's Encrypt and Certbot behind Nginx, including renewal and notes on running Nginx in Docker."
 ---
 
 ![[thumbnail-letencrypt-certbot-nginx.png]]

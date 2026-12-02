@@ -6,6 +6,7 @@ tags:
   - helpful
   - usage
   - awesome
+description: "Cheatsheet of kubectl snippets for annotate, config, create, debug and delete tasks, such as force-removing stuck namespaces and terminating pods."
 ---
 
 ![[thumbnail-kubectl-command.png]]

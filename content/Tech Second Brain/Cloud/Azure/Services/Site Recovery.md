@@ -5,6 +5,7 @@ tags:
   - admin
   - azure
   - cloud-services
+description: "Short note on Azure Site Recovery, which replicates workloads to a secondary site for business continuity, from Azure VMs, VMware, Hyper-V, physical servers and AWS instances."
 ---
 >[!info]
 >Azure Site Recovery is a service that helps ensure business continuity by replicating workloads from a primary site to a secondary location.

@@ -6,6 +6,7 @@ tags:
   - k8s
   - platform-engineering
   - devops
+description: "Session notes on Kubernetes scaling and L4/L7 networking, plus a hands-on Istio service mesh lab with ambient mode, ingress gateway and mTLS."
 ---
 
 ![[thumbnail-network-centric-with-istio.png]]

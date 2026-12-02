@@ -5,6 +5,7 @@ tags:
   - terraform
   - helpful
   - whatis
+description: "How to structure and run Terraform: setup, providers, main and modules directories, provisioning on Azure and Kubernetes, plus curated tools and articles."
 ---
 
 >[!quote]

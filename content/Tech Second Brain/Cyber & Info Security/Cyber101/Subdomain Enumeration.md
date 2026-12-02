@@ -3,6 +3,7 @@ title: Cyber101 Session 5  - Subdomain Enumeration
 tags:
   - fundamentals
   - infosec
+description: "Cyber101 notes on subdomain enumeration: certificate transparency logs, Google dorking, DNS bruteforcing, Sublist3r, Subfinder and ffuf virtual hosts."
 ---
 
 ![[Pasted image 20240219142429 1.png]]

@@ -5,6 +5,7 @@ tags:
   - infosec
   - fundamentals
   - research
+description: "Short index of personal CTF writeups and self-made challenges, including ASCIS 2023, Hacktheboo 2023 forensics and a GraphQL hackweekend."
 ---
 
 ![[icon-ctf-flag.gif|center]]

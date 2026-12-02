@@ -7,6 +7,7 @@ tags:
   - solutions
   - docker
   - research
+description: "Step-by-step guide to self-hosting Umami web analytics behind Caddy Server with automatic SSL using Docker Compose, compared with Google Analytics and Plausible."
 ---
 >[!quote]
 >Hi @all, Hope you have nice weekend. On this week, I will talk about little bit a new things what I try and applied for my wiki-site for analytics, tracking the activity on my site with `umami`. Moreover, I want to try another web-server is `caddy` instead of `nginx` - kind of similar with me, because I want to try new things 😄😄😄. Let's digest about it !!

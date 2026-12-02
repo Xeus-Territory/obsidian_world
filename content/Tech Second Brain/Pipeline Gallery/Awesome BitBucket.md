@@ -5,6 +5,7 @@ tags:
   - bitbucket
   - automation
   - basic-templates
+description: "How to build a first Bitbucket Pipeline that deploys a static frontend to staging and production via SCP, with docs links and a pipelines validator."
 ---
 
 # Introduce BitBucket

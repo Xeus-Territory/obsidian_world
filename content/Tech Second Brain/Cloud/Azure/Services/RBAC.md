@@ -5,6 +5,7 @@ tags:
   - devops
   - azure
   - cloud-services
+description: "Notes on Azure role-based access control: role definitions and assignments, and how Azure RBAC roles differ from Microsoft Entra roles."
 ---
 # RBAC
 

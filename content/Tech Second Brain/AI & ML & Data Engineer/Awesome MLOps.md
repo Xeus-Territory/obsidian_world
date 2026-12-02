@@ -7,6 +7,7 @@ tags:
   - helpful
   - automation
   - system-architecture
+description: "Curated links and notes on MLOps landscape and principles, LLM inference benchmarks, model management and deployment, LLM gateways and vector databases."
 ---
 
 # Generals

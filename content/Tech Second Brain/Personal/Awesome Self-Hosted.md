@@ -5,6 +5,7 @@ tags:
   - architecture
   - devops
   - collections
+description: "Curated links and notes on self-hosting, covering container registries, Git hosting, identity providers, secrets management, storage, tunneling and virtualization."
 ---
 
 ![[thumbnail-awesome-self-hosted.png]]

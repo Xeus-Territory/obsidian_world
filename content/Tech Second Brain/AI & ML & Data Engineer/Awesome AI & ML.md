@@ -6,6 +6,7 @@ tags:
   - awesome
   - usage
   - helpful
+description: "Curated links and notes on AI and ML, covering vector databases, agentic AI, MCP, LLM platforms, labeling tools, papers, blogs and awesome repositories."
 ---
 
 # General
