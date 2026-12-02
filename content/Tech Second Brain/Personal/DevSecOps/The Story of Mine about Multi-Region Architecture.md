@@ -5,6 +5,7 @@ tags:
   - architecture
   - system-architecture
   - high-availability
+description: "Deep dive into multi-region Kubernetes architecture for GPU inference: multi-cluster setup, global load balancing and DNS failover, Virtual Kubelet, HAMi and ExternalDNS."
 ---
 
 ![[meme-long-time-no-see.png|center]]

@@ -3,6 +3,7 @@ tags:
   - fundamentals
   - infosec
 title: Cyber101 Session 2 - Walking An Application
+description: "Session notes on manually reviewing a web application for vulnerabilities using View Source and the browser Inspector, Debugger and Network developer tools."
 ---
 
 > [!quote]

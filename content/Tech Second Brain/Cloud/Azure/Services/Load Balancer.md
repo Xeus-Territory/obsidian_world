@@ -5,6 +5,7 @@ tags:
   - azure
   - devops
   - cloud-services
+description: "Notes on Azure Load Balancer covering public versus internal types, SKUs, and its components: front-end IP, backend pools, health probes and load-balancing rules."
 ---
 # What is Azure Load Balancer ?
 

@@ -3,6 +3,7 @@ title: Cyber101 Session 6 - Top 10 OWASP
 tags:
   - fundamentals
   - infosec
+description: "Session notes on the OWASP Top 10 web risks, with definitions and practicals for injection, broken authentication, sensitive data exposure, XXE and broken access control."
 ---
 
 ## OSWAP Top 10 

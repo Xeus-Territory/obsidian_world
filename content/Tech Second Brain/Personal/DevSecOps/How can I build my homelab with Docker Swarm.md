@@ -6,6 +6,7 @@ tags:
   - usage
   - architecture
   - docker
+description: "How to build a homelab with Docker Swarm, covering manager and worker nodes, stacks, services, networking, creating a swarm cluster and setting up Portainer CE."
 ---
 >[!quote]
 >Hello, Hello @all, welcome back to my new blog. Couple of weeks ago quite busy and enjoyable of myself, I just spend for refresh in holiday and spend a week for my family and friend. So yeah, Let's turn back again once more time, I don't have list of things should be written but yeah I spend a little bit time to restructure my homelab and I learn a couple of things. Let's digest

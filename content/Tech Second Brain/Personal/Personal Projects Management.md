@@ -13,6 +13,7 @@ tags:
   - solutions
   - architecture
   - k8s
+description: "Index of personal DIY projects with progress status, covering the Kubewekend Kubernetes learning series and the W'xOps IDP project, with GitHub and documentation links."
 ---
 
 ![[meme-testing-production.png|center|600]]

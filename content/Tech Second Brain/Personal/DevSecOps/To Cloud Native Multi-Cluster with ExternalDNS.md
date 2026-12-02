@@ -6,6 +6,7 @@ tags:
   - kubernetes
   - system-architecture
   - usage
+description: "Hands-on lab with ExternalDNS and AWS Route 53 for Kubernetes, covering credentials, deployment, and multi-cluster setups with failover and lower latency."
 ---
 
 >[!quote] Surprise! One More for the Year 🎁

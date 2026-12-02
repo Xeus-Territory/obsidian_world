@@ -4,6 +4,7 @@ tags:
   - research
   - makefile
   - for-1st-time
+description: "Beginner notes on Makefiles and GNU Make, covering why to use them, alternatives like CMake and Bazel, syntax, targets, variables, automatic variables and wildcards."
 ---
  *On this topic, It just put a couple things to finding out how we can use `Makefile`. It just a brief tutorials from [Learn Makefiles With the tastiest examples](https://makefiletutorial.com/), Just learn and figure out why want to play with this one and C, C++*
 

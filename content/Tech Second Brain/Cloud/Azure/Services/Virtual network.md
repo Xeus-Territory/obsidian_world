@@ -5,6 +5,7 @@ tags:
   - devops
   - cloud-services
   - azure
+description: "Study notes on Azure Virtual Network: subnets, public and private IPs, NSG and ASG rules, network peering, VPN Gateway, routes, endpoints and Private Links."
 ---
 # Azure Virtual network
 

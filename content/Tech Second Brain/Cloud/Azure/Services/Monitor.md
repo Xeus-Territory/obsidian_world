@@ -5,6 +5,7 @@ tags:
   - azure
   - devops
   - cloud-services
+description: "Study notes on Azure Monitor: metrics and logs, activity log, Log Analytics with KQL, and how metric alerts and log alerts are composed and scoped."
 ---
 # What is Azure Monitor ?
 

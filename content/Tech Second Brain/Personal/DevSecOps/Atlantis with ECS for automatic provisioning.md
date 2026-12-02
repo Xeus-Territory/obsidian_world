@@ -6,6 +6,7 @@ tags:
   - devops
   - tech
   - aws
+description: "Step-by-step guide to running Atlantis on AWS ECS Fargate for GitOps Terraform provisioning, with GitLab webhooks, AWS networking and module configuration."
 ---
 >[!quote]
 >Hi @all, this week is so busy for me, and this about to learn something new about gitops and techniques and tools depend on this concept, and this week I will take a break kubewekend series. Therefore, today we will learn about atlantis - gitops for automatic provisioning your infrastructure. Let's digest !!

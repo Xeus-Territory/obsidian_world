@@ -6,6 +6,7 @@ tags:
   - gitops
   - devops
   - cloud-native
+description: "Curated links and notes on cloud native: GitOps, eBPF, platform engineering, internal developer platforms, software supply chain, and policy and security tools."
 ---
 
 ![[thumbnail-cncf-landscape-v2.png]]

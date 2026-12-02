@@ -6,6 +6,7 @@ tags:
   - k8s
   - platform-engineering
   - devops
+description: "Session notes on the Kubernetes security model: authentication methods, RBAC and other authorization modes, admission policies, and pod security contexts."
 ---
 
 >[!quote]

@@ -6,6 +6,7 @@ tags:
   - azure
   - devops
   - azure-devops
+description: "Step-by-step guide to publishing an Android app with fastlane: Google Play Console setup, code signing with a keystore, Gradle configuration and beta release."
 ---
 
 >[!quote]

@@ -19,3 +19,33 @@ With the assets used by excalidraw of Obsidian world, I want to shout out for th
 - [Excalidraw Icon](https://libraries.excalidraw.com/?theme=light&sort=default)
 
 Go and check about this template at [quartz](https://github.com/jackyzha0/quartz) and reach [quartz - documentation](https://quartz.jzhao.xyz/) to know how get one for yourself
+
+---
+
+## Use this wiki with an AI assistant
+
+Every note in the Tech Second Brain has a **✦ Use with AI** button. Pick the option that fits your assistant.
+
+**Claude or ChatGPT**
+
+Choose **Open in Claude** or **Open in ChatGPT**. A new chat opens with a question about the page. If the box is empty, paste what was copied to your clipboard.
+
+**Any other AI (Gemini, Grok, Perplexity, Copilot, DeepSeek and others)**
+
+1. Click **✦ Use with AI → Copy for another AI**.
+2. Open your assistant and paste.
+3. Your cursor is already after "My question:". Type your question and send.
+
+The copied text includes a short instruction that tells the AI to answer from the page and to say so if the answer is not there.
+
+**Other options**
+
+- **Copy as Markdown**: the page without the instruction, for when you want to write your own prompt.
+- **Download .md**: a file to attach, useful for long notes that are awkward to paste.
+- **Agents and CLIs (Claude Code, Gemini CLI, Cursor)**: tell the agent to fetch `https://wiki.xeusnguyen.xyz/llms.txt`, then the topic file that matches the question. It lists every note and names the topic file that holds it.
+
+**Tips**
+
+- Ask about one note at a time.
+- Very long notes may be cut off by some chatbots. Use Download .md, or ask about one section.
+- This is a personal knowledge base, so double-check commands before you run them.

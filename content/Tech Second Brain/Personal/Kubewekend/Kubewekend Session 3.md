@@ -5,6 +5,7 @@ tags:
   - kubewekend
   - series
   - devops
+description: "Session notes on Kubernetes basics: how deployment evolved to containers, why Kubernetes is needed, and control plane and worker node components."
 ---
 >[!quote]
 >Hi @all, it's me again, btw this week is too boring, so i just sit back and continuous write a next session in `kubewekend` series. This session will discuss and give you some information about `kind` cluster, attach with that we will talk about detailing about architecture of `kubernetes`, `kind` for specific and `kubernetes` for general. One more thing, this session will take you long to read, just feel free to read and enjoy, let's digest now.

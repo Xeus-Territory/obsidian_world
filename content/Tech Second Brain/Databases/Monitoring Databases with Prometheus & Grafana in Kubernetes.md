@@ -6,6 +6,7 @@ tags:
   - monitoring
   - devops
   - k8s
+description: "Hands-on guide to monitoring PostgreSQL, Patroni, MongoDB and OpenSearch on Kubernetes with Prometheus exporters, Helm, Grafana dashboards and alerts."
 ---
 
 >[!quote]

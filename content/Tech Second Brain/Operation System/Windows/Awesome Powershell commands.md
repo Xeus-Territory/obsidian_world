@@ -6,6 +6,7 @@ tags:
   - usage
   - awesome
   - helpful
+description: "Cheatsheet of PowerShell and WSL commands: extracting zips, reclaiming WSL memory, Invoke-WebRequest, file permissions, Hyper-V and common cmdlets."
 ---
 
 ![[icon-powershell.svg|center|400x400]]

@@ -6,6 +6,7 @@ tags:
   - architecture
   - gitops
   - story
+description: "Essay on Internal Developer Platforms and platform engineering in 2026, with an OpenChoreo deep dive: architecture planes, cell-based design, MCP agents and setup."
 ---
 
 > [!quote]

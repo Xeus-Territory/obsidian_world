@@ -5,6 +5,7 @@ tags:
   - admin
   - azure
   - cloud-services
+description: "Notes on Azure Virtual Machines: planning size and storage, connecting, backup and restore, and monitoring with Metrics Explorer and data collection rules."
 ---
 # What is Azure Virtual Machine ?
 

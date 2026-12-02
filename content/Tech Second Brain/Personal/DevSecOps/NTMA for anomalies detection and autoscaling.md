@@ -7,6 +7,7 @@ tags:
   - infosec
   - architecture
   - docker
+description: "Overview of the open-source NTMA project, a highly available system for network traffic monitoring, anomaly detection and auto-scaling, with thesis and slide links."
 ---
 # Why was it gonna released ?
 

@@ -5,6 +5,7 @@ tags:
   - admin
   - azure-devops
   - cloud-services
+description: "Study notes on Azure subscriptions, covering how they organize resources, billing and access, how they link to accounts, and how Azure regions work."
 ---
 # Subscription
 

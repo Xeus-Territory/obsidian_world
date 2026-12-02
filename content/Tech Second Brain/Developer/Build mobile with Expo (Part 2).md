@@ -6,6 +6,7 @@ tags:
   - automation
   - android
   - ios
+description: "How to release an Expo mobile app to the App Store and Google Play with EAS Submit, covering app versions, encryption compliance, App Store Connect API and automation."
 ---
 >[!quote]
 >Hi @all, how is your week ? are u ready for learn something ? In this session, we will go to next session of expo for building mobile application, but in release stuff like artifacts to App Store and Google Play. Now let digesting, and don't turn around

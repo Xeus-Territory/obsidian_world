@@ -6,6 +6,7 @@ tags:
   - helpful
   - whatis
   - awesome
+description: "Curated links and notes on Helm for Kubernetes, covering helm tools and extensions, value priority, template debugging and commands like install and upgrade."
 ---
 
 >[!quote]

@@ -5,6 +5,7 @@ tags:
   - automation
   - github
   - basic-templates
+description: "Curated links and notes on GitHub Actions: docs on contexts, triggers and reusable workflows, plus pipelines for GitHub Pages, Azure SWA and Expo mobile builds."
 ---
 
 # Introduce About Github Action

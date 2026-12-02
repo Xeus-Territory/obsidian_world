@@ -5,6 +5,7 @@ tags:
   - k8s
   - kubewekend
   - usage
+description: "Troubleshooting notes on an RKE2 node with broken networking and Kubernetes DNS, covering firewall conflicts, CoreDNS Corefile, CNI and checksum TX offload."
 ---
 
 >[!quote]

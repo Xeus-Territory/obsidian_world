@@ -5,6 +5,7 @@ tags:
   - automation
   - gitlab
   - unit-test
+description: "Step-by-step guide to running automated tests with Jest in GitLab CI pipelines, including JUnit report artifacts and test results."
 ---
 >[!quote]
 >Hi @all, how is your week? I feel awesome with couple things I learn from a bit podcast, movie and some story when I try talk with my friend. However, I am not ever forgot to write a something for this weekend, so we will learn about integrating automation test with GitLab and see the supportive of GitLab for this stuff. Let's digest !!

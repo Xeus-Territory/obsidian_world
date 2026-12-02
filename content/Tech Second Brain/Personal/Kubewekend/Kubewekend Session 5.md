@@ -5,6 +5,7 @@ tags:
   - devops
   - kubewekend
   - series
+description: "Kubewekend session notes on building a HA Kubernetes cluster: kubelet internals, adding nodes to kind, Cilium CNI kernel issues, and joining VirtualBox workers with kubeadm."
 ---
 >[!quote]
 >Hi @all, again we meet on the Kubewekend, how does your week, buddy? This week will be really excited because I have useful experience to inspecting and practicing with some problems take around `Kind`, the `kernel` to operate `CNI` as cilium, run the add-on worker nodes with create HA cluster after that joining worker to one control plane where we can do some cool things with them. And this week will long week same as previous, but if you want to have adventure, join with me and let's digest

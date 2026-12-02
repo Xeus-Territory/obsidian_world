@@ -5,6 +5,7 @@ tags:
   - "#cloud-services"
   - admin
   - devops
+description: "Notes on Azure DNS concepts: Entra domains, verifying custom domains, public DNS zones, delegating domains and Azure Private DNS zones."
 ---
 # About DNS
 

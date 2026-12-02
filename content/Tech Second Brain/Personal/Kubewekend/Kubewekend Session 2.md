@@ -6,6 +6,7 @@ tags:
   - kubewekend
   - automation
   - devops
+description: "Session notes on provisioning a local Kubernetes kind cluster with Ansible, covering host inventory, kind configuration, running the playbook and validating the cluster."
 ---
 >[!quote]
 >Hi @all, It's me again, BTW session 2 of kubewekend is already publish if you read the currently message, LOL 😄. Today we will learn and practice with `Ansible` and `kind` inside the machine we provision and build in previous session, Read at: [[Kubewekend Session 1]], not long as well, let's digest to new session 🛫

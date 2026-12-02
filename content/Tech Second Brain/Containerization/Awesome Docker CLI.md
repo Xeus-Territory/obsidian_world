@@ -5,6 +5,7 @@ tags:
   - helpful
   - devops
   - usage
+description: "Docker CLI cheat sheet covering install options, run, build, exec, logs, cp, inspect and cleanup commands, plus dangling image and build cache cleanup."
 ---
 
 ![[icon-docker.svg|center|450]]

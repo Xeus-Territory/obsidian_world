@@ -5,6 +5,7 @@ tags:
   - aws
   - devops
   - monitoring
+description: "Overview of the AWS monitoring stack (CloudWatch, X-Ray, CloudTrail) with a practical session on dashboards, alarms and SNS alerts to email and Slack."
 ---
 >[!quote]
 >Hi @all, what sup, how are you going dawg ? Legit insane last two weeks with new decision and more stuff around choosing next path for my career. Honestly, I can comeback a last week but not have much thing to write and kinda lazy as well, so I just finalize little things and turn back, maybe with the last AWS Resources before you have multiple new contents from my blog, let's see. BTW, Today we will learn and research about AWS Monitoring Stack, and how you can get once it for yourself or your product. Let's digest !

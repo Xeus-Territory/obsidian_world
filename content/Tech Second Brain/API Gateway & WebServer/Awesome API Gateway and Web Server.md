@@ -5,6 +5,7 @@ tags:
   - awesome
   - cheatsheet
   - research
+description: "Curated links and notes on API gateways versus web servers, reverse proxies, load balancers, ASGI and WSGI servers, TLS configuration and CORS."
 ---
 
 # Generals

@@ -7,6 +7,7 @@ tags:
   - cicd
   - android
   - ios
+description: "Introduction to building Android and iOS apps with Expo and EAS: creating an example project, building it with EAS Build, and bringing the build into CI."
 ---
 >[!quote]
 >Hi @all, this week is not having special, and I have lot of idea to releasing about multiple topics, but really cool to contributing anything else. Therefore, I try to learn more about mobile, and now we have another way to continue build and distribute mobile application with Expo. Let's digest about that

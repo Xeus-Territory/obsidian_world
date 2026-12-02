@@ -5,6 +5,7 @@ tags:
   - powershell
   - DIY
   - devops
+description: "Notes on a PowerShell script that builds an Azure DevOps agent with .NET Core, pointing to the article on setting up Linux and Windows VMs for Azure Pipelines."
 ---
 
 # Build Azure Agent with .NET Core by Powershell

@@ -6,6 +6,7 @@ tags:
   - command
   - helpful
   - usage
+description: "Cheat sheet of Linux shell commands and pipes, from awk, curl, find, grep, jq, sed and tar to admin tools like chmod, fdisk, iostat, journalctl and lsblk."
 ---
 
 ![[icon-linux.svg|center|450]]

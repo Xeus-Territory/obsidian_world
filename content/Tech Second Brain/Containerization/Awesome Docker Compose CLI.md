@@ -5,6 +5,7 @@ tags:
   - usage
   - helpful
   - devops
+description: "Docker Compose cheat sheet covering install via apt or manual download, basic up and down commands, host and external networks, updating images, and a troubleshooting fix."
 ---
 
 ![[icon-docker-swarm.png|center|500]]

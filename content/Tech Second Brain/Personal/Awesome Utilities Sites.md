@@ -4,6 +4,7 @@ tags:
   - collections
   - helpful
   - awesome
+description: "Curated links and notes on handy utility sites: free IT books, file converters, video downloaders, icons, images, FinOps pricing comparison, entertainment and job hunting."
 ---
 
 ![[meme-blind-choice.png|center]]

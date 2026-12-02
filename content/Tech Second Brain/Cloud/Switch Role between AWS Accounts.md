@@ -6,6 +6,7 @@ tags:
   - cloud-services
   - usage
   - terraform
+description: "How AWS Assume Role lets you switch between accounts in an organization, with a hands-on setup and use of the role in Terraform."
 ---
 
 >[!quote]

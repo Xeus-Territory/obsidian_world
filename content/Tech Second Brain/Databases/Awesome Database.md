@@ -6,6 +6,7 @@ tags:
   - research
   - database
   - awesome
+description: "Curated links and notes on databases: high availability, troubleshooting, migrations, key-value, relational, search and time series engines, and tools."
 ---
 
 # General Repositories and Articles

@@ -6,6 +6,7 @@ tags:
   - usage
   - database
   - elasticsearch
+description: "Curated links and notes on Elasticsearch and OpenSearch: HA cluster setup, heap sizing, snapshots with MinIO and curl commands to list and delete snapshots."
 ---
 
 

@@ -5,6 +5,7 @@ tags:
   - cloud-services
   - devops
   - admin
+description: "Study notes on Azure Storage: Blob, Files, Queue and Table services, storage accounts, replication strategies, access tiers, security and SAS tokens."
 ---
 # Azure Storage
 

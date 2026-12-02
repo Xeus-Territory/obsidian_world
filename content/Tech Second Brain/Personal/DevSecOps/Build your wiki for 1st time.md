@@ -8,6 +8,7 @@ tags:
   - obsidian-md
   - automation
   - blog
+description: "Step-by-step guide to publishing Obsidian notes as a wiki with Quartz v4 and GitHub Pages, with GitHub Actions automating build and release."
 ---
 > [!quote]
 > *Hi @all, Today I and you will learn how way to making your first landing page, automation update and release that with `github-actions`. This will fast, stable, fun and easily managing what you want to release, have a sit and we will start !!!* 😄😄😄

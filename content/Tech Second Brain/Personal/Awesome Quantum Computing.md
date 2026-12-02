@@ -4,6 +4,7 @@ tags:
   - awesome
   - usage
   - collections
+description: "Curated links and notes on quantum computing: articles on quantum and cybersecurity, plus repositories for Qiskit, PennyLane, OpenQASM and quantum-safe cryptography."
 ---
 
 ![[thumbnail-quantum-computing.png]]

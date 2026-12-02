@@ -5,6 +5,7 @@ tags:
   - usage
   - helpful
   - awesome
+description: "Curated links and notes on Kubernetes walkthroughs: manifest examples, kubectl hands-on tasks, metrics-server, health probes, node scheduling with affinity, and Q&A."
 ---
 
 ![[thumbnail-kubernetes-interfaces.png]]

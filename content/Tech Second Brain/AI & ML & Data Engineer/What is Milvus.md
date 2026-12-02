@@ -5,6 +5,7 @@ tags:
   - vector-database
   - research
   - whatis
+description: "Learning notes on vector databases and Milvus, covering its four-layer architecture and how data insertion, index building and queries work."
 ---
 
 >[!quote]

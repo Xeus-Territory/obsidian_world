@@ -6,6 +6,7 @@ tags:
   - series
   - kubewekend
   - automation
+description: "Session notes on automating VM provisioning with Vagrant for a Kubernetes lab: fundamentals, workflow, a Vagrantfile, and commands like destroy, provision, halt and ssh."
 ---
 >[!quote]
 >Hi @all, How are you going, great huh 👐. Graceful and especially to announcing about `kubewekend` - new series of mine, which one to give me and you opportunities to learn about new technologies, the way to bring you near `kubernetes` and more a lot of things pick a up around `devops`, `networking`, `devsecops`,`pipelines` and moreover. And today, the first session, let dive deeper into way for setup the VM on your host, I mean how can we automate provisioning to create your machine with `vagrant`, that is factor to doing a lot of stuff when you want to operate something in your host, especially `kubernetes`. Not wait to long, let's digest 😄

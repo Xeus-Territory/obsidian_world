@@ -5,6 +5,7 @@ tags:
   - automation
   - azure
   - basic-templates
+description: "Curated links and notes on Azure Pipelines: YAML references, deploying React to Azure Static Web Apps, React Native CI/CD, container builds and troubleshooting."
 ---
 
 # Introduce Azure Pipelines

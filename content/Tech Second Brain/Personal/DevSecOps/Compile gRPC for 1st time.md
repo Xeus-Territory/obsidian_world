@@ -6,6 +6,7 @@ tags:
   - DIY
   - cmake
   - for-1st-time
+description: "How to compile gRPC for C++ for the first time, moving from Makefile pain to CMake, with setup tips, a CMake project and compile steps."
 ---
 *So like the previous topic - [[Play with Makefile for 1st time]], I hope you and me can produce the makefile for helping compile `C++` project, especially gRPC - pretty hard when work with `C++` than others language. So take a look and maybe we will learn about `CMake`. I' dunno but I will try* 🙌🙌🙌
 

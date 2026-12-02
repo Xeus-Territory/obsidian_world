@@ -5,6 +5,7 @@ tags:
   - k8s
   - series
   - kubewekend
+description: "Session notes on eBPF and how to install and use Cilium and Hubble for networking and observability in Kubernetes clusters."
 ---
 >[!quote]
 >Hi @all, do you have a great week, huh ? This weekend will become more interested in learning with `eBPF`, practice with `cilium` and `hubble`, one of most huge platforms to control and managing whole progress inside network of `Kubernetes` clusters. Are you ready, mate, let's digest !!

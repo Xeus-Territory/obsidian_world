@@ -3,6 +3,7 @@ title: Server Site Template Injection (SSTI)
 tags:
   - fundamentals
   - infosec
+description: "Explains Server-Side Template Injection: how to detect, identify and exploit it in Jinja2, PHP and Java, and how to prevent it, in English and Vietnamese."
 ---
 
 >[!question]

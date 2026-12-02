@@ -6,6 +6,7 @@ tags:
   - digital-ocean
   - cloud-services
   - helpful
+description: "Guide to deploying an application quickly with containers on Azure (Container Apps, Container Instances, App Service), AWS ECS and Digital Ocean App Platform."
 ---
 >[!quote]
 >So hi @all, It's me again and long time no see, just have a quick break for vacation on last week. Back to back, today I will provide you the way to deploy your application, how the fast way the cloud service can help you serve this problems ? Let digest about ☕☕

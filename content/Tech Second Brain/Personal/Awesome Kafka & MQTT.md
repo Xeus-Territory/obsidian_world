@@ -5,6 +5,7 @@ tags:
   - devops
   - tools
   - collections
+description: "Curated links and notes on Apache Kafka and MQTT: awesome lists, Kafka vs RabbitMQ articles, KRaft, CLI usage, consumer groups, Kafka UIs and alternatives."
 ---
 
 ![[thumbnail-kafka-arch.png]]

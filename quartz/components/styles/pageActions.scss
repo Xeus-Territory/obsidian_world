@@ -1,0 +1,178 @@
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin: 0.6rem 0 1rem;
+  // reserve the row's height up front so nothing shifts when the page settles
+  min-height: 2.1rem;
+
+  // the one visible button: accent outline, sparkle icon, soft glow on hover
+  & .page-actions-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--secondary);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--secondary) 8%, var(--light));
+    color: var(--secondary);
+    cursor: pointer;
+    transition:
+      background 0.15s ease,
+      box-shadow 0.15s ease,
+      transform 0.15s ease;
+
+    &::before {
+      content: "✦";
+      font-size: 0.95em;
+    }
+
+    & > span {
+      font-size: 0.7em;
+      transition: transform 0.15s ease;
+    }
+
+    &:hover {
+      background: color-mix(in srgb, var(--secondary) 16%, var(--light));
+      box-shadow: 0 2px 10px color-mix(in srgb, var(--secondary) 28%, transparent);
+      transform: translateY(-1px);
+    }
+
+    &[aria-expanded="true"] {
+      background: var(--secondary);
+      color: var(--light);
+
+      & > span {
+        transform: rotate(180deg);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--secondary);
+      outline-offset: 2px;
+    }
+  }
+
+  // feedback text sits to the left of the right-aligned button
+  & > .page-actions-status {
+    order: -1;
+    font-size: 0.8rem;
+    color: var(--gray);
+  }
+
+  & .page-actions-menu-wrap {
+    position: relative;
+  }
+
+  & .page-actions-menu {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    right: 0; // open leftwards so the menu stays inside the page
+    z-index: 10;
+    min-width: 13rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.3rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 12px;
+    background: var(--light);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    animation: page-actions-pop 0.14s ease-out;
+
+    &[hidden] {
+      display: none;
+    }
+
+    & > button,
+    & > a {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font: inherit;
+      font-size: 0.85rem;
+      text-align: left;
+      padding: 0.5rem 0.65rem;
+      border: 0;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--darkgray);
+      text-decoration: none;
+      cursor: pointer;
+
+      // small icon per action, drawn with plain glyphs (no extra assets)
+      &::before {
+        width: 1.3rem;
+        text-align: center;
+        color: var(--secondary);
+        font-size: 0.95rem;
+      }
+      &[data-action="copy"]::before {
+        content: "⧉";
+      }
+      &[data-action="copy-prompt"]::before {
+        content: "✎";
+      }
+      &[data-action="download"]::before {
+        content: "↓";
+      }
+      &[data-action="open"]::before {
+        content: "↗";
+      }
+      // a thin divider between the local actions and the "open in" links
+      &[data-action="open"]:first-of-type,
+      &[data-action="download"] + a {
+        margin-top: 0.25rem;
+        position: relative;
+
+        &::after {
+          content: "";
+          position: absolute;
+          top: -0.2rem;
+          left: 0.5rem;
+          right: 0.5rem;
+          border-top: 1px solid var(--lightgray);
+        }
+      }
+
+      &:hover,
+      &:focus-visible {
+        background: color-mix(in srgb, var(--secondary) 12%, var(--light));
+        color: var(--dark);
+        outline: none;
+      }
+    }
+  }
+}
+
+@keyframes page-actions-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-actions .page-actions-toggle,
+  .page-actions .page-actions-menu {
+    transition: none;
+    animation: none;
+  }
+}
+
+// Quartz copies every `.popover-hint` block (this row lives in one) into link-hover previews
+.popover .page-actions {
+  display: none;
+}
+
+@media print {
+  .page-actions {
+    display: none;
+  }
+}

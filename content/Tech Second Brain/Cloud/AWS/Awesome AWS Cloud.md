@@ -6,6 +6,7 @@ tags:
   - cloud-services
   - aws
   - awesome
+description: "Curated links and notes on AWS, covering architecture guides, repositories, networking, security, observability, troubleshooting and AWS CLI S3 commands."
 ---
 
 ![[thumbnail-aws.png]]

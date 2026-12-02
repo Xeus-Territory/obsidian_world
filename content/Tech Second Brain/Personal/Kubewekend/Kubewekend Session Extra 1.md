@@ -6,6 +6,7 @@ tags:
   - usage
   - storage
   - kubewekend
+description: "Session notes on Longhorn storage in Kubernetes: architecture, NFS, RDMA and iSCSI networking, and a hands-on install with an NFS setup."
 ---
 >[!quote]
 >Hi @all, after one week in my new job, I feel much better and am now back and continuing to learn and do my best. During this time, I spent a lot of time learning about and working with the new storage technology `Longhorn` to build new things with this platform, so I want to write and share my experience setting it up and working with it. Don't worry; we'll start right now. Let's begin.

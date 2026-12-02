@@ -5,6 +5,7 @@ tags:
   - devops
   - docker
   - collections
+description: "Curated links and notes on Docker and containers: runtimes, CNI and CRI, OCI, security tools, linters, Dockerfile examples and Docker-in-Docker network issues."
 ---
 
 # Docker & Containerization

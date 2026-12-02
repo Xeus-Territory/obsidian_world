@@ -5,6 +5,7 @@ tags:
   - provisioning
   - system-architecture
   - usage
+description: "Curated links and notes on Vagrant: plugins such as vagrant-libvirt, box templates like bento, cloud images, a standard Vagrantfile, SSH fixes and OVA conversion."
 ---
 
 ![[thumbnail-vagrant-general.png]]

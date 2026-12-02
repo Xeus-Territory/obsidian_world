@@ -7,6 +7,7 @@ tags:
   - devops
   - helpful
   - usage
+description: "Step-by-step guide to building Android apps from the command line without Android Studio, installing Java, the Android command-line tools, SDK packages and Gradle."
 ---
 
 >[!quote]

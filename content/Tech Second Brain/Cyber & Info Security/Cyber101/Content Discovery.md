@@ -3,6 +3,7 @@ title: Cyber101 Session 4 - Content Discovery
 tags:
   - fundamentals
   - infosec
+description: "Session notes on web content discovery: manual checks like robots.txt and sitemap, OSINT with Google dorking and Wayback Machine, and automated tools."
 ---
 # What is content discovery?
 

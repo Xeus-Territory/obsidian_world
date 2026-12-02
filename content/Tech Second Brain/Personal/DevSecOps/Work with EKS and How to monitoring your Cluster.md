@@ -6,6 +6,7 @@ tags:
   - monitoring
   - aws
   - cloud-services
+description: "How to authenticate to Amazon EKS with IAM access entries and monitor the cluster with CloudWatch and Container Insights agents for metrics and logs."
 ---
 >[!quote]
 >Hi @all, I back after previous week spend for couple stuff of myself, recover and love 😄. How is your holiday?, it's starting right, I hope you have good time with family and enjoy your holiday. Today, I think that one is the last article about technologies before new year, cuz I want to spend next week for recap session, so enjoy the topics today. In today session, we will learn how can you work with EKS and implement for your cluster once monitoring stack. Let's digest

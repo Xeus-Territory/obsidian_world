@@ -5,6 +5,7 @@ tags:
   - gitlab
   - usage
   - automation
+description: "Guide to GitLab Runner: how it is configured and registered, spinning up a self-hosted runner, executors, and using the cache to speed up CI jobs."
 ---
 
 >[!quote]

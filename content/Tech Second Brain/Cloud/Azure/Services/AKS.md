@@ -5,6 +5,7 @@ tags:
   - devops
   - azure
   - cloud-services
+description: "Notes on Azure Kubernetes Service covering node resource reservations, node pools, workloads, storage, networking, pricing, autoscaling, OS patching and versioning."
 ---
 # Resource reservations
 

@@ -5,6 +5,7 @@ tags:
   - admin
   - azure
   - cloud-services
+description: "Notes on keeping Azure virtual machines available using availability sets, availability zones, horizontal versus vertical scaling and virtual machine scale sets."
 ---
 # Reason why your VM failures ?
 

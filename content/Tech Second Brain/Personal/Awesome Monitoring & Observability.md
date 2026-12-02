@@ -6,6 +6,7 @@ tags:
   - usage
   - awesome
   - collections
+description: "Curated links and notes on monitoring and observability, covering APM, alerting, uptime and GPU monitoring, exporters, Prometheus and Grafana dashboards for databases."
 ---
 
 ![[icon-grafana.png]]

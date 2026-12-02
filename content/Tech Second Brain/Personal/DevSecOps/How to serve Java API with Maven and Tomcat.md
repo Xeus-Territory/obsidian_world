@@ -5,6 +5,7 @@ tags:
   - java
   - webserver
   - usage
+description: "How to build and serve a Java API with Maven and Apache Tomcat, including a comparison of Java build tools and web servers and a Docker setup for Tomcat."
 ---
 >[!quote]
 >Hi @all, it's me again, long time no see, how is your new year? Let's kickoff a bit energy with simple trying from my site with new technology and methodology to build and serve Java API with couple of tools, such as Maven, Tomcat and see how it work. Now, let's digest for first blog of 2025

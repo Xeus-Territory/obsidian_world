@@ -5,6 +5,7 @@ tags:
   - devops
   - azure
   - cloud-services
+description: "Study notes on Azure App Service: plans and pricing tiers, scale up and out, CI/CD, deployment slots, security, backup and restore, and monitoring."
 ---
 # What App Service Plans ?
 

@@ -6,6 +6,7 @@ tags:
   - architecture
   - research
   - blog
+description: "Explains continuous profiling and how to set up Grafana Pyroscope, integrate it with Grafana and profile applications for CPU and memory issues."
 ---
 >[!quote]
 >Hi @all, It's me again, so what for doing today ? I want to talk about new ways to monitoring application but deepest into `memory` `cpu` `process` and more about the resources used by them when we interact with `Web-App` or `API`. Let's me explain that

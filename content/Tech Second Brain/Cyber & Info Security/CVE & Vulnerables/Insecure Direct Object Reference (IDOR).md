@@ -3,6 +3,7 @@ title: Insecure Direct Object Reference (IDOR)
 tags:
   - fundamentals
   - infosec
+description: "Explains Insecure Direct Object Reference (IDOR) access control flaws, how to find them in encoded, hashed and unpredictable IDs, bug bounty tips and a PortSwigger lab."
 ---
 
 >[!info]

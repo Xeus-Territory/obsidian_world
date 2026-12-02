@@ -6,6 +6,7 @@ tags:
   - kubernetes
   - usage
   - monitoring
+description: "Session notes and hands-on lab for a Kubernetes monitoring stack: kube-prometheus-stack, Loki, Tempo, Pyroscope and Grafana Alloy combined into LGTM."
 ---
 
 >[!quote]

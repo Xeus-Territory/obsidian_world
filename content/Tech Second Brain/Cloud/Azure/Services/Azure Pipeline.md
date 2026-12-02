@@ -6,6 +6,7 @@ tags:
   - azure
   - azure-devops
   - automation
+description: "Overview of Azure Pipelines for CI/CD, covering YAML versus classic pipelines, agents, environments with approvals and checks, and library variables."
 ---
 # About the Azure pipeline
 

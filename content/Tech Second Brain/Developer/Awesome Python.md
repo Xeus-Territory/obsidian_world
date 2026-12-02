@@ -4,6 +4,7 @@ tags:
   - awesome
   - developer
   - usage
+description: "Curated links and notes on Python: installing Python 3 and pip on Linux, venv virtual environments, specific PyTorch versions, awesome repositories and package management."
 ---
 
 # Python3, Pip and Common usage

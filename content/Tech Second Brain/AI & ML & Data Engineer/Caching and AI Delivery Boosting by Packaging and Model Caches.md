@@ -6,6 +6,7 @@ tags:
   - usage
   - architecture
   - ai
+description: "How to speed up CI and AI model delivery with dependency caches for pip, Poetry, npm, yarn and pnpm, plus an init script pulling models from MLflow or Hive."
 ---
 
 >[!quote]

@@ -6,6 +6,7 @@ tags:
   - cheatsheet
   - research
   - awesome
+description: "Curated links and notes for developers: code snippet repos, blogs, developer tips, regex, compilers, dev tools, static site generators, and language-specific tooling."
 ---
 
 

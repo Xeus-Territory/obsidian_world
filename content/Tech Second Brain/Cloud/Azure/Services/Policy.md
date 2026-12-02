@@ -5,6 +5,7 @@ tags:
   - azure
   - cloud-services
   - devops
+description: "Study notes on Azure Policy: creating policy and initiative definitions, scoping them, checking compliance, and organizing subscriptions with management groups."
 ---
 # Policy
 

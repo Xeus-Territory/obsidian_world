@@ -6,6 +6,7 @@ tags:
   - myself
   - DIY
   - ctf
+description: "Curated links and notes on this wiki's own blog series: AWS and Azure services, DevOps 101, DIY projects, Kubernetes, databases, infosec and weekly digests."
 ---
 
 ![[meme-winner-everywhere.png|center]]

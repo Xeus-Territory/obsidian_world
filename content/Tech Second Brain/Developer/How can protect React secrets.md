@@ -5,6 +5,7 @@ tags:
   - devops
   - helpful
   - cheatsheet
+description: "How to keep React and Vite environment secrets from leaking into the browser bundle when building containers, using envsubst and other approaches."
 ---
 
 >[!quote]

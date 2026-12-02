@@ -4,6 +4,7 @@ tags:
   - data-engineer
   - data-lakehouse
   - usage
+description: "Walkthrough of building a first data lakehouse with Spark and Apache Polaris, covering table formats, metadata catalogs and deploying Polaris on Kubernetes."
 ---
 
 >[!quote]

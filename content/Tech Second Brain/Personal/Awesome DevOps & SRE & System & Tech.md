@@ -5,6 +5,7 @@ tags:
   - devops
   - cloud-services
   - awesome
+description: "Curated links and notes on DevOps, SRE and general tech: awesome lists, blogs, YouTube channels, cloud calculators, CI/CD, IaC, and SSL and DNS tools."
 ---
 
 

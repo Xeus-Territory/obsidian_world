@@ -5,6 +5,7 @@ tags:
   - DIY
   - developer
   - architecture
+description: "Walkthrough of serverless architecture patterns, including AI and LLM serving, and a DIY chatbot built on Cloudflare Workers and D1 with a Zalo chatbot platform."
 ---
 
 ![[meme-long-time-no-see.png|center]]

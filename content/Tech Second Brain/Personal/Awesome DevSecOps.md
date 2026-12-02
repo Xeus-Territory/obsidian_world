@@ -5,6 +5,7 @@ tags:
   - collections
   - awesome
   - usage
+description: "Curated links and notes on DevSecOps: landscape and maturity models, SAST, DAST, dependency checks, software supply chain security and vulnerability platforms."
 ---
 
 ![[thumbnail-devsecops.png]]

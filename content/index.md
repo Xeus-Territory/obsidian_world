@@ -3,6 +3,7 @@ title: The XeusNguyen's World
 tags:
   - myself
   - xeusnguyen
+description: "The short summary and information about me (Xeus Nguyen) and my second world."
 ---
 
 <div align="center">
@@ -23,7 +24,7 @@ Find more information about my work below
 2. ⚔️ [[Personal Projects Management|Personal DIY Projects Management]]
 3. 🏢 [[All Projects|Awesome My Projects]]
 4. 🔱 [DevOps/MLOps/DevSecOps - XeusNguyen's CV](https://drive.google.com/file/d/1zPTU8YO8Mj1if7PMwAOb1CkzfH8Ss1KA/view?usp=sharing)
-5. 📨 Contact for work: [xeusnguyen@gmail.com](mailto:xeusnguyen@gmail.com) or [xeusnguyen@wxops.cloud](mailto:xeusnguyen@wxops.cloud)
+5. 📨 Contact for work: [xeusnguyen@gmail.com](mailto:xeusnguyen@gmail.com)
 
 >[!quote]
 >After KubeCon 2026, I think the great oppourtunity for me to figure out what next and publish the concept and gather idea from the community to continuous convey with my passionate. Therefore, I will made the decision for publish W'xOps IDP all, let this production has own path to keep development spirit. Source Code will be available next couple of days and if any question to made, or demo (will be available soon) to hand-on, please don't hesitage and connect with me via social channel in footer, or talk to me at here [W'xOps - Talk to the Maintainer](https://www.wxops.cloud/demo/)

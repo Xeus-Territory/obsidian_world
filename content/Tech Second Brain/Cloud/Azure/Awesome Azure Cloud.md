@@ -6,6 +6,7 @@ tags:
   - azure
   - cloud-services
   - awesome
+description: "Curated links and notes on Azure cloud: architecture guidance, community blogs, documentation, plus Azure CLI snippets for az vm, az acr and az containerapp."
 ---
 
 
