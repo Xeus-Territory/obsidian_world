@@ -26,6 +26,13 @@ export const defaultContentPageLayout: PageLayout = {
     Component.ArticleTitle(),
     Component.ContentMeta(),
     Component.TagList(),
+    // Copy / Download / Open-in-AI buttons. Scope + switches: quartz/util/aiAccess.ts
+    // (per note: `ai-actions: false` in frontmatter hides the row)
+    Component.PageActions({
+      enabled: true,
+      include: ["Tech-Second-Brain"],
+      openIn: ["claude", "chatgpt"],
+    }),
     Component.Lightbox(),
   ],
   left: [

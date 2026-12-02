@@ -75,6 +75,15 @@ const config: QuartzConfig = {
         enableSiteMap: true,
         enableRSS: true,
       }),
+      // AI-friendly files: /llms.txt (index) and /llms-<topic>.txt (markdown bundles).
+      // Scope and switches: see quartz/util/aiAccess.ts. Per note: `llms: false` in frontmatter.
+      Plugin.LlmsTxt({
+        enabled: true,
+        include: ["Tech-Second-Brain"],
+        exclude: [],
+        summary:
+          "A personal tech second brain: curated link collections ('Awesome' lists), how-to guides and learning notes on DevOps, Kubernetes, cloud, security and AI/ML.",
+      }),
       Plugin.Assets(),
       Plugin.Static(),
       Plugin.NotFoundPage(),
