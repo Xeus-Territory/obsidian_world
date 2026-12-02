@@ -8,7 +8,7 @@ const SLUGS = [
   "Tech-Second-Brain/Containerization/Awesome-Helm",
   "Tech-Second-Brain/Containerization/Awesome-Kubernetes",
   "Tech-Second-Brain/Operation-System/Linux/Awesome-Linux-Troubleshoot",
-  "Tech-Second-Brain/AI--and--ML--and--Data-Engineer/Awesome-AI--and--ML",
+  "Tech-Second-Brain/AI--and--ML--and--Data-Engineer/Awesome-AI--and--ML--and--Agentic",
   "Tech-Second-Brain/Cloud/Notes",
   "Tech-Second-Brain/Cloud/AWS/Notes",
   "Tech-Second-Brain/Personal/Kubewekend/Kubewekend-Session-1",
@@ -50,7 +50,7 @@ describe("createResolver", () => {
   test("bare name, any case, with spaces and ampersands", () => {
     assert.strictEqual(resolve("Awesome Helm"), SLUGS[1])
     assert.strictEqual(resolve("awesome helm"), SLUGS[1])
-    assert.strictEqual(resolve("Awesome AI & ML"), SLUGS[4])
+    assert.strictEqual(resolve("Awesome AI & ML & Agentic"), SLUGS[4])
   })
   test("path-qualified name must match the slug tail", () => {
     assert.strictEqual(resolve("Containerization/Awesome Helm"), SLUGS[1])
@@ -87,8 +87,8 @@ describe("wikilinks", () => {
 
   test("slugs with & come out as --and--", () => {
     assert.ok(
-      run("[[Awesome AI & ML]]").markdown.includes(
-        "AI--and--ML--and--Data-Engineer/Awesome-AI--and--ML",
+      run("[[Awesome AI & ML & Agentic]]").markdown.includes(
+        "AI--and--ML--and--Data-Engineer/Awesome-AI--and--ML--and--Agentic",
       ),
     )
   })

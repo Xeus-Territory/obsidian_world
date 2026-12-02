@@ -1389,7 +1389,7 @@ That's why you should make the checklist about DNS for your RKE2 or any selfhost
 	kubectl rollout restart deployment -n kube-system rke2-coredns-rke2-coredns
 	```
 
-- **(Option - 2)**, Re apply your RKE2 with new version `kernel` via APT. Read more at [[Awesome Linux Troubleshoot#Update Ubuntu new version|Update Ubuntu new version]]
+- **(Option - 2)**, Re apply your RKE2 with new version `kernel` via APT. Read more at [[Awesome Linux Troubleshoot#Upgrade your kernel]]
 - **(Option - 3)** The Checksum TX is acutally problem, because I really ware this problem related to Ubuntu Server 20.04 with Calico or Flannel CNI, so it's up to you for try and test but the temporary solution because when your machine reboot, it will restore to default configuration. In the best way, you can write the script and apply it as `systemd` in your system like [Medium - Resolving Flannel-Related DNS and Metrics Server Issues in RKE2 Kubernetes on Ubuntu 22.04](https://medium.com/@ozkanpoyrazoglu/resolving-flannel-related-dns-and-metrics-server-issues-in-rke2-kubernetes-on-ubuntu-22-04-7feb5fb21a14)
 
 # Kubernetes Multi-Cluster Approach and Strategy Matrix

@@ -22,14 +22,21 @@ description: "Curated links and notes on system architecture: scalability patter
 - [startpack](https://github.com/tldr-devops/startpack): Selfhosted tech starter pack for development of new project or startup
 - [system-design-101](https://github.com/ByteByteGoHq/system-design-101): Explain complex systems using visuals and simple terms. Help you prepare for system design interviews
 - [system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
-## For Designing System Architecture
+## Diagram Design
 
 - [Brainboard](https://www.brainboard.co/) : An AI driven platform to visually design, generate terraform code and manage cloud infrastructure, collaboratively 🌟 **(Recommended)**
 - [Cloudairy](https://cloudairy.com/) : **Cloudchart** is a cloud focused diagram tool designed to help you easily map out cloud infrastructures
 - [diagrams](https://github.com/mingrammer/diagrams): 🎨 Diagram as Code for prototyping cloud system architectures
 - [Draw.io](https://app.diagrams.net/): Flowchart Maker and Online Diagram Software 🌟 **(Recommended)**
 - [Excalidraw](https://excalidraw.com/): Hand-drawn look & feel - Collaborative - Secure 🌟 **(Recommended)**
-- [KubeDiagrams](https://github.com/philippemerle/KubeDiagrams): Generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, helmfiles, and actual cluster state
+## Automation Diagram and Scripts
+
+- [d2](https://github.com/d2lang/d2): D2 is a modern diagram scripting language that turns text to diagrams. 🌟 **(Recommended)**
+- [vhs](https://github.com/charmbracelet/vhs): Your CLI home video recorder 🌟 **(Recommended)**
+- [asciinema](https://github.com/asciinema/asciinema): Terminal session recorder, streamer and player 📹
+- [mermaid](https://github.com/mermaid-js/mermaid): Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown 🌟 **(Recommended)**
+- [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph): Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns.
+- [archify](https://github.com/tt-a1i/archify): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 # Documentations & Articles
 
 ![[meme-blind-choice.png|center]]

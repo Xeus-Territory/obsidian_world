@@ -10,6 +10,7 @@ tags:
   - blog
 description: "Step-by-step guide to publishing Obsidian notes as a wiki with Quartz v4 and GitHub Pages, with GitHub Actions automating build and release."
 ---
+
 > [!quote]
 > *Hi @all, Today I and you will learn how way to making your first landing page, automation update and release that with `github-actions`. This will fast, stable, fun and easily managing what you want to release, have a sit and we will start !!!* 😄😄😄
 # Find out the target - Reason why you need this
@@ -175,7 +176,7 @@ Example the `content` folder will include two file, `index.md home.md`
 ## This is the markdown home
 ```
 
-After create that you just download package and compile your published, when compile the Quartz 4.0 requires **at least [Node](https://nodejs.org/) v18.14** and `npm` v9.3.1 to function correctly. So make sure you have and If not, Check [[Install NVM in Zsh or Bash|this link]] for install `node` `npm` via `nvm`
+After create that you just download package and compile your published, when compile the Quartz 4.0 requires **at least [Node](https://nodejs.org/) v18.14** and `npm` v9.3.1 to function correctly. So make sure you have and If not, Check [[Awesome Linux profile#Install programming language for ZSH]] for install `node` `npm` via `nvm`
 
 ```bash
 # Install the package with currently node module

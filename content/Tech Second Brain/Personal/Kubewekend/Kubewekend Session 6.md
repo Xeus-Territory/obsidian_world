@@ -7,6 +7,7 @@ tags:
   - devops
 description: "Session notes on Kubernetes storage with the CSI concept, dynamic provisioning, and installing Ceph with Rook to mount and attach RBD volumes in a lab cluster."
 ---
+
 >[!quote]
 >Hi @all, I have excited to bring `kubewekend` back to this weekend, more stuff need to tackle but not for this weekend. In this weekend, we will learn and figure more about storage inside kubernetes cluster, how you can provide one of these, ceph - opensource with really cool stuff and background for us digest. Not long for wait, back to `kubewekend`
 

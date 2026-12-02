@@ -8,6 +8,7 @@ tags:
   - gitlab
 description: "Step-by-step guide to enabling AWS SSO (IAM Identity Center) with a Terraform module published to a self-hosted GitLab module registry via a pipeline."
 ---
+
 >[!quote]
 >Hi @all, how are you going ? Mess up, and not have mood to write anything because kind of stuff in social life. But as you can see, I must to do for probably myself to continuous contribute, so here I am. Today, I want to guide you about how we can implement own Terraform for yourself, distribute and see what how far you adapt with that for project. Let's digest with target AWS SSO
 
@@ -933,7 +934,7 @@ variables:
   TERRAFORM_MODULE_SYSTEM: aws
 ```
 
-See, that look is very easily because whole step is writing from `template` of gitlab, you can find out the method to handle that via [[Awesome GitLabCI#For optimize pipeline, and easily reuse by other repo|Use template with GitlabCI]] blog. The list of steps write inside these file (Take a look)
+See, that look is very easily because whole step is writing from `template` of gitlab, you can find out the method to handle that via [[Awesome GitLabCI#For optimize pipeline, and easily reuse by other repository]] blog. The list of steps write inside these file (Take a look)
 
 - [`Terraform-Module.gitlab-ci.yml`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/Terraform-Module.gitlab-ci.yml)
 - [`Terraform/Module-Base.gitlab-ci.yml`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/Terraform/Module-Base.gitlab-ci.yml)

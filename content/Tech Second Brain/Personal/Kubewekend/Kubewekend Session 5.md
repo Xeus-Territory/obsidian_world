@@ -7,6 +7,7 @@ tags:
   - series
 description: "Kubewekend session notes on building a HA Kubernetes cluster: kubelet internals, adding nodes to kind, Cilium CNI kernel issues, and joining VirtualBox workers with kubeadm."
 ---
+
 >[!quote]
 >Hi @all, again we meet on the Kubewekend, how does your week, buddy? This week will be really excited because I have useful experience to inspecting and practicing with some problems take around `Kind`, the `kernel` to operate `CNI` as cilium, run the add-on worker nodes with create HA cluster after that joining worker to one control plane where we can do some cool things with them. And this week will long week same as previous, but if you want to have adventure, join with me and let's digest
 
@@ -49,7 +50,7 @@ When you dive into `kubelet` as command this one run, you can see where configur
 ```
 
 >[!info]
->If you want to figure out why we can create service, please give time take the look another blog of mine at [[Setup Cadvisor]]
+>If you want to figure out why we can create service, please give time take the look another blog of mine at [[Awesome Linux Shell scripts#Cadvisor]]
 
 Back to `kubelet`, this one have some characteristic to concern about
 - **As least one worker node will run inside control plane** if you not define another  one, that why we have `kubelet` inside `control-plane` image
@@ -309,7 +310,7 @@ Try one more again about add worker node, and not yet expand resources doesn't h
 >- Risk: Install new kernel inside your `vagrant` host, need to make sure you know are you doing
 >- Safe: Update a new version Ubuntu for `vagrant` host to receive a compatible version of `kernel`
 
-So following the safe option, I choose upgrade Ubuntu to new version 20.04 --> 22.04 and received new version kernel from `5.4.0-189-generic` to `5.15.0-116-generic`. Read more at [[Awesome Linux Shell commands#Update Ubuntu new version|Update Ubuntu new version]]
+So following the safe option, I choose upgrade Ubuntu to new version 20.04 --> 22.04 and received new version kernel from `5.4.0-189-generic` to `5.15.0-116-generic`. Read more at [[Awesome Linux Troubleshoot#Upgrade your kernel]]
 
 ![[Pasted image 20240723163838.png]]
 
@@ -321,7 +322,7 @@ So following the safe option, I choose upgrade Ubuntu to new version 20.04 --> 2
 As you can see, you need to use `kernel` over 5.10 version to valid run the `cilium` maybe on latest version, so that why we need upgrade kernel
 
 >[!info]
->Follow the [[Awesome Linux Shell commands#Update Ubuntu new version|Update Ubuntu new version]], to understand technique to upgrade your kernel version and `kubewekend` cluster on Ubuntu 20.04
+>Follow the [[Awesome Linux Troubleshoot#Upgrade your kernel]], to understand technique to upgrade your kernel version and `kubewekend` cluster on Ubuntu 20.04
 
 >[!quote]
 >It can be upgrade to kernel `5.15.0-116-generic` with not need to update the version to **Ubuntu 22.04**, but for sure you can test both of methodologies.

@@ -30,8 +30,6 @@ description: "Curated links and notes for developers: code snippet repos, blogs,
 - [Medium - Level Up Coding](https://levelup.gitconnected.com/): Learn and stitch with new things as Developer 🌟 **(Recommended)**
 - [Medium - Toward Dev](https://towardsdev.com/): Where Software Developers Share Programming Ideas, Concepts & Stories. 🌟 **(Recommended)**
 - [Medium - Yang Zhou](https://yangzhou1993.medium.com/): Full Stack developer share about tech article around Python, Javascript
-- [Morioh](https://morioh.com/): Social Network for Programmers and Developers
-- [programmerCave](https://programmercave.com/) : Algorithm, Tech and more about reliable usage of this technic
 ## Developer Tips
 
 - [Medium - Most Common 10 RabbitMQ Mistakes and How to Avoid Them](https://blog.devgenius.io/most-common-10-rabbitmq-mistakes-and-how-to-avoid-them-f4b74af5885d)

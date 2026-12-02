@@ -13,10 +13,12 @@ description: "The short summary and information about me (Xeus Nguyen) and my se
 
 ![[icon-legacy-figure-xeusnguyen.png|center|800]]
 
-> [!quote] 
->Yo wassup y'all guys, I am Xeus Nguyen and I am on my journey to find myself to spark new idea, create new value and live the best moments for my youth, as DevOps Engineer, as Contributor for Technologies
+![[thumbnail-wxops-idp.png]]
+
+> [!quote] About myself
+>Yo wassup y'all guys, I am Xeus Nguyen, or Nghia Nguyen. I am on my journey to find myself to spark new idea, create new value and live the best moments for my youth, as Product Owner of several project in W'xOps IDP, Platform Engineer, DevOps Engineer, and as Contributor for Technologies
 > 
->"In another way, I am also work as Tech Blogger, author of `@kubewekend` series, hope my work can bring more efficiently for who visited and attracted by my contribution. From my bottom of heart I want to give huge respect for y'all guys ♥️"
+>"In another way, I am also work as Tech Blogger, author of [`@kubewekend`](https://kubewekend.xeusnguyen.xyz/docs/learn/) series, hope my work can bring more efficiently for who visited and attracted by my contribution. From my bottom of heart I want to give huge respect and gratitude for y'all guys ♥️"
 
 Find more information about my work below
 
@@ -26,15 +28,27 @@ Find more information about my work below
 4. 🔱 [DevOps/MLOps/DevSecOps - XeusNguyen's CV](https://drive.google.com/file/d/1zPTU8YO8Mj1if7PMwAOb1CkzfH8Ss1KA/view?usp=sharing)
 5. 📨 Contact for work: [xeusnguyen@gmail.com](mailto:xeusnguyen@gmail.com)
 
->[!quote]
->After KubeCon 2026, I think the great oppourtunity for me to figure out what next and publish the concept and gather idea from the community to continuous convey with my passionate. Therefore, I will made the decision for publish W'xOps IDP all, let this production has own path to keep development spirit. Source Code will be available next couple of days and if any question to made, or demo (will be available soon) to hand-on, please don't hesitage and connect with me via social channel in footer, or talk to me at here [W'xOps - Talk to the Maintainer](https://www.wxops.cloud/demo/)
+>[!quote] W'xOps IDP - A brand new look and ambitious
+>If you haven't come across it yet, **[W'xOps IDP](https://github.com/wxops-idp)** is an open-source Internal Developer Platform ecosystem and community dedicated to building, supporting, and contributing cloud-native projects centered on [Kubernetes](https://kubernetes.io/) and the [CNCF landscape](https://landscape.cncf.io/).
+>
+>**W'xOps IDP** represents a defining chapter in my journey, stepping into the role of Product Owner, Founder, and Platform Engineer. Leaving a traditional path to pursue an ambitious, self-hosted platform vision from scratch hasn't been easy, and it certainly tested every assumption I had. Over the past year, that leap has challenged me deeply, reshaped how I think about platform architecture, and taught me far more than staying in my comfort zone ever could. Now, I'm excited to share the next evolution of **W'xOps IDP** and see how much more we can build together for the engineering community.
+>
+>Especially after experiencing **KubeCon + CloudNativeCon Japan 2026** and charting a fresh direction heading into **2027**, this feels like the right moment to open up the roadmap, share our core architecture, and gather ideas directly from fellow builders. Whether you want to report a bug, pitch an idea, submit a fix, propose a new module, or help improve an existing project—every contribution is welcome. Stop by **[GitHub Discussions](https://github.com/orgs/wxops-idp/discussions)** to say hello, and check out the **[Contributing Guide](https://github.com/wxops-idp/wxops.github.io/blob/main/CONTRIBUTING.md)** to get started.
+>
+>"**W'xOps IDP supports. The decision is yours. The infrastructure is yours. The platform is yours.**"
 
-You can find out more information about project via these links below
+>[!important]
+>Everything happens on GitHub. Unlike the old version of W'xOps, there is no email address and no mailbox that I read or answer. Questions and ideas go in [GitHub Discussions](https://github.com/orgs/wxops-idp/discussions), bugs and requests in [Issues](https://github.com/wxops-idp/wxops.github.io/issues), and changes in pull requests.
 
-1. [W'xOps IDP GitHub](https://github.com/wxops-idp): Official GitHub Org of W'xOps IDP - Source code will be available for next couple days.
-2. [W'xOps IDP Documentation](https://docs.wxops.cloud/): Find out more about how usage with W'xOps via technical hand-on, several blogs and case-studies, and always get information about new releases.
-3. [Why W'xOps IDP](https://docs.wxops.cloud/blog/why-wxops): Find out more reason why I develop to W'xOps and introduce them like solution instead PaaS for end-users.
-4. [W'xOps IDP ROADMAP](https://docs.wxops.cloud/docs/roadmap/): Here is about the roadmap of product, which help you know about the status of feature delivery and which one coming next. Hoping you got well with us.
+![[icon-wxops-idp.png|center|400]]
+
+To discover detail W'xOps IDP and landscape, you can double-check these links below
+
+1. [W'xOps IDP GitHub](https://github.com/wxops-idp): Official GitHub Organization of W'xOps IDP
+2. [W'xOps Landscape and Blogs](https://www.wxops.cloud/): Official website of W'xOps IDP for landscape and blogs
+3. [Why W'xOps IDP — Purpose, Worth, and Ambition](https://www.wxops.cloud/blog/the-wxops-idp-landscape/)
+
+![[thumbnail-wxops-idp-projects.png]]
 
 ![[wxops-banner.jpg]]
 
@@ -49,7 +63,7 @@ You can explore the complete **Kubewekend** ecosystem through the resources belo
 - **[Kubewekend GitHub](https://github.com/Xeus-Territory/kubewekend):** A fast, straightforward framework for bootstrapping full Kubernetes clusters locally (via Vagrant/VirtualBox or KinD) or on cloud VPS instances over a weekend.
 - **[Kubewekend Documentation](https://kubewekend.xeusnguyen.xyz/):** A redesigned documentation portal featuring searchable guides, quickstarts, and step-by-step weekend lab walkthroughs.
 - **[Kubewekend Helm Chart](https://github.com/Xeus-Territory/kubewekend/tree/gh-pages/kubernetes/charts/common):** A reusable `common` Helm chart (`v0.4.0` latest) for standardizing application `Deployment` manifests across Kubewekend labs.
-- **[Kubewekend Examples](https://github.com/Xeus-Territory/kubewekend/tree/gh-pages/examples):** Hands-on lab manifests and configurations to build, test, and practice across the Kubernetes and CNCF ecosystem.
+- **[Kubewekend Examples](https://kubewekend.xeusnguyen.xyz/docs/examples/):** Hands-on lab manifests and configurations to build, test, and practice across the Kubernetes and CNCF ecosystem.
 
 <div align="center"><h3>🖖Favorite Quotes🖖</h3></div>
 

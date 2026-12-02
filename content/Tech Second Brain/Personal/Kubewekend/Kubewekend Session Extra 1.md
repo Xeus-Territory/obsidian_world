@@ -8,6 +8,7 @@ tags:
   - kubewekend
 description: "Session notes on Longhorn storage in Kubernetes: architecture, NFS, RDMA and iSCSI networking, and a hands-on install with an NFS setup."
 ---
+
 >[!quote]
 >Hi @all, after one week in my new job, I feel much better and am now back and continuing to learn and do my best. During this time, I spent a lot of time learning about and working with the new storage technology `Longhorn` to build new things with this platform, so I want to write and share my experience setting it up and working with it. Don't worry; we'll start right now. Let's begin.
 
@@ -329,7 +330,7 @@ Now you can run command to provision new `kind` cluster
 kind create cluster --config kind-config.yaml
 ```
 
-Wait 1-2 mins and now you have your cluster in your virtual machine, you need to install `kubectl` or use what ever tool to management cluster, explore at [[Awesome Container and Kubernetes#Cluster Management|Cluster Management Tools]]. For me, I choose `kubectl` for easier and convenience
+Wait 1-2 mins and now you have your cluster in your virtual machine, you need to install `kubectl` or use what ever tool to management cluster, explore at [[Awesome Kubernetes#Dashboard & Cluster Management]]. For me, I choose `kubectl` for easier and convenience
 
 ```bash
 # Install kubectl
