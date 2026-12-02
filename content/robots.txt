@@ -1,4 +1,12 @@
 User-agent: *
+Disallow: /llms
+Allow: /
+
+# AI assistants that fetch a page because a person asked them to (not crawlers).
+# They get the same access as before, including /llms.txt and the topic files.
+User-agent: Claude-User
+User-agent: ChatGPT-User
+User-agent: Perplexity-User
 Allow: /
 
 Sitemap: https://wiki.xeusnguyen.xyz/sitemap.xml
