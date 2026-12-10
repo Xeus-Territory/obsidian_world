@@ -119,8 +119,8 @@ description: "Curated links and notes on hacking and infosec, covering bug bount
 - [awesome-privilege-escalation](https://github.com/m0nad/awesome-privilege-escalation) : A curated list of awesome privilege escalation
 - [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) : The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
 - [h4cker](https://github.com/The-Art-of-Hacking/h4cker) : About ethical hacking, bug bounties, digital forensics and incident response (DFIR), artificial intelligence security, vulnerability research, exploit development, reverse engineering, and more.
-- [HackTricks - Cloud](https://cloud.hacktricks.xyz/) : Wikipedia of Hacking Cloud 🌟 **(Recommended)**
-- [HackTricks - Penatration Testing](https://book.hacktricks.xyz/welcome/readme) : Wikipedia of Hacking 🌟 **(Recommended)**
+- [HackTricks - Cloud](https://cloud.hacktricks.wiki/) : Wikipedia of Hacking Cloud 🌟 **(Recommended)**
+- [HackTricks - Penatration Testing](https://hacktricks.wiki/en/index.html) : Wikipedia of Hacking 🌟 **(Recommended)**
 - [MobileApp-Pentest-Cheatsheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet) : Arsenal for mobile application attack
 - [OWASP Collection](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools): Free for Open Source Application Security Tools
 - [OWASP Project](https://owasp.org/projects/) : Collection about OWASP Opensource 🌟 **(Recommended)**
@@ -390,8 +390,8 @@ You can become participant of Bounty program via
 - [MemLabs](https://github.com/stuxnet999/MemLabs) : Educational, CTF-styled labs for individuals interested in Memory Forensics
 ## Introduce
 
-- [HackTricks - HackTricks](https://book.hacktricks.xyz/welcome/readme) : Wikipedia of Hacking 🌟 **(Recommended)**
-- [Hacktrick Training](https://training.hacktricks.xyz/): Learn Cloud Hacking & Become HackTricks Training Certified
+- [HackTricks - HackTricks](https://hacktricks.wiki/en/index.html) : Wikipedia of Hacking 🌟 **(Recommended)**
+- [Hacktrick Training](https://hacktricks-training.com/): Learn Cloud Hacking & Become HackTricks Training Certified
 - [Hardware All The Things](https://swisskyrepo.github.io/HardwareAllTheThings/):  A curated collection of valuable payloads and bypass techniques tailored for Hardware and IoT Security
 - [Internal All The Things](https://swisskyrepo.github.io/InternalAllTheThings/) : Active Directory and Internal Pentest Cheatsheets
 - [List of hacking websites | RazviOverflow](https://razvioverflow.github.io/starthacking)

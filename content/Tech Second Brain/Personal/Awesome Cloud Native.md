@@ -52,6 +52,9 @@ Cloud Native usually relate with Containerization, Kubernetes, and Architecture 
 - [Internal Developer Platform](https://internaldeveloperplatform.org/): The general and blog about IDP and Development Strategies
 - [Brendan Gregg](https://www.brendangregg.com/index.html): Cool guy with pleasant contents about ebpf and kernel technologies 🌟 **(Recommended)**
 - [Isovalent Blog](https://isovalent.com/blog/): More about ebpf and kernel technologies, especially cilium and sub-projects of **cilium** 🌟 **(Recommended)**
+## AI-Native Era
+
+- [JimmySong - Cloud Native Enterprise Transformation: In-Depth Analysis of the AI-Native Era](https://jimmysong.io/blog/ai-native-era-beginning/)
 ## Bootstrap Articles
 
 - [Medium - Configure CI/CD pipeline: GitlabCI, ArgoCD, HelmCharts & SOPS](https://medium.com/@golaneduard1/configure-ci-cd-pipeline-gitlabci-argocd-helmcharts-sops-3cbf94f300ed) 🌟 **(Recommended)**
@@ -77,6 +80,8 @@ Cloud Native usually relate with Containerization, Kubernetes, and Architecture 
 - [CNCF Landscape](https://landscape.cncf.io/): Collection by category tools and technologies of CNCF 🌟 **(Recommended)**
 - [Platform Engineer landscape](https://platformengineering.org/platform-tooling): Distills the best practices in designing IDP 🌟 **(Recommended)**
 - [The Linux Foundation - Projects](https://www.linuxfoundation.org/projects): Browse all projects hosted by The Linux Foundation 🌟 **(Recommended)**
+- [AI Native Landscape (OSS) - Jimmy Song](https://landscape.jimmysong.io/) 🌟 **(Recommended)**
+- [The Linux Foundation Landscape](https://landscape.linuxfoundation.org/?group=technology-sectors&view-mode=grid) with Discovery [Sub LF Landscapes](https://landscapes.dev/)🌟 **(Recommended)**.
 ## Linux Foundation Ecosystem
 
 - [LFX - Mentor Dashboard](https://mentorship.lfx.linuxfoundation.org/#projects_all): Mentorship Leaderboard

@@ -11,12 +11,6 @@ description: "Session notes on provisioning a local Kubernetes kind cluster with
 >[!quote]
 >Hi @all, It's me again, BTW session 2 of kubewekend is already publish if you read the currently message, LOL 😄. Today we will learn and practice with `Ansible` and `kind` inside the machine we provision and build in previous session, Read at: [[Kubewekend Session 1]], not long as well, let's digest to new session 🛫
 
-List of topics in series
-
-- [[Kubewekend Session 1]]
-- **[[Kubewekend Session 2]]**
-- [[Kubewekend Session 3]]
-
 # Why I choose `Ansible` and `kind` ?
 
 >[!quote]

@@ -41,6 +41,14 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [AKS DevSecOps Workshop](https://azure.github.io/AKS-DevSecOps-Workshop/) 🌟 **(Recommended)**
 - [Azure - Best practices for basic scheduler features in Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-scheduler)
 - [Medium - Optimize Your Kubernetes Resources with Azure IAM: Managed vs. Workload Identity](https://itnext.io/simplify-secure-your-azure-resources-managed-identity-vs-workload-identity-fe49d133fc03)
+## AI & LLM Infrastructure
+
+- [GitHub - 2027 Kubernetes and AI Standard Architecture](https://github.com/sysnet4admin/_Book_k8sInfra/blob/main/docs/k8s-stnd-arch/2027/README_en.md) - [Article by Hoon Jo](https://kuberneteslab.dev/en/blog/2027-ai-stnd-arch-backbrief/) 🌟 **(Recommended)**
+- [Google - The open AI-native stack on Kubernetes: From open models to distributed inference and agents](https://cloud.google.com/blog/topics/developers-practitioners/the-open-ai-native-stack-on-kubernetes-from-open-models-to-distributed-inference-and-agents) 🌟 **(Recommended)**
+- [Kubernetes Blog - Running Agents on Kubernetes with Agent Sandbox](https://kubernetes.io/blog/2026/03/20/running-agents-on-kubernetes-with-agent-sandbox/)
+- [JimmySong - AI Gateway Deep Dive (2026): Architecture, Product Comparison, and Production Practices](https://jimmysong.io/blog/ai-gateway-in-depth/) 🌟 **(Recommended)**
+- [JimmySong - Building Efficient LLM Inference with the Cloud Native Quartet: KServe, vLLM, llm-d, and WG Serving](https://jimmysong.io/blog/cloud-native-llm-inference-stack/)
+- [JimmySong - From GPU to Token: The 8-Layer Observability Stack for AI Infrastructure](https://jimmysong.io/blog/gpu-to-token-observability/)
 ## Blogs
 
 - [Kubernetes - Blog](https://kubernetes.io/blog/) 🌟 **(Recommended)**
@@ -316,6 +324,10 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [dashboard](https://github.com/kubernetes/dashboard): General-purpose web UI for Kubernetes clusters
 - [lens](https://github.com/lensapp/lens): Lens - The way the world runs Kubernetes 🌟 **(Recommended)**
 - [Rancher](https://ranchermanager.docs.rancher.com/): a Kubernetes management tool to deploy and run clusters anywhere and on any provider. 🌟 **(Recommended)**
+
+## Design K8s Diagram
+
+- [KubeDiagrams](https://github.com/philippemerle/KubeDiagrams): Generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, helmfiles, and actual cluster state 🌟 **(Recommended)**
 ## Device Plugins
 
 - [k8s-rdma-shared-dev-plugin](https://github.com/Mellanox/k8s-rdma-shared-dev-plugin): A simple rdma device plugin that support IB and RoCE HCA
@@ -358,6 +370,7 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 
 - [Canary Checker](https://canarychecker.io/): Kubernetes Native Health Check Platform
 - [OpenSLO](https://github.com/OpenSLO/OpenSLO): Open specification for defining and expressing service level objectives (SLO)
+- [gpu-telemetry](https://github.com/last9/gpu-telemetry): GPU Observability with workload attribution. One OTLP agent per node ties hardware metrics (NVIDIA, AMD, Intel Gaudi) to the K8s pod or Slurm job burning the GPU.
 ## Multi-Cluster Network Topologies
 
 - [liqo](https://github.com/liqotech/liqo): Enable dynamic and seamless Kubernetes multi-cluster topologies

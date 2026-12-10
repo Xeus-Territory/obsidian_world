@@ -13,7 +13,7 @@ description: "Troubleshooting notes on an RKE2 node with broken networking and K
 >
 >Today, I want to share a bit about a situation I ran into when setting up a new node for my Kubernetes cluster. My node's network wasn't working, which caused delays for my application. Let's dive in and see what was going on.
 
-# 😄The Issue of Issue
+# The Issue of Issue
 
 >[!question]
 >If you've already faced or are currently facing - **Kubernetes DNS issues**, you know they can create incredibly frustrating debugging moments that are far from easy. Consequently, I dedicated two days to learning and resolving the specific problem detailed below. This tutorial outlines precisely how I fixed it. Be sure to take note of this one!
@@ -51,14 +51,14 @@ This issue then cascades, causing significant problems for `health-checks`, `Ini
 >Here are a couple of issues we might encounter when self-hosting. I know this list isn't exhaustive, but we can always discuss more if either of us finds them later. Let's go through each one to see what we have.
 >
 
-# 🔥 Firewall Related
+# Firewall Related
 
 ![[meme-firewall.png|center]]
 
 >[!info]
 >After spend bunch of hours to debug, I figure out my issue come from firewall which things I actually love and hate in Linux, especially Ubuntu because it's really complicated
 
-First of all, you can double-check my note about commands [[Awesome Linux Shell commands#`iptables` command|Iptables]] to figure rule and awesome things related about Linux firewall, and you can read them to update more about firewall knowledge
+First of all, you can double-check my note about commands [[Awesome Linux Shell commands#`iptables`]] to figure rule and awesome things related about Linux firewall, and you can read them to update more about firewall knowledge
 
 - [Blog - iptables: a simple cheatsheet](https://andreafortuna.org/2019/05/08/iptables-a-simple-cheatsheet/)
 - [Gist - IP Tables (iptables) Cheat Sheet](https://gist.github.com/davydany/0ad377f6de3c70056d2bd0f1549e1017)
@@ -83,7 +83,7 @@ sudo iptables -S | grep -e "ufw"
 
 Now you need to aware about this one, with default configuration of RKE2, you usually see it uses **IP - 10.43.0.10** with **Port UDP/53** for **RKE2 CoreDNS** with actually handle the tough job for resolving domain and let's your service communicate each others
 
-But some how, there are rules which set up for blocking your connection, you can simple test with command in node level but pre-define network or debug with [[Awesome Kubernetes Walkthrough#Debug network with Pods|Debug network with Pods]] inside your Kubernetes with `dig` command
+But some how, there are rules which set up for blocking your connection, you can simple test with command in node level but pre-define network or debug with [[Awesome Kubernetes Walkthrough#Debug networking with pod]] inside your Kubernetes with `dig` command
 
 ```bash
 dig @10.43.0.10 google.com
@@ -101,7 +101,7 @@ Now **reboot your system** and double-check again your `RKE2`, if your problem a
 
 BTW, check your `iptables` and see anything else relating into **UDP/53** for Kubernetes IP or Host IP
 
-# 🌚 CoreDNS and Corefile
+# CoreDNS and Corefile
 
 ![[icon-core-dns.png]]
 
@@ -160,7 +160,7 @@ kubectl rollout restart deployment -n kube-system rke2-coredns-rke2-coredns
 
 Now you can re-try and if it not resolve your problem, you can find out to unique situation which one I actually consider when apply it, but it's fun and interesting. Let's go to interface and CNI networking, tough choice
 
-# 🌊 CNI - Network Interface and Checksum TX
+# CNI - Network Interface and Checksum TX
 
 ![[thumbnail-kubernetes-cni.png]]
 
@@ -191,7 +191,7 @@ But I tell you before, it's temporary solution when your service restart, your i
 >[!quote]
 >This is truly an **insane issue**, one I never expected to encounter myself, and I bet it'd make many of you consider dropping or completely reinstalling your OS! 😄
 
-# 🏋️‍♀️ Conclusion
+# Conclusion
 
 ![[meme-waiting.png|center]]
 

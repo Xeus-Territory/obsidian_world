@@ -1,11 +1,12 @@
 ---
-title: Awesome AI, ML
+title: Awesome AI, ML and Agentics
 tags:
   - machine-learning
   - papers
   - awesome
   - usage
   - helpful
+  - agentic
 description: "Curated links and notes on AI and ML, covering vector databases, agentic AI, MCP, LLM platforms, labeling tools, papers, blogs and awesome repositories."
 ---
 
@@ -22,11 +23,12 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 - [Medium - The Open-Source Stack for AI Agents](https://medium.com/data-science-collective/the-open-source-stack-for-ai-agents-8ab900e33676)
 - [Ngrok - Prompt caching: 10x cheaper LLM tokens, but how?](https://ngrok.com/blog/prompt-caching)
 - [AIME - PyTorch 2 GPU Performance Benchmarks (Update)](https://www.aime.info/blog/en/pytorch-2-gpu-performace-benchmark-comparison/)
-
 ## General
 
 - [Medium - Agentic AI Knowledge Hub: Everything You Need to Know in One Place](https://medium.com/vedcraft/agentic-ai-knowledge-hub-everything-you-need-to-know-in-one-place-bfa4d8b4b2bf) 🌟 **(Recommended)**
 - [Azure - AI agent orchestration patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)
+- [CNCF - Cloud native agentic standards](https://www.cncf.io/blog/2026/03/23/cloud-native-agentic-standards/)
+- [JimmySong - From Cloud Native to AI Native: Why Kubernetes Is the Foundation for Next-Gen AI Agents](https://jimmysong.io/blog/ai-native-from-cloud-native/)
 ## Awesome Repositories
 
 - [applied-ml](https://github.com/eugeneyan/applied-ml): 📚 Papers & tech blogs by companies sharing their work on data science & machine learning in production
@@ -54,7 +56,6 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 - [Machine Learning Mastery](https://machinelearningmastery.com/): The best resources to approaching ML
 - [MarkTechPost](https://www.marktechpost.com/#): ML and AI Tech News
 - [Mì AI - Học AI theo cách mì ăn liền!](https://miai.vn/): Learn about AI in Vietnamese Community
-- [Neptune.ai](https://neptune.ai/blog): Learn from AI/ML engineers, researchers, and folks building foundation models: best practices, tool reviews, and real-world examples. 🌟 **(Recommended)**
 - [PyImageSearch](https://pyimagesearch.com/blog/): A brand new Computer Vision, Deep Learning, and OpenCV
 - [Medium - Gao Dalie (高達烈)](https://medium.com/@GaoDalie_AI): Learn AI Agent, LLMs, RAG & Generative AI 🌟 **(Recommended)**
 - [Medium - Samar Singh](https://medium.com/@samarrana407): Build Scalable AI Solutions 🚀 🌟 **(Recommended)**
@@ -62,9 +63,11 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 ## Landscape
 
 - [LF AI & Data Foundation Interactive Landscape](https://landscape.lfai.foundation/) 🌟 **(Recommended)**
+- [Agentic AI Foundation Landscape](https://aaif.io/projects) 🌟 **(Recommended)**
 - [The MAD (Machine Learning, AI and Data) Landscape](https://mad.firstmark.com/ ) 🌟 **(Recommended)**
 - [Agentic AI Landscape](https://insights.inclusion-ai.org/) 🌟 **(Recommended)**
 - [OWASP - AI Security Landscape – Solutions Directory](https://genai.owasp.org/ai-security-solutions-landscape/)
+- [AI Native Landscape (OSS) - Jimmy Song](https://landscape.jimmysong.io/) 🌟 **(Recommended)**
 ## Organization
 
 - [DeepSeek](https://github.com/deepseek-ai): LLM Model for Prompting
@@ -112,7 +115,7 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 - [NeuralNine](https://www.youtube.com/c/NeuralNine/featured) : Educational brand focusing on programming, machine learning and computer science
 - [sentdex](https://www.youtube.com/c/sentdex/featured) : Funny guy who teach you about build cool stuff with python like AI
 - [MLOps.community](https://www.youtube.com/@MLOps/videos) : The MLOps Community fills the swiftly growing need to share real-world Machine Learning Operations best practices from engineers in the field 🌟 **(Recommended)**
-# AI & ML Tools
+# AI & ML & Agentic Tools
 
 ![[thumbnail-ml-framework-2-source-gg.png]]
 
@@ -122,6 +125,7 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 - [agentgateway](https://github.com/agentgateway/agentgateway): Next Generation Agentic Proxy for AI Agents and MCP servers
 - [agentcontrolplane](https://github.com/humanlayer/agentcontrolplane): ACP is the Agent Control Plane - a distributed agent scheduler optimized for simplicity, clarity, and control.
 - [superplane](https://github.com/superplanehq/superplane): The open source control plane for agentic engineering.
+- [The /llms.txt file](https://llmstxt.org/): A proposal to standardise on using an `/llms.txt` file to provide information to help agents use a website.
 ## Labeling and Annotation
 
 - [Argilla](https://github.com/argilla-io/argilla/): a collaboration tool for AI engineers and domain experts to build high-quality datasets 🌟 **(Recommended)**

@@ -7,6 +7,7 @@ tags:
   - kubewekend
 description: "Session notes on eBPF and how to install and use Cilium and Hubble for networking and observability in Kubernetes clusters."
 ---
+
 >[!quote]
 >Hi @all, do you have a great week, huh ? This weekend will become more interested in learning with `eBPF`, practice with `cilium` and `hubble`, one of most huge platforms to control and managing whole progress inside network of `Kubernetes` clusters. Are you ready, mate, let's digest !!
 
@@ -18,14 +19,6 @@ Before start this week, I want to give appreciation and shout out for many commu
 - [Cilium](https://cilium.io/) - *an open source, cloud native solution for providing, securing, and observing network connectivity between workloads, fueled by the revolutionary Kernel technology eBPF*
 - [Hubble](https://github.com/cilium/hubble), [Tetragon](https://tetragon.io/) - *Ambassador and integration sub-projects of `cilium`*
 - [eCHO - eBPF & Cilium Office Hours](https://www.youtube.com/playlist?list=PLDg_GiBbAx-mY3VFLPbLHcxo6wUjejAOC) - Youtube series where we can find and learn more about `eBPF` and `cilium` via live stream every week
-
- And don't forget to checkout the super cool previous sessions of `kubewekend` down below
-
-- [[Kubewekend Session 1]]
-- [[Kubewekend Session 2]]
-- [[Kubewekend Session 3]]
-- **[[Kubewekend Session 4]]**
-
 # What is `eBPF` ?
 
 ![[meme-ebpf.png|center]]
@@ -260,7 +253,7 @@ By leveraging Linux eBPF, `Cilium` retains the ability to doing some interesting
 ![[meme-technology.png|center]]
 
 >[!quote]
->Back to previous session, on the session 2, we are successful build and operate our cluster, but if you concern about when  you try `kubectl` get nodes, the state of `kubewekend` cluster is on not ready. It means we don't enable any CNI (Container Network Interface) inside cluster, check that on [[Kubewekend Session 2#Definition configuration for `kind`|Kind Configuration at Session 2]]. Therefore, we wait to in currently to operate and install `cilium` to `kubewekend` cluster
+>Back to previous session, on the session 2, we are successful build and operate our cluster, but if you concern about when  you try `kubectl` get nodes, the state of `kubewekend` cluster is on not ready. It means we don't enable any CNI (Container Network Interface) inside cluster, check that on [[Kubewekend Session 2#Definition configuration for `kind`]]. Therefore, we wait to in currently to operate and install `cilium` to `kubewekend` cluster
 
 For start this lab, you can explore step at [Github - Kubewekend](https://github.com/Xeus-Territory/kubewekend?tab=readme-ov-file#cilium-and-ebpf---the-powerful-kernal-service-of-kubewekend-cluster)
 

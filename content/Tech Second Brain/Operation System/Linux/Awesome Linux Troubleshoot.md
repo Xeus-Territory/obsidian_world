@@ -966,10 +966,7 @@ You can double check more error about DNS and Issue about this one, and try to f
 
 ![[meme-linux-disk.png|center]]
 
-Before you go into partition (advantaged), you can view another functionality with disk in another my example
-
-- [[Awesome Azure Cloud#Add a new disk for your `linux` virtual machine|Add a new disk for your `linux` virtual machine]]
-- [[Kubewekend Session 6#Prerequisites|Ceph prerequisites with addition disk]]
+Before you go into partition (advantaged), you can view another functionality with disk in another my example at [[Kubewekend Session 6#Prerequisites|Ceph prerequisites with addition disk]]
 ## Mount and Unmount Disk in Linux
 
 - [Devconnected - How To Mount and Unmount Drives on Linux](https://devconnected.com/how-to-mount-and-unmount-drives-on-linux/)

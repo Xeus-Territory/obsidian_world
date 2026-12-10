@@ -15,13 +15,12 @@ description: "Curated links and notes on MLOps landscape and principles, LLM inf
 ![[thumbnail-mlops.png]]
 ## Articles
 
-- [Neptune.ai - MLOps Landscape in 2024: Top Tools and Platforms](https://neptune.ai/blog/mlops-tools-platforms-landscape) 🌟 **(Recommended)**
-- [Neptune.ai - MLOps Principles and How to Implement Them](https://neptune.ai/blog/mlops-principles) 🌟 **(Recommended)**
 - [Google Cloud - MLOps: Continuous delivery and automation pipelines in machine learning](https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)
 - [Datacamp - 25 Top MLOps Tools You Need to Know in 2025](https://www.datacamp.com/blog/top-mlops-tools)
 - [Youtube -  GPU Instance Selection: AI & LLM Inference Benchmarking](https://www.youtube.com/watch?v=V38mZ9Jehsk) 🌟 **(Recommended)**
 - [Blog - LLM Inference Speed Benchmarks](https://sparecores.com/article/llm-inference-speed)
-- [Google - The open AI-native stack on Kubernetes: From open models to distributed inference and agents](https://cloud.google.com/blog/topics/developers-practitioners/the-open-ai-native-stack-on-kubernetes-from-open-models-to-distributed-inference-and-agents)
+- [MLOps.org - MLOps Infrastructure Stack](https://ml-ops.org/content/state-of-mlops) 🌟 **(Recommended)**
+- [MLOps.org - MLOps Principles](https://ml-ops.org/content/mlops-principles) 🌟 **(Recommended)**
 ## Awesome Repositories
 
 - [awesome-mlops](https://github.com/visenger/awesome-mlops): A curated list of references for MLOps
@@ -29,10 +28,10 @@ description: "Curated links and notes on MLOps landscape and principles, LLM inf
 - [AI-Infra-from-Zero-to-Hero](https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero): 🚀 Awesome System for Machine Learning ⚡️ AI System Papers and Industry Practice
 - [Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps): An awesome & curated list of best LLMOps tools for developers
 - [Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference): 📚A curated list of Awesome LLM/VLM Inference Papers with Codes: Flash-Attention, Paged-Attention, WINT8/4, Parallelism, etc.🎉
+- [MLOps guide](https://huyenchip.com/mlops/): The collection about MLOps of Mrs.HuyenChip
 ## Blogs
 
 - [Machine Learning Operations](https://ml-ops.org/): Provide an end-to-end machine learning development process to design, build and manage reproducible, testable, and evolvable ML-powered software
-- [Neptune.ai - MLOps Learning Hub](https://neptune.ai/mlops-learn-hub): Strategies, tools, practical insights, and example projects on MLOps 🌟 **(Recommended)**
 - [Medium - Marvelous MLOps](https://medium.com/marvelous-mlops)
 ## Code Example / Crash Course
 
@@ -42,12 +41,17 @@ description: "Curated links and notes on MLOps landscape and principles, LLM inf
 
 - [Awesome LLMOps](https://awesome-llmops.inftyai.com/)
 - [LF AI & Data Foundation Interactive Landscape](https://landscape.lfai.foundation/) 🌟 **(Recommended)**
+- [AI Native Landscape (OSS) - Jimmy Song](https://landscape.jimmysong.io/) 🌟 **(Recommended)**
 ## Topics
 
 - [AutoML](https://github.com/topics/automl)
 - [LLMOps](https://github.com/topics/llmops)
 - [MLOps](https://github.com/topics/mlops)
 - [Model Serving](https://github.com/topics/model-serving)
+
+## Papers
+
+- [Springer - Machine learning operations landscape: platforms and tools](https://link.springer.com/article/10.1007/s10462-025-11164-3) 
 
 # MLOps Tools (Curious Version 🔭)
 

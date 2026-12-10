@@ -19,7 +19,7 @@ description: "Curated links and notes on this wiki's own blog series: AWS and Az
 
 ## AI & Machine Learning & Data Engineer
 
-- [[Awesome AI & ML]]
+- [[Awesome AI & ML & Agentic]]
 - [[Awesome Data Engineer]]
 - [[Awesome MLOps]]
 ## Architecture

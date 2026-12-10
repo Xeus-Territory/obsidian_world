@@ -120,7 +120,7 @@ Click `Run` to trigger pipeline, last state will announce your deployment comple
 
 # Setup CI/CD for React Native
 
-Read more about React Native build with fastlane on CI/CD at [[Build mobile with fastlane (Part 1)#Define `fastlane` android project configuration|Build mobile with fastlane]]
+Read more about React Native build with fastlane on CI/CD at [[Build mobile with fastlane (Part 1)#Define `fastlane` android project configuration]]
 
 >[!warning]
 >**Status ⌛: Not completely, continuous integrate next step build android 😢 😢 😢** 

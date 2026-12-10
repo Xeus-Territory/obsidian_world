@@ -41,8 +41,7 @@ You can explore the complete **Kubewekend** ecosystem through the resources belo
 - **[Kubewekend GitHub](https://github.com/Xeus-Territory/kubewekend):** A fast, straightforward framework for bootstrapping full Kubernetes clusters locally (via Vagrant/VirtualBox or KinD) or on cloud VPS instances over a weekend.
 - **[Kubewekend Documentation](https://kubewekend.xeusnguyen.xyz/):** A redesigned documentation portal featuring searchable guides, quickstarts, and step-by-step weekend lab walkthroughs.
 - **[Kubewekend Helm Chart](https://github.com/Xeus-Territory/kubewekend/tree/gh-pages/kubernetes/charts/common):** A reusable `common` Helm chart (`v0.4.0` latest) for standardizing application `Deployment` manifests across Kubewekend labs.
-- **[Kubewekend Examples](https://github.com/Xeus-Territory/kubewekend/tree/gh-pages/examples):** Hands-on lab manifests and configurations to build, test, and practice across the Kubernetes and CNCF ecosystem.
-
+- **[Kubewekend Examples](https://kubewekend.xeusnguyen.xyz/docs/examples/):** Hands-on lab manifests and configurations to build, test, and practice across the Kubernetes and CNCF ecosystem.
 ## The major session ✍
 
 Finished and find new content to write. Explore them at [[All Blogs#Kubewekend Series]]
@@ -51,15 +50,18 @@ Finished and find new content to write. Explore them at [[All Blogs#Kubewekend S
 Finished and find new content to write. Explore them at [[All Blogs#Kubewekend Series]]
 # W'xOps IDP🥼
 
->[!summary]
->W'xOps IDP is a Internal Developer Platform solution for helping your team fasten control your infrastructure with GitOps Strategy and provide the flatten view for monitoring system acvivity, through it help you to enhance the Developer Experience (DevEx).
+![[thumbnail-wxops-idp.png]]
 
-Right now,  you can ask me for more question and hand-on my product with submission **Demo Request** for **W'xOps IDP** at here [W'xOps IDP - Talk to the Maintainer](https://www.wxops.cloud/demo/). Or you can find out more information about project via these links below
+![[thumbnail-wxops-idp-projects.png]]
 
-1. [W'xOps IDP GitHub](https://github.com/wxops-idp): Official GitHub Org of W'xOps IDP - Source code will be available for next couple days.
-2. [W'xOps IDP Documentation](https://docs.wxops.cloud/): Find out more about how usage with W'xOps via technical hand-on, several blogs and case-studies, and always get information about new releases.
-3. [Why W'xOps IDP](https://docs.wxops.cloud/blog/why-wxops): Find out more reason why I develop to W'xOps and introduce them like solution instead PaaS for end-users.
-4. [W'xOps ROADMAP IDP](https://docs.wxops.cloud/docs/roadmap/): Here is about the roadmap of product, which help you know about the status of feature delivery and which one coming next. Hoping you got well with us.
+>[!info] W'xOps IDP - Open-source building blocks for Internal Developer Platforms
+>[W'xOps IDP](https://www.wxops.cloud/) is an independent community that builds open source in the open: control planes for agentic, networking and security in Kubernetes. Each one is a small, focused project, made with the cloud native ecosystem around it, with [Crossplane](https://www.crossplane.io/) at the center and tools from the [CNCF landscape](https://landscape.cncf.io/) alongside it.
 
-![[wxops-banner.jpg]]
+>[!important]
+>Everything happens on GitHub. Unlike the old version of W'xOps, there is no email address and no mailbox that I read or answer. Questions and ideas go in [GitHub Discussions](https://github.com/orgs/wxops-idp/discussions), bugs and requests in [Issues](https://github.com/wxops-idp/wxops.github.io/issues), and changes in pull requests.
 
+To discover detail W'xOps IDP and landscape, you can double-check these links below
+
+1. [W'xOps IDP GitHub](https://github.com/wxops-idp): Official GitHub Organization of W'xOps IDP
+2. [W'xOps Landscape and Blogs](https://www.wxops.cloud/): Official website of W'xOps IDP for landscape and blogs
+3. [Why W'xOps IDP — Purpose, Worth, and Ambition](https://www.wxops.cloud/blog/the-wxops-idp-landscape/)

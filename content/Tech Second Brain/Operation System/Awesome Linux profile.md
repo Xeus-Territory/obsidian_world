@@ -322,6 +322,13 @@ wget https://github.com/openbao/openbao/releases/download/v2.7.0/openbao_2.7.0_l
 tar -xzf openbao_2.7.0_linux_amd64.tar.gz bao && \
 chmod +x bao && sudo mv bao /usr/local/bin && \
 rm -rf openbao_2.7.0_linux_amd64.tar.gz
+
+# Install VHS (record terminal)
+# ref: https://github.com/charmbracelet/vhs
+# requirement
+sudo apt update && sudo apt install -y \
+	ffmpeg ttyd
+go install github.com/charmbracelet/vhs@latest
 ```
 
 # Install programming language for ZSH
