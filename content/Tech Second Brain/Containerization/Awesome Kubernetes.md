@@ -49,6 +49,8 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [JimmySong - AI Gateway Deep Dive (2026): Architecture, Product Comparison, and Production Practices](https://jimmysong.io/blog/ai-gateway-in-depth/) 🌟 **(Recommended)**
 - [JimmySong - Building Efficient LLM Inference with the Cloud Native Quartet: KServe, vLLM, llm-d, and WG Serving](https://jimmysong.io/blog/cloud-native-llm-inference-stack/)
 - [JimmySong - From GPU to Token: The 8-Layer Observability Stack for AI Infrastructure](https://jimmysong.io/blog/gpu-to-token-observability/)
+- [Youtube - ⭐ Running AI Agents Safely on Kubernetes with agent-sandbox & gVisor](https://www.youtube.com/watch?v=g4F-Q5CknDQ) 🌟 **(Recommended)**
+- [CNCF - OpenShell on Kubernetes: A guide for platform engineers](https://www.cncf.io/blog/2026/11/11/openshell-on-kubernetes-a-guide-for-platform-engineers/)
 ## Blogs
 
 - [Kubernetes - Blog](https://kubernetes.io/blog/) 🌟 **(Recommended)**
@@ -200,6 +202,7 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [Medium - Securing Kubernetes Layer by Layer: An OSI Approach (Part 3: L5 & L6)](https://itnext.io/securing-kubernetes-layer-by-layer-an-osi-approach-part-3-l5-l6-58dbe00c1fd9)
 - [Medium - Securing Kubernetes Layer by Layer: An OSI Approach (Part 4: L7)](https://itnext.io/securing-kubernetes-layer-by-layer-an-osi-approach-part-4-l7-14b0f51055a3)
 - [Medium - Kubernetes Security & Access: A Deep Dive](https://medium.com/@h.stoychev87/kubernetes-security-access-a-deep-dive-d85cc1525b3b#a6f5)
+- [Wiz.io - Container Runtime Security](https://www.wiz.io/academy/container-security/container-runtime-security)
 ## Storage (CSI)
 
 - [Medium - 7 Best Open Source Storage Solutions for Kubernetes](https://blog.devops.dev/7-best-open-source-storage-solutions-for-kubernetes-0da8b51efe8d)
@@ -263,6 +266,10 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 
 - [botkube](https://github.com/kubeshop/botkube): An app that helps you monitor your Kubernetes cluster, debug critical deployments & gives recommendations for standard practices 🌟 **(Recommended)**
 - [kagent](https://github.com/kagent-dev/kagent): A Kubernetes native framework for building AI agents 🌟 **(Recommended)**
+- [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox): agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement learning (RL). 🌟 **(Recommended)**
+- [substrate](https://github.com/agent-substrate/substrate): Agent Substrate - Zero-trust sandboxing for millions of agents on Kubernetes. 🌟 **(Recommended)**
+- [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server): Model Context Protocol (MCP) server for Kubernetes and OpenShift
+- [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt): Giving Kubernetes Superpowers to everyone
 ## API Gateway & Ingress & LoadBalancer
 
 - [AGIC - Application Gateway Ingress Controller](https://azure.github.io/application-gateway-kubernetes-ingress/): Possible for Azure Kubernetes Service (AKS) customers to leverage Azure's native Application Gateway L7 load-balancer to expose cloud software to the Internet. [Azure Article](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-overview)
@@ -431,7 +438,7 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [openebs](https://github.com/openebs/openebs):  an open-source Container Native Storage solution that provides persistent storage for Kubernetes workloads
 - [cubefs](https://github.com/cubefs/cubefs): an open-source cloud-native distributed file & object storage system
 - [seaweedfs](https://github.com/seaweedfs/seaweedfs): a distributed storage system for object storage (S3), file systems, and Iceberg tables, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.
-## Threat Intelligence & Security
+## Threat Intelligence & Runtime Security
 
 - [Falco](https://falco.org/): Detect security threats in real time 🌟 **(Recommended)**
 - [Kubernetes Goat](https://madhuakula.com/kubernetes-goat/docs): An interactive Kubernetes security learning playground
@@ -439,6 +446,9 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [openappsec](https://github.com/openappsec/openappsec): A machine learning security engine that preemptively and automatically prevents threats against Web Application & APIs.
 - [sysdig](https://github.com/draios/sysdig): Linux system exploration and troubleshooting tool with first class support for containers
 - [teleport](https://github.com/gravitational/teleport): The easiest, and most secure way to access and protect all of your infrastructure.
+- [Tetragon](https://tetragon.io/docs/) : Cilium Tetragon component enables powerful realtime, eBPF-based Security Observability and Runtime Enforcement. 🌟 **(Recommended)**
+- [KubeArmor](https://github.com/kubearmor/KubeArmor): Runtime Security Enforcement System. Workload hardening/sandboxing and implementing least-permissive policies made easy leveraging LSMs (LSM-BPF, AppArmor).
+- [tracee](https://github.com/aquasecurity/tracee): Linux Runtime Security and Forensics using eBPF
 # Kubernetes Tools
 
 ![[thumbnail-k8s-tools.png]]

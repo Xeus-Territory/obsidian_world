@@ -13,20 +13,20 @@ description: "The short summary and information about me (Xeus Nguyen) and my se
 
 ![[icon-legacy-figure-xeusnguyen.png|center|800]]
 
-![[thumbnail-wxops-idp.png]]
-
 > [!quote] About myself
->Yo wassup y'all guys, I am Xeus Nguyen, or Nghia Nguyen. I am on my journey to find myself to spark new idea, create new value and live the best moments for my youth, as Product Owner of several project in W'xOps IDP, Platform Engineer, DevOps Engineer, and as Contributor for Technologies
+>Yo wassup y'all guys, I am Xeus Nguyen, or Nghia Nguyen. I am on my journey to find myself to spark new idea, create new value and live the best moments for my youth, as Product Owner of several projects in W'xOps IDP, Platform Engineer, DevOps Engineer, and as Contributor for Technologies
 > 
->"In another way, I am also work as Tech Blogger, author of [`@kubewekend`](https://kubewekend.xeusnguyen.xyz/docs/learn/) series, hope my work can bring more efficiently for who visited and attracted by my contribution. From my bottom of heart I want to give huge respect and gratitude for y'all guys ♥️"
+>In another way, I am also work as Tech Blogger, author of [`@kubewekend`](https://kubewekend.xeusnguyen.xyz/docs/learn/) and [`@hackwekend`](https://wiki.xeusnguyen.xyz/Tech-Second-Brain/Personal/All-Blogs#hackwekend-series) series, hope my work can bring more efficiently for who visited and attracted by my contribution. From my bottom of heart I want to give huge respect and gratitude for y'all guys ♥️
 
 Find more information about my work below
 
 1. 🎆 [[All Blogs|Awesome My Blogs]]
 2. ⚔️ [[Personal Projects Management|Personal DIY Projects Management]]
 3. 🏢 [[All Projects|Awesome My Projects]]
-4. 🔱 [DevOps/MLOps/DevSecOps - XeusNguyen's CV](https://drive.google.com/file/d/1zPTU8YO8Mj1if7PMwAOb1CkzfH8Ss1KA/view?usp=sharing)
+4. 🔱 [DevOps/MLOps/DevSecOps - XeusNguyen's CV](https://drive.google.com/file/d/1LKbKyeQ-66iZkK-dHKrx75MfK-aioZGy/view?usp=sharing)
 5. 📨 Contact for work: [xeusnguyen@gmail.com](mailto:xeusnguyen@gmail.com)
+
+![[thumbnail-wxops-idp.png]]
 
 >[!quote] W'xOps IDP - A brand new look and ambitious
 >If you haven't come across it yet, **[W'xOps IDP](https://github.com/wxops-idp)** is an open-source Internal Developer Platform ecosystem and community dedicated to building, supporting, and contributing cloud-native projects centered on [Kubernetes](https://kubernetes.io/) and the [CNCF landscape](https://landscape.cncf.io/).
@@ -47,10 +47,13 @@ To discover detail W'xOps IDP and landscape, you can double-check these links be
 1. [W'xOps IDP GitHub](https://github.com/wxops-idp): Official GitHub Organization of W'xOps IDP
 2. [W'xOps Landscape and Blogs](https://www.wxops.cloud/): Official website of W'xOps IDP for landscape and blogs
 3. [Why W'xOps IDP — Purpose, Worth, and Ambition](https://www.wxops.cloud/blog/the-wxops-idp-landscape/)
+4. List of Projects
+
+	- [PerAuth](https://github.com/wxops-idp/PerAuth): Your SCM organisation decides who logs in and what they may do in Kubernetes ☸️. [Documentation](https://wxops-idp.github.io/PerAuth/).
+	- [DARPlane](https://github.com/wxops-idp/DARPlane): The control plane ship toward application and doppelganger ♊
+	- [MilkyDNS](https://github.com/wxops-idp/MilkyDNS): The mysterious milkyway to connect multi-cluster each other 🌌
 
 ![[thumbnail-wxops-idp-projects.png]]
-
-![[wxops-banner.jpg]]
 
 >[!quote] Kubewekend Has a New Look
 >While refactoring and expanding **Kubewekend**, I focused on streamlining the codebase and building intuitive, user-friendly CLI scripts for anyone who wants to spin up their own Kubernetes cluster and experiment with cloud-native tools. If you want to explore installation steps, quickstart guides, and hands-on labs, or contribute improvements and open Pull Requests, head over to [Kubewekend Documentation](https://kubewekend.xeusnguyen.xyz/) and the [GitHub Repository](https://github.com/Xeus-Territory/kubewekend).

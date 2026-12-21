@@ -5,7 +5,7 @@ tags:
   - devops
   - cloud-services
   - awesome
-description: "Curated links and notes on DevOps, SRE and general tech: awesome lists, blogs, YouTube channels, cloud calculators, CI/CD, IaC, and SSL and DNS tools."
+description: "Curated links and notes on DevOps, SRE and general tech: awesome lists, blogs, YouTube channels, cloud calculators, hardware benchmark, CI/CD, IaC, and SSL and DNS tools."
 ---
 
 
@@ -44,6 +44,7 @@ description: "Curated links and notes on DevOps, SRE and general tech: awesome l
 - [DevOps & SRE interview questions](https://ewry.net/devops-sre-interview-questions/): Find the most important information about key DevOps & SRE technologies. 🌟 **(Recommended)**
 - [Google SRE](https://sre.google/): Resource of Google for let you learn to become SRE with free resources, video, books and moreover stuff like that 🌟 **(Recommended)**
 - [howtheysre](https://github.com/upgundecha/howtheysre): A curated collection of publicly available resources on how technology and tech-savvy organizations around the world practice Site Reliability Engineering (SRE) 🌟 **(Recommended)**
+- [Free for Dev](https://free-for.dev/): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 ## DevOps & SRE Blog
 
 - [4sysops](https://4sysops.com/) -  The online community for SysAdmins and DevOps
@@ -62,19 +63,26 @@ description: "Curated links and notes on DevOps, SRE and general tech: awesome l
 - [DevOps.com](https://devops.com/) - DevOps.com has established itself as an indispensable resource for DevOps education and community building
 - [Sre.news](https://sre.news/) - The daily collection about DevOps, SRE, System, Cloud & Platform Engineering topics 🌟 **(Recommended)**
 - [Sre Weekly](https://sreweekly.com/) - a newsletter devoted to everything related to keeping a site or service available as consistently as possible.
+## Cloud & Hardware Comparison
+
+- [Spare Cores](https://sparecores.com/): A Python-based open-source framework and managed service offering the most detailed and transparent dataset on cloud servers. 🌟 **(Recommended)**
+- [GetDeploying](https://getdeploying.com/): Compare cloud providers for your next project. 🌟 **(Recommended)**
+- [UserBenchmark](https://gpu.userbenchmark.com/): Benchmark many types of hardware 🌟 **(Recommended)**
+- [PassMark - CPU Benchmarks](https://www.cpubenchmark.net/): System test collected for several CPU models. 🌟 **(Recommended)**
+- [PC Builds - Bottleneck Calculator for CPU and GPU](https://pc-builds.com/bottleneck-calculator/) 🌟 **(Recommended)**
 ## Opensource Finder
 
-- [AlternativeTo](https://alternativeto.net/): Opensource Compare Alternatives
-- [Console.dev](https://console.dev/): Discover the best tools for developers
-- [Free for Dev](https://free-for.dev/): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
+- [AlternativeTo](https://alternativeto.net/): Opensource Compare Alternatives 🌟 **(Recommended)**
+- [Console.dev](https://console.dev/): Discover the best tools for developers 🌟 **(Recommended)**
 - [G2](https://www.g2.com/): Find the right software and services
 - [GitHub Trending](https://github.com/trending): Find and explore what the GitHub community is most excited about today 🌟 **(Recommended)**
 - [Gitstar Ranking](https://gitstar-ranking.com/): Unofficial GitHub star ranking for users, organizations and repositories 🌟 **(Recommended)**
 - [HelloGitHub](https://hellogithub.com/en) - Share interesting, entry-level open source projects on GitHub.
 - [Hosted Software](https://hostedsoftware.org/): Self-Hosted Software List
 - [LibHunt](https://www.libhunt.com/): Discover awesome open-source projects and their alternatives 🌟 **(Recommended)**
-- [OpenAlternative](https://openalternative.co/): Discover Open Source Alternatives to Popular Software
+- [OpenAlternative](https://openalternative.co/): Discover Open Source Alternatives to Popular Software 🌟 **(Recommended)**
 - [Osssoftware](https://osssoftware.org/open-source-alternatives/): Best New Open Source Alternatives
+- [PickOpenSource](https://pickopensource.com/): Search and explore opensource can replace for these paid tools.
 - [ProductHunt](https://www.producthunt.com/): The best new products in tech 🌟 **(Recommended)**
 - [SourceForge](https://sourceforge.net/): Compare, Download & Develop Open Source & Business Software
 - [StackShare](https://stackshare.io/): See what tech stacks your peers are using 🌟 **(Recommended)**
@@ -211,9 +219,6 @@ description: "Curated links and notes on DevOps, SRE and general tech: awesome l
 
 ![[thumbnail-cncf-landscape.png]]
 
-## Cloud Calculator
-
-- [Spare Cores](https://sparecores.com/): A Python-based open-source framework and managed service offering the most detailed and transparent dataset on cloud servers. 🌟 **(Recommended)**
 ## Configuration Generated & Validation 
 
 - [checkov](https://github.com/bridgecrewio/checkov): Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages

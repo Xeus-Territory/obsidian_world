@@ -100,6 +100,11 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 ## Security
 
 - [Linkedin - OWASP Releases: AI Security Solutions Landscape For Agentic AI 2025](https://www.linkedin.com/pulse/owasp-releases-ai-security-solutions-landscape-qyavf/)
+
+## Sandbox Runtime
+
+- [Infrazen - Eight AI agent sandbox options compared What actually contains a coding agent?](https://infrazen.io/blog/ai-agent-sandboxes-compared-2026)
+- [CNCF - OpenShell on Kubernetes: A guide for platform engineers](https://www.cncf.io/blog/2026/11/11/openshell-on-kubernetes-a-guide-for-platform-engineers/)
 ## Topic
 
 - [Artificial Intelligence](https://github.com/topics/artificial-intelligence)
@@ -126,6 +131,7 @@ description: "Curated links and notes on AI and ML, covering vector databases, a
 - [agentcontrolplane](https://github.com/humanlayer/agentcontrolplane): ACP is the Agent Control Plane - a distributed agent scheduler optimized for simplicity, clarity, and control.
 - [superplane](https://github.com/superplanehq/superplane): The open source control plane for agentic engineering.
 - [The /llms.txt file](https://llmstxt.org/): A proposal to standardise on using an `/llms.txt` file to provide information to help agents use a website.
+- [NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference
 ## Labeling and Annotation
 
 - [Argilla](https://github.com/argilla-io/argilla/): a collaboration tool for AI engineers and domain experts to build high-quality datasets 🌟 **(Recommended)**

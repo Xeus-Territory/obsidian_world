@@ -46,7 +46,7 @@ Dựa trên các thông kế mình thu được, cho thấy được một con s
 
 ![[Pasted image 20251228142907.png]]
 
-- Lượt đọc và view: **3.8K View** - **1.38K Visit** (2024) :luc_arrow_right: **7.14K View - 3.73k Visit**
+- Lượt đọc và view: **3.8K View** - **1.38K Visit** (2024) --> **7.14K View - 3.73k Visit**
 - **Lên đến 1.55K user khác nhau** trên khắp thế giới ở nhiều quốc gia khác nhau, nhưng nhìn chung Vietnam, Mỹ và Singapore là những cái tên nổi bật
 - Thời gian đọc trung bình của mình giảm **30% so với năm ngoái**, đây không hẳn là một điểm xấu những cũng cho thấy số lượng đọc một số lượng bài việc không qua đồng đều
 - Khá tiết là Web của mình đã biến mất khỏi **SEO của Google**, do việc mình release không đều đặn và các bài viết có xu hướng dài hơn về thời lượng đọc và đó có thể nguyên nhân gây khó các thuật toán của platform này.

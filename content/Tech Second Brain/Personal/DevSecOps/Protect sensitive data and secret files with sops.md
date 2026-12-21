@@ -6,6 +6,7 @@ tags:
   - usage
   - whatis
   - infosec
+  - terraform
 description: "How to protect secrets with sops: install, encrypt and decrypt with AWS KMS, security risks, and integrating sops with Terraform."
 ---
 >[!quote]

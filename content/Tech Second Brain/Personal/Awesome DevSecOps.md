@@ -92,6 +92,8 @@ description: "Curated links and notes on DevSecOps: landscape and maturity model
 - [cosign](https://github.com/sigstore/cosign): Code signing and transparency for containers and binaries
 - [Syft](https://github.com/anchore/syft) is a widely used open-source CLI tool from Anchore that generates SBOMs from container images and filesystems.
 - [sbom-tools](https://github.com/sbom-tool/sbom-tools): Semantic SBOM/CBOM diff, quality scoring, and analysis tool. Compare, validate, and grade software and cryptographic bills of materials across CycloneDX and SPDX formats.
+- [in-toto](https://github.com/in-toto/in-toto): a framework to protect supply chain integrity.
+- [guac](https://github.com/guacsec/guac): GUAC aggregates software security metadata into a high fidelity graph database.
 ## Vulnerability Hub & Security Platform
 
 - [django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo): Open-Source Unified Vulnerability Management, DevSecOps & ASPM
