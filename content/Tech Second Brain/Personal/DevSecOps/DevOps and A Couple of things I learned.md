@@ -223,7 +223,7 @@ Về vấn đề các yêu cầu và kĩ năng của DevOps, thông thường s�
 
 # Docker và Kubernetes
 
-![[thumbnail-container-service-layer.png]]
+![[thumbnail-container-service-layer-as-docker.png]]
 
 ## Sự phát triển của Containerization
 

@@ -73,21 +73,76 @@ description: "Curated links and notes on Docker and containers: runtimes, CNI an
 - [Medium - 13 Docker Cost Optimizations You Should Know](https://medium.com/overcast-blog/13-docker-cost-optimizations-you-should-know-1f78c0accb45) 🌟 **(Recommended)**
 - [Medium - Docker Beginner to Expert Tutorial](https://levelup.gitconnected.com/docker-beginner-to-expert-tutorial-68555aa3e544)
 - [Medium - 11 Ways to Troubleshoot Docker Faster](https://medium.com/gitconnected/11-ways-to-troubleshoot-docker-faster-8f9ab55dd419) 🌟 **(Recommended)**
-# Containerization Registries and Tools
+# Containerization Technologies
 
-![[thumbnail-container-service-layer.png]]
+![[thumbnail-cncf-containerization-tools.png]]
+<div align="center">
+	<p style="text-align: center;">Source: CNCF Landscape</p>
+</div>
+
+![[thumbnail-containerization-stack-containerd.png]]
+<div align="center">
+	<p style="text-align: center;">Source: Containerd</p>
+</div>
+
+![[thumbnail-container-service-layer-as-docker.png]]
+
+
+![[thumbnail-link-kubernetes-with-containerization.png]]
+<div align="center">
+	<p style="text-align: center;">Source: Containerd Brings More Container Runtime Options for Kubernetes (Kubernetes)</p>
+</div>
+
+![[thumbnail-full-component-containerization-as-k8s-landscape.png]]
+
+![[thumbnail-open-source-container-security-tools.png]]
+## Terminology & Glossary
+
+Explore more of them at [Kubernetes Glossary](https://kubernetes.io/docs/reference/glossary/) or the [RedHat - A Practical Introduction to Container Terminology](https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction#). Here is the list articles, you can get more reference
+
+- [DevOpsTales - Containers and Container runtimes for Beginners](https://devopstales.github.io/kubernetes/container-runtimes/) 🌟 **(Recommended)**
+- [SUSE - Demystifying Containers – Part I: Kernel Space](https://www.suse.com/blog/demystifying-containers-part-i-kernel-space/) 🌟 **(Recommended)**
+- [CNCF - Demystifying containers – part II: container runtimes](https://www.cncf.io/blog/2019/07/15/demystifying-containers-part-ii-container-runtimes/) 🌟 **(Recommended)**
+- [Blog - Containers landscape: seen through OCI and CNCF standards lens](https://adriancitu.com/2021/12/30/containers-landscape-seen-through-oci-and-cncf-standards-lens/)
+- [Alibaba - Introduction to Container Technology and Its Basic Principles](https://www.alibabacloud.com/blog/introduction-to-container-technology-and-its-basic-principles_601759) 🌟 **(Recommended)**
+- [RedHat - A Practical Introduction to Container Terminology](https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction#)
+
+| **Term**                              | **Layer**          | **Role / Definition**                                                                                                                                       | **Example**                   | **Docs / Explore**                                                                                                                            |
+| ------------------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Container**                         | Workload           | Isolated user-space instance sharing the host OS kernel, bundling code and dependencies.                                                                    | Running `api-server` process  | [containerd](https://github.com/containerd/containerd)                                                                                        |
+| **Container Image**                   | Artifact           | Read-only, layered template containing filesystem snapshots and startup metadata.                                                                           | `ghcr.io/org/app:1.4.2`       | [OCI image-spec](https://github.com/opencontainers/image-spec)                                                                                |
+| **Dockerfile / Containerfile**        | Build Spec         | Declarative recipe defining base images, packages, copy steps, and entrypoints.                                                                             | `FROM`, `COPY`, `CMD`         | [OCI image-spec](https://github.com/opencontainers/image-spec/blob/main/spec.md)                                                              |
+| **OCI (Open Container Initiative)**   | Standard           | Industry specs (`image-spec`, `runtime-spec`) keeping images and runtimes portable.                                                                         | OCI image manifest            | [OCI runtime-spec](https://github.com/opencontainers/runtime-spec)                                                                            |
+| **Layer**                             | Storage            | Immutable diff filesystem delta stacked via copy-on-write to deduplicate storage.                                                                           | Dependency install layer      | [OCI image-spec](https://github.com/opencontainers/image-spec/blob/main/spec.md)                                                              |
+| **Registry**                          | Distribution       | Networked repository storing, versioning, and serving container images.                                                                                     | Docker Hub, ECR, GHCR         | [OCI image-spec](https://github.com/opencontainers/image-spec)                                                                                |
+| **Container Engine**                  | Tooling            | High-level CLI/API workflow layer handling builds, pulls, networking, and lifecycle.                                                                        | Docker Engine, Podman         | [Container Engine](https://www.wiz.io/academy/container-security/container-engine)                                                            |
+| **High-Level Runtime**                | Runtime            | Manages image unpacking, snapshot mounts, namespaces, and daemon lifecycle.                                                                                 | `containerd`, CRI-O           | [containerd](https://github.com/containerd/containerd)                                                                                        |
+| **Low-Level Runtime**                 | Runtime            | Executes kernel primitives to spawn and teardown an individual container process.                                                                           | `runc`, `crun`                | [RUNC.md](https://github.com/containerd/containerd/blob/main/docs/RUNC.md)                                                                    |
+| **Container Shim**                    | Runtime Glue       | Long-lived per-container (or per-pod) daemon between the manager and runtime; keeps stdio/exit status alive across daemon restarts and acts as a subreaper. | `containerd-shim-runc-v2`     | [runtime-v2.md](https://github.com/containerd/containerd/blob/main/docs/runtime-v2.md)                                                        |
+| **Shim v2 / Runtime API**             | Control / RPC      | Pluggable `containerd` shim contract supporting multi-container pods, lifecycle events, and custom backends without legacy daemons.                         | `io.containerd.runc.v2`       | [runtime-v2.md](https://github.com/containerd/containerd/blob/main/docs/runtime-v2.md)                                                        |
+| **Wasm Shim**                         | Runtime Glue       | Shim binary bridging `containerd` (`runwasi`) to a WebAssembly engine so Wasm workloads run via container workflows.                                        | `containerd-shim-wasmtime-v1` | [runwasi](https://github.com/containerd/runwasi)                                                                                              |
+| **Sandbox Runtime**                   | Runtime            | Adds hypervisor or microVM isolation around containers for stronger multi-tenant boundaries.                                                                | gVisor, Kata Containers       | [Isolation comparison](https://northflank.com/blog/kata-containers-vs-firecracker-vs-gvisor)                                                  |
+| **Sandbox (Pod Sandbox)**             | Isolation / Sched. | Shared isolation boundary for a Pod (network namespace, IP, cgroups) before app containers start; also refers to hardened runtime boundaries.               | Kubernetes `pause` sandbox    | [CRI docs](https://kubernetes.io/docs/concepts/containers/cri/)                                                                               |
+| **User-Space Kernel Sandbox**         | Runtime            | Intercepts syscalls in a guest/user-space kernel so untrusted workloads hit fewer host kernel entry points.                                                 | gVisor (`runsc`)              | [Isolation comparison](https://northflank.com/blog/kata-containers-vs-firecracker-vs-gvisor)                                                  |
+| **MicroVM Sandbox**                   | Runtime            | Boots a lightweight VM with its own guest kernel and in-guest agent behind a container/shim interface.                                                      | Kata Containers, Firecracker  | [Kata + Firecracker](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/how-to-use-kata-containers-with-firecracker.md) |
+| **Namespaces**                        | Kernel             | Linux feature partitioning visibility (PID, network, mount, IPC, UTS, user) per container.                                                                  | Isolated `eth0` per container | [OCI runtime-spec](https://github.com/opencontainers/runtime-spec)                                                                            |
+| **cgroups (Control Groups)**          | Kernel             | Linux feature throttling and accounting CPU, memory, I/O, and PIDs.                                                                                         | `memory.max`, CPU quota       | [OCI runtime-spec](https://github.com/opencontainers/runtime-spec)                                                                            |
+| **Volume / Bind Mount**               | Storage            | Persists or shares host/external data outside a container's ephemeral writable layer.                                                                       | Database data directory       | [overlay2 pkg](https://pkg.go.dev/github.com/docker/docker/daemon/graphdriver/overlay2)                                                       |
+| **Overlay Filesystem**                | Storage            | Union filesystem merging lower read-only image layers with an upper writable layer.                                                                         | `overlay2`                    | [OverlayFS docs](https://github.com/jquast/docker/blob/master/docs/userguide/storagedriver/overlayfs-driver.md)                               |
+| **CNI (Container Network Interface)** | Network            | Plugin specification wiring pod/container interfaces, IP allocation, and routes.                                                                            | Cilium, Calico, Flannel       | [Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/)                                                               |
+| **Bridge / Overlay Network**          | Network            | L2/L3 or encapsulated virtual networks connecting containers on one or many hosts.                                                                          | VXLAN / Geneve mesh           | [OverlayFS docs](https://github.com/jquast/docker/blob/master/docs/userguide/storagedriver/overlayfs-driver.md)                               |
+| **Orchestrator**                      | Control            | Automates scheduling, scaling, self-healing, rollouts, and service discovery across nodes.                                                                  | Kubernetes, Nomad             | [Control plane comms](https://kubernetes.io/docs/concepts/architecture/control-plane-node-communication/)                                     |
+| **Node**                              | Compute            | Worker (or control-plane) machine running the kubelet, runtime, and pods.                                                                                   | EC2 VM / bare-metal host      | [Control plane comms](https://kubernetes.io/docs/concepts/architecture/control-plane-node-communication/)                                     |
+| **Pod**                               | Scheduling         | Smallest deployable unit; one or more co-located containers sharing network and IPC.                                                                        | App + log sidecar             | [CRI docs](https://kubernetes.io/docs/concepts/containers/cri/)                                                                               |
+| **Control Plane**                     | Management         | Brain of the cluster: API server, scheduler, controller manager, and `etcd` state store.                                                                    | `kube-apiserver`, `etcd`      | [Control plane comms](https://kubernetes.io/docs/concepts/architecture/control-plane-node-communication/)                                     |
+| **CRI (Container Runtime Interface)** | API                | Plugin contract letting the kubelet talk to `containerd` or CRI-O without Docker shim.                                                                      | gRPC CRI socket               | [CRI docs](https://kubernetes.io/docs/concepts/containers/cri/)                                                                               |
+| **Ingress / Gateway**                 | Edge               | Routes external HTTP/TCP/TLS traffic into internal cluster services.                                                                                        | Envoy, NGINX Ingress          | [Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/)                                                               |
 ## CNI (Container Network Interface)
 
 - [cni](https://github.com/containernetworking/cni): The Container Network Interface - networking for Linux containers. [Website](https://www.cni.dev/docs/) 🌟 **(Recommended)**
 - [calico](https://github.com/projectcalico/calico): a single platform for networking, network security, and observability for any Kubernetes distribution in the cloud, on-premises, or at the edge. 🌟 **(Recommended)**
 - [cilium](https://cilium.io/) :  an open source, cloud native solution for providing, securing, and observing network connectivity between workloads, fueled by the revolutionary Kernel technology eBPF 🌟 **(Recommended)**
 - [flannel](https://github.com/flannel-io/flannel) : A network fabric for containers, designed for Kubernetes 🌟 **(Recommended)**
-## Container Inspector & Debugging
-
-- [crane](https://github.com/google/go-containerregistry/tree/main/cmd/crane): A tool for interacting with remote images and registries 🌟 **(Recommended)**
-- [dive](https://github.com/wagoodman/dive) : A tool for exploring each layer in a docker image 🌟 **(Recommended)**
-- [skopeo](https://github.com/containers/skopeo): Work with remote images registries - retrieving information, images, signing content
-- [cdebug](https://github.com/iximiuz/cdebug): a swiss army knife of container debugging
 ## CRI (Container Runtime Interface)
 
 - [containerd](https://github.com/containerd/containerd) : An open and reliable container runtime. [Getting started](https://github.com/containerd/containerd/blob/main/docs/getting-started.md) 🌟 **(Recommended)**
@@ -95,6 +150,20 @@ description: "Curated links and notes on Docker and containers: runtimes, CNI an
 - [cri-dockerd](https://github.com/Mirantis/cri-dockerd): dockerd as a compliant Container Runtime Interface for Kubernetes (Mirantis OpenSource)
 - [cri-tools](https://github.com/kubernetes-sigs/cri-tools) : CLI and validation tools for Kubelet Container Runtime Interface (CRI). [User guide](https://github.com/kubernetes-sigs/cri-tools/blob/master/docs/crictl.md)
 - [cri-api](https://github.com/kubernetes/cri-api): Container Runtime Interface (CRI) – a plugin interface which enables kubelet to use a wide variety of container runtimes.
+## OCI (Open Container Initiative)
+
+- [buildah](https://github.com/podman-container-tools/buildah): A tool that facilitates building OCI images.
+- [kaniko](https://github.com/GoogleContainerTools/kaniko): Build Container Images In Kubernetes 🌟 **(Recommended)**
+- [podman](https://github.com/GoogleContainerTools/kaniko): A tool for managing OCI containers and pods.
+- [runc](https://github.com/opencontainers/runc) : CLI tool for spawning and running containers according to the OCI specification 🌟 **(Recommended)**
+- [gvisor](https://github.com/gvisor/gvisor): Application Kernel for Containers
+- [kata-containers](https://github.com/kata-containers/kata-containers): an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs.
+## Container Inspector & Debugging
+
+- [crane](https://github.com/google/go-containerregistry/tree/main/cmd/crane): A tool for interacting with remote images and registries 🌟 **(Recommended)**
+- [dive](https://github.com/wagoodman/dive) : A tool for exploring each layer in a docker image 🌟 **(Recommended)**
+- [skopeo](https://github.com/containers/skopeo): Work with remote images registries - retrieving information, images, signing content
+- [cdebug](https://github.com/iximiuz/cdebug): a swiss army knife of container debugging
 ## Deployment
 
 - [docker-rollout](https://github.com/Wowu/docker-rollout): Zero Downtime Deployment for Docker Compose
@@ -102,20 +171,7 @@ description: "Curated links and notes on Docker and containers: runtimes, CNI an
 ## Linter
 
 - [hadolint](https://github.com/hadolint/hadolint): Dockerfile linter, validate inline bash, written in Haskell 🌟 **(Recommended)**
-## OCI (Open Container Initiative)
-
->[!info] OCI (Open Container Initiative)
->*The OCI currently contains three specifications: the Runtime Specification (runtime-spec), the Image Specification (image-spec) and the Distribution Specification (distribution-spec). The Runtime Specification outlines how to run a “filesystem bundle” that is unpacked on disk. At a high-level an OCI implementation would download an OCI Image then unpack that image into an OCI Runtime filesystem bundle. At this point the OCI Runtime Bundle would be run by an OCI Runtime.*
->
->Official Website: [Open Container Initiative](https://opencontainers.org/)
-
-- [buildah](https://github.com/podman-container-tools/buildah): A tool that facilitates building OCI images.
-- [kaniko](https://github.com/GoogleContainerTools/kaniko): Build Container Images In Kubernetes 🌟 **(Recommended)**
-- [podman](https://github.com/GoogleContainerTools/kaniko): A tool for managing OCI containers and pods.
-- [runc](https://github.com/opencontainers/runc) : CLI tool for spawning and running containers according to the OCI specification 🌟 **(Recommended)**
 ## Security
-
-![[thumbnail-open-source-container-security-tools.png]]
 
 - [trivy](https://github.com/aquasecurity/trivy): Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more 🌟 **(Recommended)**
 - [clair](https://github.com/quay/clair): Vulnerability Static Analysis for Containers
@@ -170,6 +226,9 @@ EXPOSE 3000
 CMD node_modules/.bin/next start -p 3000
 ```
 
+## BE and FE on one container with BFF Pattern
+
+To wrap FE and BE in one container, you can combine them with **Nginx** and [**Supervisor**](https://github.com/supervisor/supervisor) (or [s6-overlay](https://github.com/just-containers/s6-overlay)) to run native multi-processes for BE and FE without violate each others. Explore more at project [GitHub - W'xOps Portal Dockerfile](https://github.com/wxops-idp/wxops-portal/blob/main/Dockerfile)
 # Case Studies
 
 ## Docker in Docker (DinD) Network Issues

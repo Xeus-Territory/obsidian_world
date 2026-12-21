@@ -52,8 +52,12 @@ Cloud Native usually relate with Containerization, Kubernetes, and Architecture 
 - [Internal Developer Platform](https://internaldeveloperplatform.org/): The general and blog about IDP and Development Strategies
 - [Brendan Gregg](https://www.brendangregg.com/index.html): Cool guy with pleasant contents about ebpf and kernel technologies 🌟 **(Recommended)**
 - [Isovalent Blog](https://isovalent.com/blog/): More about ebpf and kernel technologies, especially cilium and sub-projects of **cilium** 🌟 **(Recommended)**
-## AI-Native Era
+- [CloudNativeNow](https://cloudnativenow.com/): The blog about Cloud Native Ecosystem 🌟 **(Recommended)**
+- [CloudNativeDeepDive](https://www.cloudnativedeepdive.com/): The interest blog about Cloud Native, KubeCon, and more interesting 🌟 **(Recommended)**
+- [Kubesimplify](https://blog.kubesimplify.com/): Deep dives on Kubernetes, AI infrastructure, GitOps, and the cloud-native stack, written by practitioners. 🌟 **(Recommended)**
+## AI-Native
 
+- [Google - The open AI-native stack on Kubernetes: From open models to distributed inference and agents](https://cloud.google.com/blog/topics/developers-practitioners/the-open-ai-native-stack-on-kubernetes-from-open-models-to-distributed-inference-and-agents)
 - [JimmySong - Cloud Native Enterprise Transformation: In-Depth Analysis of the AI-Native Era](https://jimmysong.io/blog/ai-native-era-beginning/)
 ## Bootstrap Articles
 
@@ -82,6 +86,7 @@ Cloud Native usually relate with Containerization, Kubernetes, and Architecture 
 - [The Linux Foundation - Projects](https://www.linuxfoundation.org/projects): Browse all projects hosted by The Linux Foundation 🌟 **(Recommended)**
 - [AI Native Landscape (OSS) - Jimmy Song](https://landscape.jimmysong.io/) 🌟 **(Recommended)**
 - [The Linux Foundation Landscape](https://landscape.linuxfoundation.org/?group=technology-sectors&view-mode=grid) with Discovery [Sub LF Landscapes](https://landscapes.dev/)🌟 **(Recommended)**.
+- [CNCF Landscape A to Z](https://cncf-landscape-a-to-z.com/): A fun collection and blogs about specific CloudNative system per two weeks.
 ## Linux Foundation Ecosystem
 
 - [LFX - Mentor Dashboard](https://mentorship.lfx.linuxfoundation.org/#projects_all): Mentorship Leaderboard
@@ -171,7 +176,8 @@ Cloud Native usually relate with Containerization, Kubernetes, and Architecture 
 - [kubriX](https://github.com/suxess-it/kubriX): a **curated**, **opinionated**, and **highly flexible** Internal Developer Platform (IDP) for Kubernetes
 - [Kusion](https://www.kusionstack.io/docs/) : An intent-driven **Platform Orchestrator**, which sits at the core of an **Internal Developer Platform (IDP)**
 - [meshery](https://github.com/meshery/meshery): A self-service engineering platform, [Meshery](https://meshery.io/), is the open source, cloud native manager that enables the design and management of all Kubernetes-based infrastructure and applications (multi-cloud).
-- [openchoreo](https://github.com/openchoreo/openchoreo): OpenChoreo is an open-source internal developer platform (IDP) 🌟 **(Recommended)**
+- [openriti](https://github.com/openriti-platform/openriti): OpenRiti (Former OpenChoreo) is an open-source internal developer platform (IDP) 🌟 **(Recommended)**
+- [CAIPE](https://github.com/caipe-io/ai-platform-engineering): CAIPE is an open-source AI platform for building, governing, and operating AI agents and agentic workflows
 - [Qovery](https://hub.qovery.com/docs/getting-started/what-is-qovery/) : the **Internal Developer Platform (IDP)** that cuts noise for developers with paved paths to production
 - [Upbound](https://docs.upbound.io/): Build autonomous infrastructure platforms ready for the age of autonomous systems. Upbound support and hosting the packages of crossplane, check more at [Upbound Marketplace](https://marketplace.upbound.io/)
 ## Internal Developer Platform (IDP) Framework

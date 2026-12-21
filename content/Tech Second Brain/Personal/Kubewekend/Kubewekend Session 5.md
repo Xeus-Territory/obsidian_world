@@ -59,7 +59,7 @@ Back to `kubelet`, this one have some characteristic to concern about
 - Check about config at `/var/lib/kubelet/config.yaml` - *Same as configuration if you have look on session via API*
 - Container runtime inside `image` use via `containerd.sock` - *socket container like `dockerd` but lightweight, usually use both of them, it better together. Read more at: [containerd vs. Docker: Understanding Their Relationship and How They Work Together](https://www.docker.com/blog/containerd-vs-docker/)*
 
-	![[thumbnail-container-service-layer.png]]
+	![[thumbnail-container-service-layer-as-docker.png]]
 
 >[!question]
 >If you want to understand `Container Runtime` with `containerd`, it plays role as interface stand between for helping your container interact with operation system, and `dockerd` is the higher level which provide more feature for developer. That's it 😄, usually inside container just have `containerd` for optimize resources and reduce the complexity
