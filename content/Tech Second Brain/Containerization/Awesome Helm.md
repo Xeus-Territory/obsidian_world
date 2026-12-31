@@ -279,6 +279,15 @@ If you wanna specific version, you can add additional option flag `--version`
 helm install <name-release> --version <version> <chart-url>
 ```
 
+>[!tip] Advantage installation 🌟 **(Recommended)**
+>To combine both upgrade and install (if not exist), I recommend you to use `--install` with `upgrade` command for better experience when use `helm`
+>```bash
+># Basic
+>helm upgrade --install <name-release> <chart-url> --version <version>
+># Reuse values, or reset and reuse-values
+>helm upgrade --install <name-release> <chart-url> --version <version> --reuse-values
+>helm upgrade --install <name-release> <chart-url> --version <version> --reset-then-reuse-values
+> ```
 ### helm list
 
 To list releases on namespace
@@ -305,6 +314,29 @@ To uninstall a release
 helm uninstall RELEASE_NAME [...] [flags]
 ```
 
+### helm rollback
+
+If you have requirement to rollback before when get the mistake, or just expriment and back to stable version. You can combine [`history`](https://helm.sh/docs/helm/helm_history) and [`rollback`](https://helm.sh/docs/helm/helm_rollback/) to determine and rollback chart to version you want
+
+```bash
+# Find the revision you want to
+# Status:
+# • deployed: Currently active revision in the cluster.
+# • superseded: Older revision replaced by a newer upgrade or rollback.
+# • failed: An install or upgrade that did not complete cleanly (often leaves an incomplete state).
+# • pending-upgrade / pending-install / pending-rollback: An operation interrupted mid-flight (e.g., CI timeout or killed pod), which blocks future upgrades until resolved.
+
+helm history RELEASE_NAME [flags]
+
+# To read the values of older revision (for review, or backup to re-apply)
+helm get values <release-name> -n <namespace> --revision <N>
+# # get override + default chart
+helm get values <release-name> -n <namespace> --revision <N> --all
+
+# When figure out what you want, run rollback
+helm rollback <release-name> <N> -n <namespace>
+helm rollback <release-name> <N> -n <namespace> --dry-run # to check first
+```
 # Debug Template
 
 Explore more at [Helm - Debugging Templates](https://helm.sh/docs/chart_template_guide/debugging/)

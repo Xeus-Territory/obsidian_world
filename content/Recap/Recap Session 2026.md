@@ -17,9 +17,9 @@ To preserve the authenticity of my voice, I have written this post in my native 
 
 Vậy là một năm nữa đã trôi qua, một năm mà đã có rất nhiều thay đổi trong cách mọi thứ vận hành, từ xã hội cho đến những thói quen hằng ngày, và đứng dưới góc nhìn của một người làm công nghệ, tôi bị choáng ngợp với những điểm thay đổi này bởi vì sự xuất hiện của cụm từ AI (Trí tuệ nhân tạo) ngày một nhiều và có sức nặng hơn.
 
-Hi, như hằng năm tôi lại giới thiệu bản thân, tôi là Nghĩa Nguyễn hoặc là Xeus Nguyen, hiện vẫn là một DevOps/MLOps Engineer nhưng tạm thời có một ít thay đổi ở title vì hiện tại tôi đang theo đuổi một con đường mới, với tư cách là một PO (Product Owner) và là một Platform Engineer của các OpenSources thuộc [W'xOps IDP](https://www.wxops.cloud/), một cộng đồng nhỏ được thành lập bởi tôi, vốn là một sản phẩm định hướng thương mại (Enterprise) nay đã chuyển hoàn toàn thành mã nguồn mở (Open Source), và tôi sẽ chia sẻ với bạn nhiều hơn ở phần bên dưới.
+Hi, như hằng năm tôi xin lại giới thiệu bản thân một chút, tôi là Nghĩa Nguyễn hoặc là Xeus Nguyen, hiện vẫn là một DevOps/MLOps Engineer nhưng tạm thời có một ít thay đổi ở title vì hiện tại tôi đang theo đuổi một con đường mới, với tư cách là một PO (Product Owner) và là một Platform Engineer của các OpenSources thuộc [W'xOps IDP](https://www.wxops.cloud/), một cộng đồng nhỏ được thành lập bởi tôi, vốn là một sản phẩm định hướng thương mại (Enterprise) nay đã chuyển hoàn toàn thành mã nguồn mở (Open Source), và tôi sẽ chia sẻ với bạn nhiều hơn ở phần bên dưới.
 
-Đối với bản thân tôi, tôi nghĩ 2026 trên phương diện là một gã theo đuổi các giấc mơ, tôi nghĩ tôi đã khá thành công với hầu hết các nhiệm vụ đặt ra được hoàn thành trọt lọt. Những cũng chính sự kết thúc của điều đó (sớm thôi), cũng dấy lên những câu hỏi lớn của bản thân về chặng đường tiếp theo, nói không sai khi tôi đã rơi vào khủng hoảng hiện sinh ở những năm tháng của tuổi trẻ, khi tôi mới bước sang 25 tuổi. Tôi chỉ đang mơ hồ, và không biết rằng bản thân mình sẽ làm được những gì thú vị tiếp theo, nhưng tôi biết tôi vẫn sẽ chọn công nghệ và viết lách, hai thứ mà tôi làm tốt nhất, ít nhất là như vậy để tiếp tục nuôi những hoài bảo lớn, một lần nữa bài viết này sẽ tương đối dài và hi vọng bạn có thể cân nhắc thời gian để đọc nó. Dưới đây là một sườn bài tôi nghĩ bạn sẽ đọc được trong bài **Recap 2026** này
+Đối với bản thân tôi, tôi nghĩ 2026 trên phương diện là một gã theo đuổi các giấc mơ, tôi nghĩ tôi đã khá thành công với hầu hết các nhiệm vụ đặt ra được hoàn thành trót lọt. Những cũng chính sự kết thúc của điều đó (sớm thôi), cũng dấy lên những câu hỏi lớn của bản thân về chặng đường tiếp theo, nói không sai khi tôi đã rơi vào khủng hoảng hiện sinh ở những năm tháng của tuổi trẻ, khi tôi mới bước sang 25 tuổi. Tôi chỉ đang mơ hồ, và không biết rằng bản thân mình sẽ làm được những gì thú vị tiếp theo, nhưng tôi biết tôi vẫn sẽ chọn công nghệ và viết lách, hai thứ mà tôi làm tốt nhất, ít nhất là như vậy để tiếp tục nuôi những hoài bảo lớn, một lần nữa bài viết này sẽ tương đối dài và hi vọng bạn có thể cân nhắc thời gian để đọc nó. Dưới đây là một sườn bài tôi nghĩ bạn sẽ đọc được trong bài **Recap 2026** này
 
 1. **Công nghệ và năm 2026 điên rồ**
 2. **Thể thao, Podcast, âm nhạc**
@@ -31,14 +31,14 @@ Hi, như hằng năm tôi lại giới thiệu bản thân, tôi là Nghĩa Nguy
 
 ![[Pasted image 20261217151152.png]]
 
-Năm 2026 thật ra là một năm điên rồ của công nghệ, nói thật tôi chưa thấy từng thấy cách mạng nào sức ảnh hưởng lớn đến như vậy, các cột mốc mới về nghiên cứu trí tuệ nhân tạo (AI), hàng loạt các công trình nghiên cứu như các mô hình lớn (LLM) mới và cách thức tiếp cận được công bố hàn loạt, e.g: World Model, Multi AI-Agent, Agent Runtime, Agent Sandbox ... Nó đã và đang tạo ra các ranh giới và cột mốc mới về cách mô hình lớn (LLM) được phát triển và sử dụng trong môi trường production.
+Năm 2026 thật ra là một năm điên rồ của công nghệ, nói thật tôi chưa thấy từng thấy cách mạng nào sức ảnh hưởng lớn đến như vậy, các cột mốc mới về nghiên cứu trí tuệ nhân tạo (AI), hàng loạt các công trình nghiên cứu như các mô hình lớn (LLM) mới và cách thức tiếp cận được công bố hàng loạt, e.g: World Model, Multi AI-Agent, Agent Runtime, Agent Sandbox ... Nó đã và đang tạo ra các ranh giới và cột mốc mới về cách mô hình lớn (LLM) được phát triển và sử dụng trong môi trường production.
 
 LLM thực sự thay đổi các mà thế giới này vận hành, ít nhất và hiển nhiên nhất là đối khối ngành công nghệ. Với sức mạnh hiện tại AI và LLM, bạn có thể thấy
 
-- Việc mô hình hóa, và triển khai các ứng dụng WebApp, MobileApp trong chưa đến một buổi chiều, ít nhất là MVP với điều kiện bạn có một nền tảng chắc chắn về Framework, về các công nghệ sử dụng, và điều đó thật sự điên rồ với một tốc đồ mà vốn ít nhất từ 2 - 3 người làm trong vòng 1 tuần đến 1 tháng.
-- Với các mảng khác, đặc biệt là trong OpenSource và Security, AI đang trở thành một công cụ tốt để khai thác và đẩy nhanh tốc độ phát triển của rất nhiều sản phẩm, giải quyết được các bài toán khó và đặt ra được nhiều cột mốc trong giới hạn khám phá, và xây dựng kĩ thuật. Đặc biệt, rất nhiều lỗ hỏng bảo mật, CVE, cũng như hàng loạt mô hình bảo mật làm cốt lõi cho rất nhiều năm qua như RSA, đã và đang bị giải mã dần, khiến điều này cũng là một dấu hiệu để khiến cho người dùng thay đổi nhận thức được tính ứng dụng, và cách AI có thể làm tương tác, nhưng cũng dấy lên nhiều lo lắng về an ninh bảo mật, nhất là về an toàn thông tin trong cuộc sống Internet ngày nay.
+- Việc mô hình hóa, và triển khai các ứng dụng WebApp, MobileApp trong chưa đến một buổi chiều, ít nhất là MVP với điều kiện bạn có một nền tảng chắc chắn về Framework, System Architecture, về các công nghệ sẽ sử dụng, và điều đó thật sự điên rồ với một tốc độ mà vốn cần ít nhất từ 2 - 3 người làm trong vòng 1 tuần đến 1 tháng.
+- Với các mảng khác, đặc biệt là trong OpenSource và Security, AI đang trở thành một công cụ tốt để khai thác và đẩy nhanh tốc độ phát triển của rất nhiều sản phẩm, giải quyết được các bài toán khó và đặt ra được nhiều cột mốc trong giới hạn khám phá, và xây dựng kĩ thuật mới. Đặc biệt, rất nhiều lỗ hỏng bảo mật, CVE, được khai thác, cũng như hàng loạt mô hình bảo mật làm cốt lõi cho rất nhiều năm qua như RSA, đã và đang bị giải mã dần, khiến điều này cũng là một dấu hiệu để khiến cho người dùng thay đổi nhận thức được tính ứng dụng, và cách AI có thể ảnh hưởng lớn như thế nào với IT, nhưng đây cũng dấy lên nhiều lo lắng về an ninh bảo mật, nhất là về an toàn thông tin trong cuộc sống Internet ngày nay.
 
->[!quote] Cảm nhận của một người dùng
+>[!quote] Cảm nhận của tôi về AI
 >Vốn tôi là người không ứng dụng AI quá nhiều trong thời gian còn làm việc, nhưng tôi đang chuyển dần vào việc sử dụng chúng trong rất nhiều công việc, đặc biệt là thời gian tôi bắt đầu phát triển các dự án cá nhân cho W'xOps IDP. Nói thật tôi thấy ấn tượng thay vì sợ hãi, cách một AI Agent trở thành một assistant giúp bạn giải quyết được rất nhiều điểm khuyết (bottleneck) trong việc phát triển và hoàn toàn đẩy nhanh tốc độ phát triển của một sản phẩm, từ tìm kiếm, thực thi theo prompt, cho đến kiểm thử 1 sản phẩm.
 
 Nào cùng nhìn vào các thông tin bên dưới để xem tôi cùng với AI Agent đã làm được những gì trong năm qua
@@ -51,7 +51,7 @@ Năm nay là một năm khá năng động vì hầu hết thời gian tôi dàn
 
 **🌟 [Kubewekend](https://kubewekend.xeusnguyen.xyz/)**
 
-- Một năm tôi tập trung nhiều vào Kubernetes từ việc đào sâu vào các hệ thống cốt lõi từ network cho đến bảo mật, đó là lý do Kubewekend được update thêm rất nhiều feature mới, tập trung vào hỗ trợ người dùng việc phát triển và ứng dụng, được Kubernetes setup cục bộ để triển khai các thí nghiệm về Cloud Native và nhiều thứ liên quan.
+- Một năm tôi tập trung nhiều vào Kubernetes từ việc đào sâu vào các hệ thống cốt lõi từ network cho đến bảo mật, đó là lý do Kubewekend được update thêm rất nhiều feature mới, tập trung vào hỗ trợ người dùng việc phát triển và ứng dụng được Kubernetes, cũng như setup cục bộ để triển khai các thí nghiệm về Cloud Native và nhiều thứ liên quan.
 - Xuất bản hàng loạt các bài viết mới bao quát rất nhiều chủ đề về Authentication, Authorization, và Policies trong Kubernetes, GitOps, Service Mesh, Multi-Cluster, ...
 
 	- [[Kubewekend Session 7|Kubewekend Session 7: Setup new deployment and route traffic to kubewekend cluster]]
@@ -60,7 +60,7 @@ Năm nay là một năm khá năng động vì hầu hết thời gian tôi dàn
 	- [[Kubewekend Session Extra 6|Kubewekend Session Extra 6: Kubernetes Scaling in Action. Try to discovery the Service Mesh with Istio inside Kubewekend Cluster]]
 	- [[Kubewekend Session Extra 7|Kubewekend Session Extra 7: GitOps from day 1 in Kubernetes with ArgoCD]] 
 
-- Triển khai các công cụ scripts để tôi ưu được việc sử dụng Kubewekend, đồng thời làm lại hệ thống documentation riêng cho sản phẩm, khiến hệ thống documentation trở nên liền mạch, thân thiện hơn, để từ đó giúp người dùng dễ dàng tra cứu và sử dụng Kubewekend.
+- Triển khai các công cụ scripts để tối ưu được việc sử dụng Kubewekend, đồng thời làm lại hệ thống documentation riêng cho sản phẩm, khiến hệ thống documentation trở nên liền mạch, thân thiện hơn, để từ đó giúp người dùng dễ dàng tra cứu và sử dụng Kubewekend.
 
 >[!done]
 >Nhìn chung, với Kubewekend, đây là một thành quả lớn của tôi trong năm 2026, mặc dù không được quá nhiều người đón nhận, có lẽ vì tính chất đặc thù và không ai mong muốn trade off cho một sản phẩm chưa đạt được độ chín, như các công cụ lớn khác. Nhưng đây là nơi mà tôi đã bỏ rất nhiều tâm huyết vào để hoàn thiện được một chương trình đào tạo lớn, ghi lại những gì đã và đang là những công nghệ hỗ trợ đắc lực cho các kĩ sư trong và ngoài nước.
@@ -163,13 +163,13 @@ Bonus thêm 1 video tôi coi gần đây của CEO LAB và thấy các góc nhì
 
 ![[Pasted image 20261221145041.png]]
 
-Với Thể Thao, đây là một chủ đề mà tôi  dành nhiều thời gian để thích nghi, trải nghiệm và đặc biệt dành tình cảm mới cho trái bóng cam. Từ rất lâu rồi khi lúc tôi muốn thực sự chơi bóng rổ đã quá hơn 5 năm từ ngày gần nhất cầm trái bóng, và chơi một trận bóng dù nhiều người hay một người. Để rồi chính thời gian career break trong năm nay đã cho tôi một khoảng để làm điều tôi muốn, cổ vũ các đội bóng mà tôi yêu thích, và xem những cầu thủ mà tôi ngưỡng mộ.
+Với Thể Thao, đây là một chủ đề mà tôi dành nhiều thời gian để thích nghi, trải nghiệm và đặc biệt dành tình cảm mới cho trái bóng cam. Từ rất lâu rồi khi lúc tôi muốn thực sự chơi bóng rổ đã quá hơn 5 năm từ ngày gần nhất cầm trái bóng, và chơi một trận bóng dù nhiều người hay một người. Để rồi chính thời gian career break trong năm nay đã cho tôi một khoảng để làm điều tôi muốn, cổ vũ các đội bóng mà tôi yêu thích, và xem những cầu thủ mà tôi ngưỡng mộ.
 
 Sau gần vài năm ít coi bóng, tôi đã được tận hưởng một series BO7 Playoff đúng nghĩa giữa hai thế lực lớn của nền bóng rổ NBA, và tôi thực sự được sống trong mỗi trận đấu. *"Dame, it's been to long for have this feeling"*. Tôi yêu bóng rổ vì tính đối kháng cao, nhưng những câu chuyện off court cũng là thứ đáng nói và khiến tôi có nhiều motivation để vẫn tiếp tục tin tưởng vào câu chuyện công nghệ của chính bản thân.
 
 ![[Pasted image 20261220223910.png]]
 
-[**Victor Wembeyama**](https://www.espn.com/nba/player/_/id/5104157/victor-wembanyama), thằng cu 2004 này là 1 superstar đích thực và là một trong những cầu thủ đáng coi bậc nhất NBA hiện tại, và chính cách sống, cách training và chơi bóng của Vic là một bài học đáng giá cho bất cứ, với ngoại hình khác biệt, Vic lấy đó làm lợi thế để train mình thành một con quái vật thật thú dưới bảng rổ, cũng như là một người đàn ông đặc biệt lúc off court. Câu nói *"Life is so short"* luôn ám ảnh tôi khi nghe Vic nói về câu nói trong Podcast gần đây của anh ta, đây là khi Vic mắc cục máu đông (Blood Clot) ở vai khiến anh chàng phải tạm dừng thi đấu năm 2025 khi mới bước vào năm thứ 2 của sự nghiệp.
+[**Victor Wembeyama**](https://www.espn.com/nba/player/_/id/5104157/victor-wembanyama), cu em 2004 này là 1 superstar đích thực và là một trong những cầu thủ đáng coi bậc nhất NBA hiện tại, và chính cách sống, cách training và chơi bóng của Vic là một bài học đáng giá cho bất cứ, với ngoại hình khác biệt, Vic lấy đó làm lợi thế để train mình thành một con quái vật thật thú dưới bảng rổ, cũng như là một người đàn ông đặc biệt lúc off court. Câu nói *"Life is so short"* luôn ám ảnh tôi khi nghe Vic nói về câu nói trong Podcast gần đây của anh ta, đây là khi Vic mắc cục máu đông (Blood Clot) ở vai khiến anh chàng phải tạm dừng thi đấu năm 2025 khi mới bước vào năm thứ 2 của sự nghiệp.
 
 >[!quote]
 >Câu truyện truyền cảm ở đây đó là phải cố gắng không nên lãng phí bất cứ cơ hội nào, dù khả năng của mình chưa đạt được vì thời gian là có hạn, một điều gì đó không mong muốn có thể đến và cuốn đi tất cả, vì thế hãy luôn chuẩn bị sẵn sàng.
@@ -178,13 +178,13 @@ Sau gần vài năm ít coi bóng, tôi đã được tận hưởng một serie
 
 Và người đặc biệt thứ hai, là cố VĐV [**Kobe Bryant**](https://www.basketball-reference.com/players/b/bryanko01.html), với những câu nói kinh điển trong làng bóng cam, cho thấy khi chất của đàn ông này không bao giờ bỏ cuộc, luôn nhẫn nại, kiên trì, và nổ lực hết mình cho đến khi đạt được thành công. Và quả thật không sai, Kobe đã để lại một di sản lớn, là một tượng đài bất diệt gắn liền với cái tên Black Mamba, và câu nói *"Job is not finished"*
 
-Tôi có add hẳn Kobe quote cũng như các podcast của Kobe khi kể về hành trình đi lên chuyên nghiệp, chơi bóng, và cho đến khi trở thành một tượng đài bóng rổ. RIP KB24
+Tôi có thêm hẳn Kobe quote cũng như podcast của Kobe khi kể về hành trình đi lên chuyên nghiệp, chơi bóng, và cho đến khi trở thành một tượng đài bóng rổ. RIP KB24
 
 <div align="center">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/AekmtsW7ja0?si=IKna4n3sXDRveLU9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Và câu chuyện cuối cùng trong NBA gần đây, đó là về [**Yaxel Lenderborg**](https://www.espn.com/nba/player/_/id/5175737/yaxel-lendeborg), một anh chàng 2k2 draft muộn khi đã 24 tuổi mới có trận đấu đầu tiên ở NBA, và hành trình từ một cầu thủ nghiệp dư cho đến NBA là một câu chuyện tuyệt đẹp của Lenderborg. Qua đó cho thấy được một bản ngã của một người chơi bóng vì gia đình, vì mong muốn vực dậy bản thân, và chứng tỏ được giá trị của bản thân, và yeah he got it, and still try to best, cap.
+Và câu chuyện cuối cùng trong NBA gần đây, đó là về [**Yaxel Lenderborg**](https://www.espn.com/nba/player/_/id/5175737/yaxel-lendeborg), một anh chàng 2002 draft muộn khi đã 24 tuổi mới có trận đấu đầu tiên ở NBA, và hành trình từ một cầu thủ nghiệp dư cho đến NBA là một câu chuyện tuyệt đẹp của Lenderborg. Qua đó cho thấy được một bản ngã của một người chơi bóng vì gia đình, vì mong muốn vực dậy bản thân, và chứng tỏ được giá trị của bản thân. *"Yeah he got it, and still try to best, cap"*.
 
 <div align="center">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RzoF1LetfPA?si=NYCEl-Kdw_3G1kda" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -230,7 +230,7 @@ Tôi dành sự quan một sự nể phục cho hành trình của Ishowspeed, t
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QqpsWy7f3RU?si=L4KuHs7rEYpsdLL6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Và một bài học nữa đó là khi và chỉ khi ta thực sự làm, ta sẽ thực sự sống, đó là những gì mà tôi nghĩ ai cũng nên có một chút trong mình. Trong một thời đại mà mọi thứ trở nên rẻ hơn, như tri thức chẳng hạn, việc bạn có hành động hay không chính là một khoảnh khắc quyết định bạn có thực sự bước ra vùng an toàn để có thể chạm đến những chỗ mà bản thân mong muốn hay không, đó chính là một câu hỏi, một lời nghi ngờ, nhưng cũng là một câu nói động lực "It's Now or Never"
+Và một bài học nữa đó là khi và chỉ khi ta thực sự làm, ta sẽ thực sự sống, đó là những gì mà tôi nghĩ ai cũng nên có một chút trong mình. Trong một thời đại mà mọi thứ trở nên rẻ hơn, như tri thức chẳng hạn, việc bạn có hành động hay không chính là một khoảnh khắc quyết định bạn có thực sự bước ra vùng an toàn để có thể chạm đến những chỗ mà bản thân mong muốn hay không, đó chính là một câu hỏi, một lời nghi ngờ, nhưng cũng là một câu nói động lực *"It's Now or Never"*
 
 <div align="center">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fsb8MnBOmrE?si=onCvXhhheJ0z5h9c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -241,9 +241,9 @@ Và một bài học nữa đó là khi và chỉ khi ta thực sự làm, ta s�
 </div>
 
 >[!quote] Tôi nhận ra
->Đôi khi kẻ mà ta phải đối diện nhiều nhất không phải là ai ngoài xã hội kia cả, mà là chính bản thân ta, ta muốn gì, ta cần làm gì, và ta sẽ như nào. Đó là khi khủng hoảng hiện sinh hiện ra, và đôi khi podcast chính là cách mà tôi nghe được những bài học mới để tái định nghĩa những con đường trước mắt của ta, tôi chẳng có gì hơn hai chữ kiến thức, tôi muốn làm được nhiều, và tôi nghĩ ai cũng vậy. Chỉ là ta chưa đúng lúc, tại thời điểm này ta phải học cách làm quen, chấp nhận, học hỏi, và trưởng thành, hãy làm tất cả những gì có thể, hãy cố gắng kiếm soát những gì mình có khả năng, và hãy đừng để thời gian này trở nên lãng phí. Life is too short, life is not fair, and my lession is learn how to get used it !
+>Đôi khi kẻ mà ta phải đối diện nhiều nhất không phải là ai ngoài xã hội kia cả, mà là chính bản thân ta, ta muốn gì, ta cần làm gì, và ta sẽ như nào. Đó là khi khủng hoảng hiện sinh hiện ra, và đôi khi podcast chính là cách mà tôi nghe được những bài học mới để tái định nghĩa những con đường trước mắt của mình, tôi chẳng có gì hơn hai chữ kiến thức, tôi muốn làm được nhiều, và tôi nghĩ ai cũng vậy. Chỉ là ta chưa đúng lúc, tại thời điểm này ta phải học cách làm quen, chấp nhận, học hỏi, và trưởng thành, hãy làm tất cả những gì có thể, hãy cố gắng kiếm soát những gì mình có khả năng, và hãy đừng để thời gian này trở nên lãng phí. *"Life is too short, life is not fair, and my lession is learn how to get used it !"*
 
-Và cái hay nhất của năm nay với tôi, tôi nghĩ là âm nhạc nó thể hiện được rất nhiều khía cạnh của đời sống, nhân sinh quan, và giá trị cảm xúc. Âm nhạc hằng năm vẫn là bản danh sách phản ánh rõ về góc nhìn của tôi với xã hội, tôi nghĩ tôi không có một type nhạc nào cũ thể, chỉ là nó có đến đúng lúc, đúng thời gian, về cái cách mà thông điệp nó muốn truyền tải.
+Và cái hay nhất của năm nay với tôi, tôi nghĩ là âm nhạc nó thể hiện được rất nhiều khía cạnh của đời sống, nhân sinh quan, và giá trị cảm xúc. Âm nhạc hằng năm vẫn là bản danh sách phản ánh rõ về góc nhìn của tôi với xã hội, tôi nghĩ tôi không có một type nhạc nào cụ thể, chỉ là nó có đến đúng lúc, đúng thời gian, về cái cách mà thông điệp nó muốn truyền tải.
 
 ![[Pasted image 20261221105203.png|center]]
 
@@ -311,12 +311,12 @@ Tôi muốn dành sự đặt biệt để nhớ lại một trong những hành
 
 Xuất phát từ suy nghĩ bâng quơ, cũng như là ý định nhen nhóm khi nghỉ việc của tôi đó là ít nhất một lần đặt chân ra nước ngoài, và tham gia được một hội nghị quốc tế nào đó, và Nhật Bản là đích đến phù hợp. Nó đảm bảo được cả 2 lý do, trải nghiệm văn hóa và học hỏi giao lưu về công nghệ với bạn bè quốc tế. Thế nhưng hành trình để được bay là một trải nghiệm, cũng như là tôi hiểu rõ đôi khi phải thực tế, phải rõ ràng thì mọi chuyện sẽ khá dễ dàng, đặc biệt trong việc xin Visa để được bay sang Nhật.
 
-Về vé máy bay, hội nghị, hộ chiếu tôi đã chuẩn bị từ tận tháng 1 dù không biết có được đi không, thế những sự thật thực tế khi tôi hỏi làm Visa lần đầu tiên, tôi nghĩ tôi đã tạch và chắc sẽ không có cơ hội để đi Nhật. Thế nhưng, từ việc trao đổi, làm việc, và học hỏi kinh nghiệm xin Visa từ Gemini, tôi không phủ nhận về độ chính xác thế nhưng chính Gemini là người bạn làm Visa, cho đến hỗ trợ tôi lên kế hoạch khi ở Nhật, và điều gì đến cũng đến chiếc Visa đã được đóng vào T6/2026, và tôi biết mình sẽ được sang Nhật. Một cảm giác khó tả, trong suốt hơn 1 tháng 5/2026, tôi chạy đủ nơi photo, in ấn các giấy tờ, làm các văn bản, xin hội nghị các thư mời, mặc dù gặp khá nhiều khó khăn nhưng rút cuộc tôi đã làm được, và dame, it's awesome as fuck.
+Về vé máy bay, hội nghị, hộ chiếu tôi đã chuẩn bị từ tận tháng 1 dù không biết có được đi không, thế những sự thật thực tế khi tôi hỏi làm Visa lần đầu tiên, tôi nghĩ tôi đã tạch và chắc sẽ không có cơ hội để đi Nhật. Thế nhưng, từ việc trao đổi, làm việc, và học hỏi kinh nghiệm xin Visa từ Gemini, tôi không phủ nhận về độ chính xác thế nhưng chính Gemini là người bạn làm Visa, cho đến hỗ trợ tôi lên kế hoạch khi ở Nhật, và điều gì đến cũng đến chiếc Visa đã được phê duyệt vào T6/2026, và tôi biết mình sẽ được sang Nhật. Một cảm giác khó tả, trong suốt hơn 1 tháng 5/2026, tôi chạy đủ nơi photo, làm các công việc giấy tờ, văn bản, cũng như xin hội nghị thư mời, mặc dù gặp khá nhiều khó khăn nhưng rút cuộc tôi đã làm được, và *"dame, it's awesome as fuck."*
 
-Về những trải nghiệm ở Nhật, tôi có chia sẻ một phần ở bài viết [[For Japan and KubeCon 2026 - Recaps and Keynotes]], nhưng những điều tôi thấy được
+Về những trải nghiệm ở Nhật, tôi có chia sẻ một phần ở bài viết [[For Japan and KubeCon 2026 - Recaps and Keynotes]], nhưng những điều tôi thấy được có thể tóm gọn
 
 - Nhật Bản là một quốc gia đầy tính giáo dục, ngăn nắp, người dân rất điềm tĩnh, và tôi cứ như ở một thế giới mới hoàn toàn.
-- Yokohama và Tokyo sẽ là 2 thành phố tôi sẽ thử ghé lại mỗi lần nếu có dịp sang Nhật, đặc biệt tôi sẽ cố gắng nên làm bạn với người bản địa, bạn sẽ có những trải nghiệm tuyệt vời hơn nhiều.
+- Yokohama và Tokyo sẽ là 2 thành phố tôi sẽ thử ghé lại mỗi lần nếu có dịp sang Nhật, đặc biệt tôi sẽ cố gắng nên làm bạn với người bản địa, từ đó bạn sẽ có thể có những trải nghiệm tuyệt vời hơn.
 - Một mình rong ruổi từ Việt Nam sang Nhật, tôi nghĩ đó chính là một hành trình thú vị của bản thân để tôi có thể kể lại cho những người bạn, anh em, cũng như những ai mong muốn lắng nghe câu chuyện của mình.
 - Hãy học thêm tiếng Nhật, hoặc ngôn ngữ của quốc gia bạn đến, đôi khi tiếng Anh là không đủ để giúp bạn có một cuộc hội thoại gần gũi, hỏi về văn hóa địa phương, cũng như trải nghiệm nhiều góc nhìn của một quốc gia khác.
 
@@ -391,7 +391,7 @@ Với tôi, 25 tuổi là một cột mốc gì đó mà ở châu Á, tôi khô
 
 Thế mới thấy, những điều tưởng chừng như đơn giản, lại trở thành một bức tường vô hình mà tôi phải đối mặt, đó là sự thành công, đó là sự công nhận, đó là thời gian sẽ hết, và đó là ý nghĩa của một cột mốc trong cuộc đời. Đôi khi tôi không biết, tôi có bỏ lỡ những gì mà tôi nên trải nghiệm không, hay cứ đâm đầu vào một vòng quay không có bất cứ một giới hạn nào có thể dừng lại. Chỉ là tôi cảm thấy buồn, thấy cô đơn, và tôi thấy thật vọng về giá trị tôi nhận được để trả lời cho câu hỏi *"thực ra tôi có chọn sai con đường không, và tôi đang làm gì với bản thân mình thế này ?"*
 
-Nhưng ở một mặt khác, với tôi khi còn đi làm tôi đã không coi stress hay áp lực là xấu, nó đều có hai mặt, những năm trước áp lực chính là điều khiến tôi đi xa hơn, chấp nhận liều lĩnh hơn, và nó giúp tôi có được những bước đệm để làm tiếp công việc mà mình yêu thích. Vậy thì khủng hoảng  hiện sinh ở tuổi 25 có tốt không, tôi cũng chưa biết nữa nhưng nó tái khẳng định là tôi vẫn sẽ phải tiếp tục tìm, không một ai có thể biết điều gì sẽ xảy ra cả, một năm 2026 với đầy sự phát triển của công nghệ, nhà nhà, ai ai cũng đã dần dần tiếp cận với công nghệ, đó chính là bản chất của xã hội dần chuyển dời và trở nên thay đổi, thì tôi vẫn không nghĩ bản thân của mình nên là bất cứ một cột mốc nào cả, đó chỉ là những thước đo vô hình mà tôi nghĩ ai rồi cũng sẽ vạch ra, thế nên
+Nhưng ở một mặt khác, với tôi khi còn đi làm tôi đã không coi stress hay áp lực là xấu, nó đều có hai mặt. Khoảng thời gian về trước, áp lực chính là điều khiến tôi đi xa hơn, chấp nhận liều lĩnh hơn, và nó giúp tôi có được những bước đệm để làm tiếp công việc mà mình yêu thích. Vậy thì khủng hoảng  hiện sinh ở tuổi 25 có tốt không, tôi cũng chưa biết nữa nhưng nó tái khẳng định là tôi vẫn sẽ phải tiếp tục tìm, không một ai có thể biết điều gì sẽ xảy ra cả, một năm 2026 với đầy sự phát triển của công nghệ, nhà nhà, ai ai cũng đã dần dần tiếp cận với công nghệ, đó chính là bản chất của xã hội dần chuyển dời và trở nên thay đổi, thì tôi vẫn không nghĩ bản thân của mình nên là bất cứ một cột mốc nào cả, đó chỉ là những thước đo vô hình mà tôi nghĩ ai rồi cũng sẽ vạch ra, thế nên
 
  - Tôi chọn thành thật với bản thân, biết xác định đâu là giới hạn an toàn, không quá ép buộc cũng không quá thả trôi. Tôi chọn để tìm lại một nhịp điệu mà chính bản thân mình cần để đối diện với loại khủng hoảng này.
  - Tôi không còn quá nghi ngại về giá trị, nếu tôi vẫn thấy vui tôi vẫn sẽ làm, tôi không lấy đó làm nghĩa vụ nữa, tôi sẽ chỉ làm và tôi sẽ làm khi mà đối với tôi điều đó vẫn có ý nghĩa. Không còn một thứ gì đó hào nhoáng, không phải là làm cho ai đó công nhận, mà đó là thành thật với bản thân mình rằng, không ở đâu cả, tôi vẫn là tôi, vẫn là một người yêu công nghệ, là con người của gia đình, và là một thằng nhóc bốc đồng không muốn hòa tan vào bất cứ một ai cả.
@@ -399,7 +399,7 @@ Nhưng ở một mặt khác, với tôi khi còn đi làm tôi đã không coi 
  - Khủng hoản hiện sinh, sẽ mãi tồn tại ở bất cứ độ tuổi nào, ta nên học chấp nhận nó và cho nó là một phần của chính ta. Tôi nghĩ khi trưởng thành, góc nhìn và nhân sinh quan của bạn sẽ thay đổi khi đó giá trị của bạn cũng sẽ thay đổi, đừng cố chấp lấy một thước đó, hay một cột mốc nào và gắn làm giá trị đo cho chính bản thân bạn. Tôi nghĩ ai cũng sẽ tự hiểu, đến một lúc, đối với ta, sẽ có những khoảnh khắc an toàn, những giá trị cốt lõi mà ta cần nắm bắt, và một tâm thế đối diện khi bất cứ điều gì cũng có thể xảy ra.
 
 >[!quote] Nhìn lại
->Vậy thì, khi lấy hết thành tích, lấy hết giá trị của một con người ra thì ta còn lại những gì. Theo tôi, đó là sự tử tế, tử tế cho đi và tử tệ nhận lại, sự tử tế không phải là đánh đổi, không phải là hi sinh, mà là sự chân thành. Tôi muốn ai trong chúng ta khi đọc đến đây, cũng bình an, cũng mạnh khỏe, cũng tìm ra những con đường mới, tuy nó chông gai, tuy nó khó khăn, thì chỉ khi ta thành thật với bản thân ta, mong muốn của ta, thì khi đó bản thân mới tiếp tục trưởng thành và tiến về phía trước. Chúc cho ai cũng sẽ tìm được điều đó.
+>Vậy thì, khi lấy hết thành tích, lấy hết giá trị của một con người ra thì ta còn lại những gì. Theo tôi, đó là sự tử tế, tử tế cho đi và tử tế nhận lại, sự tử tế không phải là đánh đổi, không phải là hi sinh, mà là sự chân thành. Tôi muốn ai trong chúng ta khi đọc đến đây, cũng bình an, cũng mạnh khỏe, cũng tìm ra những con đường mới, tuy nó chông gai, tuy nó khó khăn, thì chỉ khi ta thành thật với bản thân ta, mong muốn của ta, thì khi đó bản thân mới tiếp tục trưởng thành và tiến về phía trước. Chúc cho ai cũng sẽ tìm được điều đó.
 
 # Nhìn lại và những mục tiêu mới
 
@@ -409,9 +409,9 @@ Và đây là phần cuối của bài viết, tôi chỉ muốn tóm lại mộ
 
 Với 2026, đây là một năm trọn vẹn, tôi đã bước ra vùng an toàn bắt đầu những gì đó là của riêng mình, tuy không khởi sắc nhưng nó đọng lại cho tôi nhiều bài học mới, nhiều góc nhìn mới, và cả những thói quen mới. Đây là những điều mà tôi đã cố gắng và hoàn thành suốt năm 2026
 
-- Khởi động một chuyến hành trình mới với W'xOps IDP, và có những định nghĩa đầu tiên trong quá trình làm nên một tổ chức, một sản phẩm.
+- Khởi động một chuyến hành trình mới với W'xOps IDP, và có những định nghĩa đầu tiên trong quá trình làm nên một tổ chức, một sản phẩm. Dẫu có nhiều quyết định sai lầm, nhưng cũng là những lần khai phá được nhiều khía cạnh mới của bản thân trong quá trình làm sản phẩm.
 - Đặt chân tới vùng đất mới cả nghĩa đen và nghĩa bóng, học được thêm nhiều bài học mới về việc chuẩn bị, cho đến thực hiện nó một cách trọn vẹn nhất. Cảm ơn chuyến đi Nhật đầu tiên, sẽ không phải là lần cuối cùng.
-- Tham gia được một hội thảo công nghệ lớn KubeCON.
+- Tham gia được một hội thảo công nghệ lớn KubeCON tại Nhật Bản.
 - Chăm lo sức khỏe, chơi một môn thể thao yêu thích - bóng rổ.
 - Chăm lo và dành thời gian nhiều hơn cho gia đình.
 
@@ -431,5 +431,5 @@ Với năm 2027, tôi nghĩ sẽ là một năm đầy khó khăn về công vi�
 >Tôi không muốn nhồi nhét quá nhiều thứ vào năm tiếp theo, tôi chỉ biết là tôi sẽ cố gắng hết sức, không phải cố gắng vì bất cứ ai, và cũng không ép bản thân mình đến cực hạn nữa. Tôi nghĩ đôi khi tôi đã thúc đẩy mình tới giới hạn quá sớm, và tôi nghĩ nên dành thời gian để tận hưởng được những gì tôi có thể làm nhiều hơn, thay vì chăm chăm vào những tham vọng lớn, mà rất khó để đạt nó trong một sớm một chiều.
 
 >[!quote] Một lần nữa
->Chúc các bạn những ai đọc đến đây, một lời chúc đầy sức khỏe, đầy thành công, và có nhiều năng lượng cho một năm mới sắp đến. Hãy luôn là mình, luôn đam mê, luôn công hiến, biết chăm lo cho bản thân, và hi vọng mọi điều sẽ đến với mình theo những cách khác nhau những sẽ ổn cả. Đây là bài blog của cùng trên kênh trong năm nay, hi vọng các bạn sẽ tiếp tục đồng hành với tôi, Xeus Nguyen trên chặng đường tiếp theo, và hẹn các bạn trong năm mới 2027. Vậy thì chúc mừng giáng sinh (Merry Christmas) ☃️🎄 và chúc mừng năm mới 2027 (Happy new year) 🎆🧨.
+>Chúc các bạn những ai đọc đến đây, một lời chúc đầy sức khỏe, đầy thành công, và có nhiều năng lượng cho một năm mới sắp đến. Hãy luôn là mình, luôn đam mê, luôn cống hiến, biết chăm lo cho bản thân, và hi vọng mọi điều sẽ đến với mình theo những cách khác nhau những mọi chuyện rồi sẽ ổn cả. Đây là bài blog của cuối cùng trên kênh trong năm nay, hi vọng các bạn sẽ tiếp tục đồng hành với tôi, Xeus Nguyen trên chặng đường tiếp theo, và hẹn các bạn trong năm mới 2027. Vậy thì chúc mừng giáng sinh (Merry Christmas) ☃️🎄 và chúc mừng năm mới 2027 (Happy new year) 🎆🧨.
 

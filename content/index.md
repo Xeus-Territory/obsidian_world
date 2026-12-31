@@ -16,7 +16,7 @@ description: "The short summary and information about me (Xeus Nguyen) and my se
 > [!quote] About myself
 >Yo wassup y'all guys, I am Xeus Nguyen, or Nghia Nguyen. I am on my journey to find myself to spark new idea, create new value and live the best moments for my youth, as Product Owner of several projects in W'xOps IDP, Platform Engineer, DevOps Engineer, and as Contributor for Technologies
 > 
->In another way, I am also work as Tech Blogger, author of [`@kubewekend`](https://kubewekend.xeusnguyen.xyz/docs/learn/) and [`@hackwekend`](https://wiki.xeusnguyen.xyz/Tech-Second-Brain/Personal/All-Blogs#hackwekend-series) series, hope my work can bring more efficiently for who visited and attracted by my contribution. From my bottom of heart I want to give huge respect and gratitude for y'all guys ♥️
+>In another way, I am also work as Tech Blogger, author of [`@kubewekend`](https://wiki.xeusnguyen.xyz/Tech-Second-Brain/Personal/All-Blogs#kubewekend-series) and [`@hackwekend`](https://wiki.xeusnguyen.xyz/Tech-Second-Brain/Personal/All-Blogs#hackwekend-series) series, hope my work can bring more efficiently for who visited and attracted by my contribution. From my bottom of heart I want to give huge respect and gratitude for y'all guys ♥️
 
 Find more information about my work below
 
@@ -49,11 +49,33 @@ To discover detail W'xOps IDP and landscape, you can double-check these links be
 3. [Why W'xOps IDP — Purpose, Worth, and Ambition](https://www.wxops.cloud/blog/the-wxops-idp-landscape/)
 4. List of Projects
 
-	- [PerAuth](https://github.com/wxops-idp/PerAuth): Your SCM organisation decides who logs in and what they may do in Kubernetes ☸️. [Documentation](https://wxops-idp.github.io/PerAuth/).
-	- [DARPlane](https://github.com/wxops-idp/DARPlane): The control plane ship toward application and doppelganger ♊
-	- [MilkyDNS](https://github.com/wxops-idp/MilkyDNS): The mysterious milkyway to connect multi-cluster each other 🌌
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/wxops-idp/PerAuth"><img src="https://raw.githubusercontent.com/wxops-idp/.github/main/profile/assets/perauth.png" alt="PerAuth" height="96"></a>
+<h3><a href="https://github.com/wxops-idp/PerAuth">PerAuth</a></h3>
+<sub><b>Security</b> · Alpha</sub>
+<p>Your Git organisation decides who logs in and what they may do in Kubernetes: authentication, authorization and validation policies, as resources.</p>
+<a href="https://wxops-idp.github.io/PerAuth/">Docs</a> · <a href="https://www.wxops.cloud/projects/perauth/">Overview</a>
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/wxops-idp/DARPlane"><img src="https://raw.githubusercontent.com/wxops-idp/.github/main/profile/assets/darplane.png" alt="DARPlane" height="96"></a>
+<h3><a href="https://github.com/wxops-idp/DARPlane">DARPlane</a></h3>
+<sub><b>Agentic</b> · Planned</sub>
+<p>The application plane. It knows your applications, and gives agents and developers a safe, short-lived sandbox to exercise them.</p>
+<a href="https://wxops-idp.github.io/DARPlane/">Docs</a> 
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/wxops-idp/MilkyDNS"><img src="https://raw.githubusercontent.com/wxops-idp/.github/main/profile/assets/milkydns.png" alt="MilkyDNS" height="96"></a>
+<h3><a href="https://github.com/wxops-idp/MilkyDNS">MilkyDNS</a></h3>
+<sub><b>Networking</b> · Alpha</sub>
+<p>A mysterious milkyway between clusters: call a service in another Kubernetes cluster by its name. The clusters keep their own networks, every call is encrypted, and only the clusters you choose get in.</p>
+<a href="https://wxops-idp.github.io/MilkyDNS/">Docs</a> · <a href="https://www.wxops.cloud/projects/milkydns/">Overview</a>
+</td>
+</tr>
+</table>
 
-![[thumbnail-wxops-idp-projects.png]]
+![[wxops-idp-banner.jpg]]
 
 >[!quote] Kubewekend Has a New Look
 >While refactoring and expanding **Kubewekend**, I focused on streamlining the codebase and building intuitive, user-friendly CLI scripts for anyone who wants to spin up their own Kubernetes cluster and experiment with cloud-native tools. If you want to explore installation steps, quickstart guides, and hands-on labs, or contribute improvements and open Pull Requests, head over to [Kubewekend Documentation](https://kubewekend.xeusnguyen.xyz/) and the [GitHub Repository](https://github.com/Xeus-Territory/kubewekend).

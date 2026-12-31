@@ -26,6 +26,10 @@ curl cht.sh/<command-want-to-explore>
 If you want alternative version, I would say you prefer to [tldr](https://github.com/tldr-pages/tldr)
 
 ```bash
+# Install with pip
+pip install tldr
+
+# Usage
 tldr <command-want-to-explore>
 ```
 # In-house Commands
@@ -75,6 +79,7 @@ This is one of most useful command when you work with HTTP request for testing, 
 - [Linuxize - curl cheatsheet](https://linuxize.com/cheatsheet/curl/)
 - [DevHint - curl cheatsheet](https://devhints.io/curl)
 - [DigitalOcean - How to Download Files with cURL](https://www.digitalocean.com/community/tutorials/workflow-downloading-files-curl)
+- [Curl.se - The Art Of Scripting HTTP Requests Using curl](https://curl.se/docs/httpscripting.html)
 
 You can use `curl` with simple behavior with single flag option like
 
@@ -108,6 +113,9 @@ curl -k url
 curl -u auth:pass url
 # Request with Cert
 curl --cacert cacert.crt --cert client.crt --key client.key
+# Request with Proxy, format: <[+]host:port:addr[,addr]...> (Resolve the host+port to this address)
+# ref: https://docs.acquia.com/acquia-cloud-platform/help/92831-use-curls-resolve-option-pin-request-ip-address
+curl --resolve example.internal:80:127.0.0.1 http://example.internal
 ```
 
 But the think make `curl` become powerful because it can combine these flag to each others and here some useful command
@@ -154,10 +162,20 @@ You can use `du` command for list all size inside your directory
 
 ```bash
 # List folder only
-du -csh xeusnguyen.xyz
+du -csh /home/xeusnguyen
 
 # List file inside
-du -csh xeusnguyen.xyz/*
+du -csh /home/xeusnguyen/*
+
+# List down the size in root directory with sort
+# - h: Prints sizes in human-readable format (KB, MB, GB).
+# - --max-depth=1: Summarizes only top-level directories under `/` so the output isn't flooded.
+# - 2>/dev/null: Silences `Permission denied` or `/proc` read errors.
+# - sort -hr: Sorts the human-readable numbers in reverse (largest first).
+# -x, --one-file-system    skip directories on different file systems
+du -h --max-depth=1 / 2>/dev/null | sort -hr
+du -xh --max-depth=1 / 2>/dev/null | sort -hr
+du -xh / 2>/dev/null | sort -hr | head -n 15
 ```
 
 ### `echo`
@@ -569,6 +587,41 @@ openssl x509 -in ca.crt -signkey ca.key -x509toreq -out ca.csr -sha256 -days 365
 ```bash
 openssl x509 -in cert.crt -noout -text
 ```
+
+### `rm`
+
+To remove specific file, or folder without ask, you can use `rm -rf`, but carefully to use this command because it can wide out your entire system, especially `root` or `/` directory
+
+>[!note]
+>Space is **not reclaimed** until the process holding the file open closes it.
+
+```bash
+rm -rf /path/to/specific/file/or/folder
+```
+
+To reclaim some syslog rotated archived, you can use command
+
+```bash
+sudo rm -f /var/log/syslog.[0-9]* /var/log/syslog.*.gz
+```
+### `truncate`
+
+Different with `rm`, `truncate` use to resize the file instead removing it.
+
+>[!note]
+>**Immediately reclaims space** on disk without needing to restart the process.
+
+**Use `truncate` to clear active log files** (or shrink files to a specific size) while a service is still running and writing to them.
+
+```bash
+sudo truncate -s 0 /var/log/active_app.log
+```
+
+To claim again syslog, you can truncate for archived one
+
+```bash
+sudo truncate -s 0 /var/log/syslog.1
+```
 ## System Administrator
 
 ### `chmod`
@@ -735,6 +788,45 @@ Check the only kernel message by command
 ```bash
 journalctl -k # show only kernel
 ```
+
+Check current usage by `journalctl`
+
+```bash
+sudo journalctl --disk-usage 
+```
+
+Reclaim space safety with vaccum for `journalctl`
+
+>[!note]
+>`--vacuum-*` targets archived journal files without touching the active log stream. Read more at [Unix & Linux - How to clear journalctl](https://unix.stackexchange.com/questions/139513/how-to-clear-journalctl)
+
+```bash
+# By size (100M, 1G)
+sudo journalctl --vacuum-size=100M
+
+# By Age (7d, 2weeks, 1month)
+sudo journalctl --vacuum-time=7d
+
+# By file count
+sudo journalctl --vacuum-files=5
+
+# Rotate first if active logs are huge
+sudo journalctl --rotate && sudo journalctl --vacuum-time=1s
+```
+
+You can also set this up to `/etc/systemd/journald.conf` under `[Journal]`:
+
+```bash
+# /etc/systemd/journald.conf
+[Journal]
+SystemMaxUse=500M
+SystemKeepFree=1G
+SystemMaxFileSize=100M
+MaxRetentionSec=1month
+
+# Restart for apply it
+sudo systemctl restart systemd-journald
+```
 ### `lsblk`
 
 If you want to take the look with your storage device like HDD or SSD, you can use `lsblk` to see what format of those devices
@@ -847,6 +939,30 @@ Check Running Processes - This lists the top 10 processes sorted by CPU usage, h
 ps aux --sort=-%cpu | head -10
 ```
 
+### `kill`
+
+To kill process you can use `kill` command to execute this action, you can refer below table to decide which signal should be use to kill the process. Default, **SIGTERM / 15**
+
+| Signal (Num) | Name / Flag         | What It Does                                    |
+| ------------ | ------------------- | ----------------------------------------------- |
+| `1`          | `SIGHUP` (`-HUP`)   | Reload config without restarting (most daemons) |
+| `2`          | `SIGINT` (`-INT`)   | Interrupt (like `Ctrl+C`)                       |
+| `3`          | `SIGQUIT` (`-QUIT`) | Quit + core dump (useful for JVM thread dumps)  |
+| `9`          | `SIGKILL` (`-9`)    | Force-kill immediately; uncaught, skips cleanup |
+| `10`         | `SIGUSR1` (`-USR1`) | App-defined signal 1                            |
+| `12`         | `SIGUSR2` (`-USR2`) | App-defined signal 2                            |
+| `15`         | `SIGTERM` (`-TERM`) | Graceful stop (default); lets process clean up  |
+| `18`         | `SIGCONT` (`-CONT`) | Resume a suspended process                      |
+| `19`         | `SIGSTOP` (`-STOP`) | Suspend process; uncaught                       |
+| `20`         | `SIGTSTP` (`-TSTP`) |                                                 |
+
+```bash
+# Common default is graceful stop
+sudo kill <pid>
+
+# Force kill
+sudo kill -9 <pid>
+```
 ### `hostnamectl`
 
 When you think about change your current `hostname` for present your machine in network, ssh connection, you can use `hostnamectl` for hand-on it. Explore more at
