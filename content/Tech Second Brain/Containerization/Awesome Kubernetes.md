@@ -219,6 +219,11 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [Internet - Pain(less?) NGINX Ingress](https://danielfm.me/post/painless-nginx-ingress/) 🌟 **(Recommended)**
 - [Medium - Why Some Companies are Moving Away from Kubernetes for Development Environments in 2025](https://medium.com/@PlanB./why-some-companies-are-moving-away-from-kubernetes-for-development-environments-in-2025-1f44b4fd4f3f)
 - [Medium - My Top 50 Kubernetes Notes for DevOps Engineers — Detailed Q&A](https://medium.com/@thecloudarchitect/my-top-50-kubernetes-notes-for-devops-engineers-detailed-q-a-9d9c375c0076)
+## Multi-Cluster & Scaling
+
+- [CNCF - Multi-Cluster databases on Kubernetes: Architecture and deployment](https://www.cncf.io/blog/2026/07/22/multi-cluster-databases-on-kubernetes-architecture-and-deployment/)
+- [DevOps VN - Thiết kế Multi-Cluster / Multi-Environment Strategy: dev~staging~prod như thế nào để vừa an toàn vừa nhanh?](https://devops.vn/posts/thiet-ke-multi-cluster-multi-environment-strategy-devstagingprod-nhu-the-nao-de-vua-an-toan-vua-nhanh/) 🌟 **(Recommended)**
+- [Blog - How to Monitor Kubernetes Multi-Cluster Workloads](https://hokstadconsulting.com/blog/how-to-monitor-kubernetes-multi-cluster-workloads)
 ## Tips for Configuration
 
 - [Medium - 11 Kubernetes Deployment Configs You Should Know in 2024](https://medium.com/overcast-blog/11-kubernetes-deployment-configs-you-should-know-in-2024-1126740926f0)
@@ -228,8 +233,6 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [Medium - 24 Kubernetes Masters’ Configurations](https://overcast.blog/24-kubernetes-mastersconfigurations-29235c65b337)
 - [Spot - 8 Kubernetes Deployment Strategies: Roll Out Like the Pros](https://spot.io/resources/kubernetes-autoscaling/5-kubernetes-deployment-strategies-roll-out-like-the-pros/) 🌟 **(Recommended)**
 - [Medium - Zero-Downtime Deployments with Kubernetes](https://blog.devgenius.io/zero-downtime-deployments-with-kubernetes-a2d3200d207f)
-- [DevOps VN - Thiết kế Multi-Cluster / Multi-Environment Strategy: dev~staging~prod như thế nào để vừa an toàn vừa nhanh?](https://devops.vn/posts/thiet-ke-multi-cluster-multi-environment-strategy-devstagingprod-nhu-the-nao-de-vua-an-toan-vua-nhanh/) 🌟 **(Recommended)**
-- [Blog - How to Monitor Kubernetes Multi-Cluster Workloads](https://hokstadconsulting.com/blog/how-to-monitor-kubernetes-multi-cluster-workloads)
 ## Tools
 
 - [Medium - 10 Essential Kubernetes Tools You Didn’t Know You Needed](https://medium.com/itnext/10-essential-kubernetes-tools-you-didnt-know-you-needed-06954251d845)
@@ -283,10 +286,12 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [Kong Ingress Controller](https://docs.konghq.com/kubernetes-ingress-controller/latest/):  Allows you to run Kong Gateway as a Kubernetes Ingress to handle inbound requests for a Kubernetes cluster
 - [kube-vip](https://kube-vip.io/): Provides Kubernetes clusters with a virtual IP and load balancer for both the control plane (for building a highly-available cluster) and Kubernetes Services of type `LoadBalancer` without relying on any external hardware or software. 🌟 **(Recommended)**
 - [Nginx Gateway Fabric](https://github.com/nginx/nginx-gateway-fabric): Provides an implementation for the Gateway API using NGINX as the data plane.
-- [Traefik - ApiGateway](https://doc.traefik.io/traefik-hub/api-gateway/intro): A drop-in replacement for Traefik Proxy, it can do everything Traefik Proxy does, with additional capabilities and support out of the box.
+- [Traefik - Hub API Gateway](https://doc.traefik.io/traefik-hub/api-gateway/intro): A drop-in replacement for Traefik Proxy, it can do everything Traefik Proxy does, with additional capabilities and support out of the box.
 - [wiredoor](https://github.com/wiredoor/wiredoor): Self hosted ingress-as-a-service platform that allows you to expose applications and services running in private or local networks to the internet
 - [loxilb](https://github.com/loxilb-io/loxilb): eBPF based cloud-native load-balancer for Kubernetes|Edge|Telco|IoT|XaaS.
 - [openelb](https://github.com/openelb/openelb): Load Balancer Implementation for Kubernetes in Bare-Metal, Edge, and Virtualization
+- [envoy](https://github.com/envoyproxy/envoy) : Envoy is an L7 proxy and communication bus designed for large modern service oriented architectures 🌟 **(Recommended)**
+- [envoy-gateway](https://github.com/envoyproxy/gateway): Manages Envoy Proxy as a Standalone or Kubernetes-based Application Gateway 🌟 **(Recommended)**
 ## AI Operator
 
 - [Kaito](https://kaito-project.github.io/kaito/docs/): an operator suite that automates LLM model inference, fine-tuning, and RAG (Retrieval Augmented Generation) engine deployment in a Kubernetes cluster.
@@ -302,6 +307,7 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 - [kube-oidc-proxy](https://github.com/jetstack/kube-oidc-proxy): Reverse proxy to authenticate to managed Kubernetes API servers via OIDC. 🌟 **(Recommended)**
 - [gangway](https://github.com/vmware-archive/gangway): An application that can be used to easily enable authentication flows via OIDC for a kubernetes cluster.
 - [paralus](https://github.com/paralus/paralus): All-in-one Kubernetes access manager. User-level credentials, RBAC, SSO, audit logs.
+- [authorino](https://github.com/Kuadrant/authorino): K8s-native AuthN/AuthZ service to protect your APIs.
 ## Auto Scaling
 
 - [Keda](https://keda.sh/docs/2.16/): Kubernetes Event-driven Autoscaling 🌟 **(Recommended)**
@@ -395,7 +401,6 @@ description: "Curated links and notes on Kubernetes: awesome repositories, AKS a
 ## Networking
 
 - [bindy](https://github.com/firestoned/bindy): Bind9 Kubernetes Controller
-- [envoy](https://www.envoyproxy.io/docs/envoy/v1.31.0/) : Envoy is an L7 proxy and communication bus designed for large modern service oriented architectures 🌟 **(Recommended)**
 - [kube-router](https://github.com/cloudnativelabs/kube-router): a turnkey solution for Kubernetes networking with aim to provide operational simplicity and high performance.
 - [kubeshark](https://github.com/kubeshark/kubeshark): The API traffic analyzer for Kubernetes providing real-time K8s 🌟 **(Recommended)**
 - [kubevpn](https://github.com/kubenetworks/kubevpn): Offers a Cloud Native Dev Environment that connects to kubernetes cluster network.

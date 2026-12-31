@@ -34,6 +34,25 @@ description: "Curated links and notes on Ansible, covering Ansible Vault, Jinja2
 ## Tools
 
 - [awx](https://github.com/ansible/awx): AWX provides a web-based user interface, REST API, and task engine built on top of Ansible.
+# Issues
+
+## Timeout (12s) waiting for privilege escalation prompt
+
+According to [GitHub - Task failed: Timeout (12s) waiting for privilege escalation prompt](https://github.com/ansible/ansible/issues/86441#issuecomment-3781400153), **Ubuntu 25.10** has moved to [`sudo-rs`](https://github.com/trifectatechfoundation/sudo-rs) over [`sudo.ws`](https://www.sudo.ws/) which the ansible `sudo` plugin is incompatible with currently.
+
+To fix it, we need to update sudo to `sudo.ws`
+
+```bash
+sudo update-alternatives --config sudo
+
+There are 2 choices for the alternative sudo (providing /usr/bin/sudo).
+
+  Selection    Path                     Priority   Status
+------------------------------------------------------------
+* 0            /usr/lib/cargo/bin/sudo   50        auto mode
+  1            /usr/bin/sudo.ws          40        manual mode
+  2            /usr/lib/cargo/bin/sudo   50        manual mode
+```
 # Playbook Collections
 
 ## Operation System (OS)
